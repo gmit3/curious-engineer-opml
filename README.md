@@ -112,3 +112,8 @@ the files are generated, and a person reads every request.
 | [Zig](opml/zig.opml) | 39 | [/t/zig/](https://curiousengineer.eu/t/zig/) |
 | [ZX Spectrum / Sinclair](opml/zx-spectrum.opml) | 17 | [/t/zx-spectrum/](https://curiousengineer.eu/t/zx-spectrum/) |
 <!-- /table -->
+
+## License
+
+The lists are dedicated to the public domain under [CC0 1.0](LICENSE): use, copy and republish them freely. The blogs
+themselves belong to their authors.
