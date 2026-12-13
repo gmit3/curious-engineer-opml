@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>The Curious Engineer: Performance / optimization</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<outline type="rss" text="&quot;Mark, I&#x27;ve Made A Huge Mistake...&quot;" title="&quot;Mark, I&#x27;ve Made A Huge Mistake...&quot;" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/markmoro/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/markmoro"/>
+<outline type="rss" text="(Un)managed world..." title="(Un)managed world..." xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ravi_kumar/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ravi_kumar"/>
+<outline type="rss" text="- Blog" title="- Blog" xmlUrl="https://claytonwramsey.com/blog/atom.xml" htmlUrl="https://claytonwramsey.com/blog"/>
+<outline type="rss" text="3545100301" title="3545100301" xmlUrl="https://0xd34df00d.me/rss.xml" htmlUrl="https://0xd34df00d.me/"/>
+<outline type="rss" text="386s.org" title="386s.org" xmlUrl="https://386s.org/atom.xml" htmlUrl="https://386s.org/"/>
+<outline type="rss" text="A Dash of Technology" title="A Dash of Technology" xmlUrl="https://www.dr-josiah.com/feeds/posts/default" htmlUrl="https://dr-josiah.com/"/>
+<outline type="rss" text="A small freedom area RSS" title="A small freedom area RSS" xmlUrl="http://blog.pkh.me/rss.xml" htmlUrl="https://blog.pkh.me/"/>
+<outline type="rss" text="aarol.dev" title="aarol.dev" xmlUrl="https://aarol.dev/rss.xml" htmlUrl="https://aarol.dev/"/>
+<outline type="rss" text="Abseil Blog &amp; Tips" title="Abseil Blog &amp; Tips" xmlUrl="https://abseil.io/feed.xml" htmlUrl="https://abseil.io/"/>
+<outline type="rss" text="Accelerating Things" title="Accelerating Things" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/accelerating_things/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/accelerating_things"/>
+<outline type="rss" text="ACE Team" title="ACE Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ace_team/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ace_team"/>
+<outline type="rss" text="AddyOsmani.com" title="AddyOsmani.com" xmlUrl="https://addyosmani.com/rss.xml" htmlUrl="https://addyosmani.com/"/>
+<outline type="rss" text="Adventures in System Center tuning" title="Adventures in System Center tuning" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dhermans/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dhermans"/>
+<outline type="rss" text="Aerotwist Blog" title="Aerotwist Blog" xmlUrl="https://aerotwist.com/blog/feed/" htmlUrl="https://aerotwist.com/blog"/>
+<outline type="rss" text="Agner&#x27;s CPU blog" title="Agner&#x27;s CPU blog" xmlUrl="https://www.agner.org/forum/app.php/feed?sid=f30f7bdc8aa314a383712ab144d561a0" htmlUrl="https://agner.org/forum"/>
+<outline type="rss" text="Akhune&#x27;s WebLog" title="Akhune&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/akhune/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/akhune"/>
+<outline type="rss" text="Alex Harri" title="Alex Harri" xmlUrl="https://alexharri.com/rss.xml" htmlUrl="https://alexharri.com/"/>
+<outline type="rss" text="Alex Saveau" title="Alex Saveau" xmlUrl="https://alexsaveau.dev/feed.xml" htmlUrl="https://alexsaveau.dev/"/>
+<outline type="rss" text="Alex&#x27;s dev blog" title="Alex&#x27;s dev blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/albulank/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/albulank"/>
+<outline type="rss" text="Ali’s blog" title="Ali’s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/aliabbasmanager/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/aliabbasmanager"/>
+<outline type="rss" text="All posts" title="All posts" xmlUrl="https://fnands.com/blog/index.xml" htmlUrl="https://fnands.com/blog"/>
+<outline type="rss" text="All topics fundamental" title="All topics fundamental" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tvoellm/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tvoellm"/>
+<outline type="rss" text="Alois Kraus" title="Alois Kraus" xmlUrl="https://aloiskraus.wordpress.com/feed/" htmlUrl="https://aloiskraus.wordpress.com/"/>
+<outline type="rss" text="AlphaGeek" title="AlphaGeek" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/alphageek/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/alphageek"/>
+<outline type="rss" text="Alternate Reality" title="Alternate Reality" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/altr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/altr"/>
+<outline type="rss" text="Altinity" title="Altinity" xmlUrl="https://altinity.com/feed/" htmlUrl="https://altinity.com/"/>
+<outline type="rss" text="AMD ROCm Blogs" title="AMD ROCm Blogs" xmlUrl="https://rocm.blogs.amd.com/blog/atom.xml" htmlUrl="https://rocm.blogs.amd.com/"/>
+<outline type="rss" text="Amol Ravande&#x27;s Performance blog" title="Amol Ravande&#x27;s Performance blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/amolravande/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/amolravande"/>
+<outline type="rss" text="Anantha Kumaran" title="Anantha Kumaran" xmlUrl="https://ananthakumaran.in/atom.xml" htmlUrl="https://ananthakumaran.in/"/>
+<outline type="rss" text="anders murphy" title="anders murphy" xmlUrl="https://andersmurphy.com/feed.xml" htmlUrl="https://andersmurphy.com/"/>
+<outline type="rss" text="Andrew Gallant&#x27;s Blog on Andrew Gallant&#x27;s Blog" title="Andrew Gallant&#x27;s Blog on Andrew Gallant&#x27;s Blog" xmlUrl="https://burntsushi.net/index.xml" htmlUrl="https://burntsushi.net/"/>
+<outline type="rss" text="Andrew Healey&#x27;s Blog" title="Andrew Healey&#x27;s Blog" xmlUrl="https://healeycodes.com/feed.xml" htmlUrl="https://healeycodes.com/"/>
+<outline type="rss" text="Andrew Lock" title="Andrew Lock" xmlUrl="https://andrewlock.net/rss.xml" htmlUrl="https://andrewlock.net/"/>
+<outline type="rss" text="Andrii&#x27;s Blog" title="Andrii&#x27;s Blog" xmlUrl="https://blog.andr2i.com/rss.xml" htmlUrl="https://blog.andr2i.com/"/>
+<outline type="rss" text="Andy Balaam&#x27;s Blog" title="Andy Balaam&#x27;s Blog" xmlUrl="https://artificialworlds.net/blog/rss.xml" htmlUrl="https://artificialworlds.net/blog"/>
+<outline type="rss" text="Angry Richard&#x27;s WebLog" title="Angry Richard&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/angryrichard/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/angryrichard"/>
+<outline type="rss" text="ankush.dev" title="ankush.dev" xmlUrl="https://ankush.dev/feed.xml" htmlUrl="https://ankush.dev/"/>
+<outline type="rss" text="Anthony Shaw&#x27;s blog" title="Anthony Shaw&#x27;s blog" xmlUrl="https://tonybaloney.github.io/rss.xml" htmlUrl="https://tonybaloney.github.io/"/>
+<outline type="rss" text="Anthony&#x27;s Blog" title="Anthony&#x27;s Blog" xmlUrl="https://atempleton.bearblog.dev/feed/" htmlUrl="https://atempleton.bearblog.dev/"/>
+<outline type="rss" text="Anton Lapounov: XML XSLT and Beyond" title="Anton Lapounov: XML XSLT and Beyond" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/antosha/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/antosha"/>
+<outline type="rss" text="Apache Arrow" title="Apache Arrow" xmlUrl="https://arrow.apache.org/feed.xml" htmlUrl="https://arrow.apache.org/"/>
+<outline type="rss" text="Aras&#x27; website" title="Aras&#x27; website" xmlUrl="https://aras-p.info/atom.xml" htmlUrl="https://aras-p.info/"/>
+<outline type="rss" text="Archives |" title="Archives |" xmlUrl="https://sillycross.github.io/atom.xml" htmlUrl="https://sillycross.github.io/"/>
+<outline type="rss" text="Ardent Performance Computing" title="Ardent Performance Computing" xmlUrl="https://ardentperf.com/feed/" htmlUrl="https://ardentperf.com/"/>
+<outline type="rss" text="Ari Ijäs&#x27; Blog" title="Ari Ijäs&#x27; Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ijasari/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ijasari"/>
+<outline type="rss" text="Ash&#x27;s Blog" title="Ash&#x27;s Blog" xmlUrl="https://ashvardanian.com/index.xml" htmlUrl="https://ashvardanian.com/"/>
+<outline type="rss" text="ashush" title="ashush" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ashush/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ashush"/>
+<outline type="rss" text="Astral" title="Astral" xmlUrl="https://astral.sh/blog/rss.xml" htmlUrl="https://astral.sh/blog"/>
+<outline type="rss" text="Attractive Chaos" title="Attractive Chaos" xmlUrl="https://attractivechaos.wordpress.com/feed/" htmlUrl="https://attractivechaos.wordpress.com/"/>
+<outline type="rss" text="Ayende @ Rahien" title="Ayende @ Rahien" xmlUrl="https://ayende.com/blog/rss/" htmlUrl="https://ayende.com/"/>
+<outline type="rss" text="Azul" title="Azul" xmlUrl="https://www.azul.com/feed/" htmlUrl="https://azul.com/"/>
+<outline type="rss" text="Azure Blog Ninja" title="Azure Blog Ninja" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fcatae/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fcatae"/>
+<outline type="rss" text="AzureCAT Guidance" title="AzureCAT Guidance" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/azurecat/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/azurecat"/>
+<outline type="rss" text="Bad Concurrency" title="Bad Concurrency" xmlUrl="http://bad-concurrency.blogspot.com/feeds/posts/default" htmlUrl="https://bad-concurrency.blogspot.com/"/>
+<outline type="rss" text="Bannalia: trivial notes on themes diverse" title="Bannalia: trivial notes on themes diverse" xmlUrl="http://feeds.feedburner.com/BannaliaTrivialNotesOnThemesDiverse" htmlUrl="https://bannalia.blogspot.com/"/>
+<outline type="rss" text="Bart Duncan&#x27;s SQL Weblog" title="Bart Duncan&#x27;s SQL Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bartd/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bartd"/>
+<outline type="rss" text="bdon.org" title="bdon.org" xmlUrl="https://bdon.org/atom.xml" htmlUrl="https://bdon.org/"/>
+<outline type="rss" text="Ben E. C. Boyter" title="Ben E. C. Boyter" xmlUrl="https://boyter.org/index.xml" htmlUrl="https://boyter.org/"/>
+<outline type="rss" text="Ben Visness" title="Ben Visness" xmlUrl="https://bvisness.me/index.xml" htmlUrl="https://bvisness.me/"/>
+<outline type="rss" text="Benjamin Cane" title="Benjamin Cane" xmlUrl="https://bencane.com/feed.xml" htmlUrl="https://bencane.com/"/>
+<outline type="rss" text="BenJoffe.com" title="BenJoffe.com" xmlUrl="https://benjoffe.com/rss.xml" htmlUrl="https://benjoffe.com/"/>
+<outline type="rss" text="Bill Wert&#x27;s weblog" title="Bill Wert&#x27;s weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/billwert/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/billwert"/>
+<outline type="rss" text="Binary Igor" title="Binary Igor" xmlUrl="https://binaryigor.com/feed.xml" htmlUrl="https://binaryigor.com/"/>
+<outline type="rss" text="bitonic&#x27;s blog." title="bitonic&#x27;s blog." xmlUrl="https://mazzo.li/rss.xml" htmlUrl="https://mazzo.li/"/>
+<outline type="rss" text="Bits&#x27;n&#x27;Bites" title="Bits&#x27;n&#x27;Bites" xmlUrl="https://www.bitsnbites.eu/feed/" htmlUrl="https://bitsnbites.eu/"/>
+<outline type="rss" text="Bits, Math and Performance(?)" title="Bits, Math and Performance(?)" xmlUrl="https://bitmath.blogspot.com/feeds/posts/default" htmlUrl="https://bitmath.blogspot.com/"/>
+<outline type="rss" text="Bitsum" title="Bitsum" xmlUrl="https://bitsum.com/feed/" htmlUrl="https://bitsum.com/"/>
+<outline type="rss" text="BizTalk Performance Explorer" title="BizTalk Performance Explorer" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/biztalk_performace_explorer/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/biztalk_performace_explorer"/>
+<outline type="rss" text="BizTalk Server Performance" title="BizTalk Server Performance" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/biztalkperformance/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/biztalkperformance"/>
+<outline type="rss" text="blambert&#x27;s blog" title="blambert&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/blambert/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/blambert"/>
+<outline type="rss" text="Blog blog(&quot;Baptiste Wicht&quot;);" title="Blog blog(&quot;Baptiste Wicht&quot;);" xmlUrl="https://baptiste-wicht.com/rss.xml" htmlUrl="https://baptiste-wicht.com/"/>
+<outline type="rss" text="Blog do Ezequiel" title="Blog do Ezequiel" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/blogdoezequiel/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/blogdoezequiel"/>
+<outline type="rss" text="Blog posts from Opsian" title="Blog posts from Opsian" xmlUrl="https://www.opsian.com/feeds/all.atom.xml" htmlUrl="https://opsian.com/blog"/>
+<outline type="rss" text="blog.stuffedcow.net" title="blog.stuffedcow.net" xmlUrl="https://blog.stuffedcow.net/feed/" htmlUrl="https://blog.stuffedcow.net/"/>
+<outline type="rss" text="blog.vmchale.com" title="blog.vmchale.com" xmlUrl="http://blog.vmchale.com/rss" htmlUrl="https://blog.vmchale.com/"/>
+<outline type="rss" text="Blogs from Suhas" title="Blogs from Suhas" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/suhde/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/suhde"/>
+<outline type="rss" text="Blogs of Han" title="Blogs of Han" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hanxia/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hanxia"/>
+<outline type="rss" text="Box2D" title="Box2D" xmlUrl="https://box2d.org/posts/index.xml" htmlUrl="https://box2d.org/posts"/>
+<outline type="rss" text="Branch Free" title="Branch Free" xmlUrl="https://branchfree.org/feed/" htmlUrl="https://branchfree.org/"/>
+<outline type="rss" text="Brendan Gregg&#x27;s Blog" title="Brendan Gregg&#x27;s Blog" xmlUrl="https://www.brendangregg.com/blog/rss.xml" htmlUrl="https://brendangregg.com/blog"/>
+<outline type="rss" text="Bruce Adamczak" title="Bruce Adamczak" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bruce_adamczak/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bruce_adamczak"/>
+<outline type="rss" text="Bruno Rocha" title="Bruno Rocha" xmlUrl="https://swiftrocks.com/rss.xml" htmlUrl="https://swiftrocks.com/"/>
+<outline type="rss" text="byroot’s blog" title="byroot’s blog" xmlUrl="https://byroot.github.io/feed.xml" htmlUrl="https://byroot.github.io/"/>
+<outline type="rss" text="C++ While True" title="C++ While True" xmlUrl="http://larshagencpp.github.io/feed.xml" htmlUrl="https://larshagencpp.github.io/"/>
+<outline type="rss" text="C0DE517E" title="C0DE517E" xmlUrl="http://feeds.feedburner.com/C0de517e" htmlUrl="https://c0de517e.blogspot.com/"/>
+<outline type="rss" text="c0de517e&#x27;s blog RSS feed" title="c0de517e&#x27;s blog RSS feed" xmlUrl="https://c0de517e.com/rss.xml" htmlUrl="https://c0de517e.com/"/>
+<outline type="rss" text="cbrumme&#x27;s WebLog" title="cbrumme&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/cbrumme/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/cbrumme"/>
+<outline type="rss" text="CedarDB" title="CedarDB" xmlUrl="https://cedardb.com/blog/index.xml" htmlUrl="https://cedardb.com/blog"/>
+<outline type="rss" text="Chad Austin" title="Chad Austin" xmlUrl="https://chadaustin.me/feed/atom" htmlUrl="https://chadaustin.me/"/>
+<outline type="rss" text="Chapel Language Blog" title="Chapel Language Blog" xmlUrl="https://chapel-lang.org/blog/index.xml" htmlUrl="https://chapel-lang.org/blog"/>
+<outline type="rss" text="Charles Oliver Nutter" title="Charles Oliver Nutter" xmlUrl="https://blog.headius.com/feed.xml" htmlUrl="https://blog.headius.com/"/>
+<outline type="rss" text="Chen’s Thoughts and Experiments" title="Chen’s Thoughts and Experiments" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chenfucsperfthoughts/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chenfucsperfthoughts"/>
+<outline type="rss" text="Chips and Cheese" title="Chips and Cheese" xmlUrl="https://chipsandcheese.com/feed" htmlUrl="https://chipsandcheese.com/"/>
+<outline type="rss" text="Chris Down" title="Chris Down" xmlUrl="https://chrisdown.name/feed.xml" htmlUrl="https://chrisdown.name/"/>
+<outline type="rss" text="Chris Lyon&#x27;s WebLog" title="Chris Lyon&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clyon/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clyon"/>
+<outline type="rss" text="Christy Henriksson" title="Christy Henriksson" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/christy/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/christy"/>
+<outline type="rss" text="Chris’s Performance Testing Blog" title="Chris’s Performance Testing Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chwitt/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chwitt"/>
+<outline type="rss" text="Chromium" title="Chromium" xmlUrl="https://blog.google/chromium/rss/" htmlUrl="https://blog.google/chromium"/>
+<outline type="rss" text="Clemens&#x27; Blog" title="Clemens&#x27; Blog" xmlUrl="https://clemenswinter.com/feed/" htmlUrl="https://clemenswinter.com/"/>
+<outline type="rss" text="ClickHouse Blog" title="ClickHouse Blog" xmlUrl="https://clickhouse.com/rss.xml" htmlUrl="https://clickhouse.com/blog"/>
+<outline type="rss" text="Clint Huffman&#x27;s Windows Performance Blog" title="Clint Huffman&#x27;s Windows Performance Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clint_huffman/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clint_huffman"/>
+<outline type="rss" text="Clint Huffman&#x27;s Windows Troubleshooting in the Field Blog" title="Clint Huffman&#x27;s Windows Troubleshooting in the Field Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clinth/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clinth"/>
+<outline type="rss" text="clipperhouse.com" title="clipperhouse.com" xmlUrl="https://clipperhouse.com/index.xml" htmlUrl="https://clipperhouse.com/"/>
+<outline type="rss" text="Cloud Four" title="Cloud Four" xmlUrl="https://cloudfour.com/feed/" htmlUrl="https://cloudfour.com/"/>
+<outline type="rss" text="CLR and Framework Perf Blog" title="CLR and Framework Perf Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clrperfblog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clrperfblog"/>
+<outline type="rss" text="CLR üzerine organize işler..." title="CLR üzerine organize işler..." xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/devtr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/devtr"/>
+<outline type="rss" text="CLR, architectures, and stuff" title="CLR, architectures, and stuff" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/patrick_dussud/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/patrick_dussud"/>
+<outline type="rss" text="Code &amp; Visuals" title="Code &amp; Visuals" xmlUrl="https://blog.yiningkarlli.com/feeds/posts/default/" htmlUrl="https://blog.yiningkarlli.com/"/>
+<outline type="rss" text="code.flickr.com" title="code.flickr.com" xmlUrl="https://code.flickr.net/feed/" htmlUrl="https://code.flickr.net/"/>
+<outline type="rss" text="code4k" title="code4k" xmlUrl="http://code4k.blogspot.com/feeds/posts/default" htmlUrl="https://code4k.blogspot.com/"/>
+<outline type="rss" text="Coding and administration articles by ttsiodras" title="Coding and administration articles by ttsiodras" xmlUrl="https://www.thanassis.space/rss.xml" htmlUrl="https://thanassis.space/"/>
+<outline type="rss" text="CodSpeed Blog" title="CodSpeed Blog" xmlUrl="https://codspeed.io/blog/feed/atom.xml" htmlUrl="https://codspeed.io/blog"/>
+<outline type="rss" text="Colin Thomsen&#x27;s Microsoft Blog" title="Colin Thomsen&#x27;s Microsoft Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/colinth/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/colinth"/>
+<outline type="rss" text="Computer, Enhance!" title="Computer, Enhance!" xmlUrl="https://www.computerenhance.com/feed" htmlUrl="https://computerenhance.com/"/>
+<outline type="rss" text="ComunidadeSQL" title="ComunidadeSQL" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/comunidadesql/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/comunidadesql"/>
+<outline type="rss" text="Confessions of a Code Addict" title="Confessions of a Code Addict" xmlUrl="https://blog.codingconfessions.com/feed" htmlUrl="https://blog.codingconfessions.com/"/>
+<outline type="rss" text="Conor vs. SQL" title="Conor vs. SQL" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/conor_cunningham_msft/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/conor_cunningham_msft"/>
+<outline type="rss" text="Consider the Bulldog" title="Consider the Bulldog" xmlUrl="https://considerthebulldog.com/atom.xml" htmlUrl="https://considerthebulldog.com/"/>
+<outline type="rss" text="Consulting Dynamics" title="Consulting Dynamics" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pkcrm/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pkcrm"/>
+<outline type="rss" text="Core Dumped" title="Core Dumped" xmlUrl="https://coredumped.dev/index.xml" htmlUrl="https://coredumped.dev/"/>
+<outline type="rss" text="Cornflower Blue" title="Cornflower Blue" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/etayrien/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/etayrien"/>
+<outline type="rss" text="Coroot Blog" title="Coroot Blog" xmlUrl="https://coroot.com/feed/" htmlUrl="https://coroot.com/blog"/>
+<outline type="rss" text="corsix.org" title="corsix.org" xmlUrl="https://www.corsix.org/rss.xml" htmlUrl="https://corsix.org/"/>
+<outline type="rss" text="Counter of the Week" title="Counter of the Week" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/cotw/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/cotw"/>
+<outline type="rss" text="CPU fun" title="CPU fun" xmlUrl="https://cpufun.substack.com/feed" htmlUrl="https://cpufun.substack.com/"/>
+<outline type="rss" text="Craig Freedman&#x27;s SQL Server Blog" title="Craig Freedman&#x27;s SQL Server Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/craigfr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/craigfr"/>
+<outline type="rss" text="CSS SQL Server Engineers" title="CSS SQL Server Engineers" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/psssql/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/psssql"/>
+<outline type="rss" text="CSS Wizardry" title="CSS Wizardry" xmlUrl="https://csswizardry.com/feed.xml" htmlUrl="https://csswizardry.com/"/>
+<outline type="rss" text="Cuddly, Octo-Palm Tree" title="Cuddly, Octo-Palm Tree" xmlUrl="https://cuddly-octo-palm-tree.com/feed.xml" htmlUrl="https://cuddly-octo-palm-tree.com/"/>
+<outline type="rss" text="Dan Dreams of Coding" title="Dan Dreams of Coding" xmlUrl="https://www.dandreamsofcoding.com/rss/" htmlUrl="https://dandreamsofcoding.com/"/>
+<outline type="rss" text="Daniel Lemire&#x27;s blog" title="Daniel Lemire&#x27;s blog" xmlUrl="https://lemire.me/blog/feed/" htmlUrl="https://lemire.me/blog"/>
+<outline type="rss" text="danluu.com" title="danluu.com" xmlUrl="https://danluu.com/atom.xml" htmlUrl="https://danluu.com/"/>
+<outline type="rss" text="Data and Modeling Customer Advisory Team" title="Data and Modeling Customer Advisory Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dmcat/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dmcat"/>
+<outline type="rss" text="Database Architects" title="Database Architects" xmlUrl="http://databasearchitects.blogspot.com/feeds/posts/default" htmlUrl="https://databasearchitects.blogspot.com/"/>
+<outline type="rss" text="datapythonista blog" title="datapythonista blog" xmlUrl="https://datapythonista.me/blog/feeds/all.atom.xml" htmlUrl="https://datapythonista.me/blog"/>
+<outline type="rss" text="Dave Cheney" title="Dave Cheney" xmlUrl="https://dave.cheney.net/feed" htmlUrl="https://dave.cheney.net/"/>
+<outline type="rss" text="David Broman&#x27;s CLR Profiling API Blog" title="David Broman&#x27;s CLR Profiling API Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/davbr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/davbr"/>
+<outline type="rss" text="David Gerrells" title="David Gerrells" xmlUrl="https://dgerrells.com/feed" htmlUrl="https://dgerrells.com/blog"/>
+<outline type="rss" text="David Lattimore’s Blog" title="David Lattimore’s Blog" xmlUrl="https://davidlattimore.github.io/feed.xml" htmlUrl="https://davidlattimore.github.io/"/>
+<outline type="rss" text="David Noel Ng" title="David Noel Ng" xmlUrl="https://dnhkng.github.io/feed.xml" htmlUrl="https://dnhkng.github.io/"/>
+<outline type="rss" text="David Notario&#x27;s WebLog" title="David Notario&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/davidnotario/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/davidnotario"/>
+<outline type="rss" text="David Paulson" title="David Paulson" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dpaulexchange/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dpaulexchange"/>
+<outline type="rss" text="David Álvarez Rosa" title="David Álvarez Rosa" xmlUrl="https://david.alvarezrosa.com/index.xml" htmlUrl="https://david.alvarezrosa.com/"/>
+<outline type="rss" text="DebugBear Blog" title="DebugBear Blog" xmlUrl="https://www.debugbear.com/blog/atom.xml" htmlUrl="https://debugbear.com/blog"/>
+<outline type="rss" text="Denis Bakhvalov" title="Denis Bakhvalov" xmlUrl="https://easyperf.net/feed.xml" htmlUrl="https://easyperf.net/"/>
+<outline type="rss" text="Desenvolvendo Windows 7" title="Desenvolvendo Windows 7" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7br/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7br"/>
+<outline type="rss" text="Developer Division Performance Engineering blog" title="Developer Division Performance Engineering blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ddperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ddperf"/>
+<outline type="rss" text="Developing for Developers" title="Developing for Developers" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/devdev/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/devdev"/>
+<outline type="rss" text="Deviant/Abstraction" title="Deviant/Abstraction" xmlUrl="https://deviantabstraction.com/feed/" htmlUrl="https://deviantabstraction.com/"/>
+<outline type="rss" text="Digital Grove" title="Digital Grove" xmlUrl="https://www.dgtlgrove.com/feed" htmlUrl="https://dgtlgrove.com/"/>
+<outline type="rss" text="Dina Ayoub&#x27;s Technical Blog" title="Dina Ayoub&#x27;s Technical Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dinaayoub/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dinaayoub"/>
+<outline type="rss" text="DirectX Developer Blog" title="DirectX Developer Blog" xmlUrl="https://devblogs.microsoft.com/directx/feed/" htmlUrl="https://devblogs.microsoft.com/directx"/>
+<outline type="rss" text="Discoveries in my daily job as a Microsoft Consultant" title="Discoveries in my daily job as a Microsoft Consultant" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/damgaard/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/damgaard"/>
+<outline type="rss" text="domas mituzas" title="domas mituzas" xmlUrl="https://dom.as/feed/" htmlUrl="https://dom.as/"/>
+<outline type="rss" text="Don Castelino" title="Don Castelino" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/docast/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/docast"/>
+<outline type="rss" text="Don&#x27;t Panic" title="Don&#x27;t Panic" xmlUrl="https://commaok.xyz/index.xml" htmlUrl="https://commaok.xyz/"/>
+<outline type="rss" text="Doubleword" title="Doubleword" xmlUrl="https://blog.doubleword.ai/rss.xml" htmlUrl="https://blog.doubleword.ai/"/>
+<outline type="rss" text="dougallj" title="dougallj" xmlUrl="https://dougallj.wordpress.com/feed/" htmlUrl="https://dougallj.wordpress.com/"/>
+<outline type="rss" text="Down with the friction" title="Down with the friction" xmlUrl="https://cbarrete.com/feed.xml" htmlUrl="https://cbarrete.com/"/>
+<outline type="rss" text="Dr. Doris Chen&#x27;s Blog" title="Dr. Doris Chen&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dorischen/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dorischen"/>
+<outline type="rss" text="Dragan Djuric" title="Dragan Djuric" xmlUrl="https://dragan.rocks/feed.xml" htmlUrl="https://dragan.rocks/"/>
+<outline type="rss" text="DragonflyDB Blog" title="DragonflyDB Blog" xmlUrl="https://www.dragonflydb.io/feed.xml" htmlUrl="https://dragonflydb.io/"/>
+<outline type="rss" text="Durian Software: Joe&#x27;s Blog" title="Durian Software: Joe&#x27;s Blog" xmlUrl="https://duriansoftware.com/joe/index.rss" htmlUrl="https://duriansoftware.com/joe"/>
+<outline type="rss" text="Dustin Metzgar&#x27;s blog" title="Dustin Metzgar&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dmetzgar/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/dmetzgar"/>
+<outline type="rss" text="Dyalog Blog" title="Dyalog Blog" xmlUrl="https://www.dyalog.com/blog/feed/" htmlUrl="https://dyalog.com/blog"/>
+<outline type="rss" text="Dynamics Ax Performance Team Blog" title="Dynamics Ax Performance Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/axperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/axperf"/>
+<outline type="rss" text="Ed Glas&#x27;s blog on VS load testing" title="Ed Glas&#x27;s blog on VS load testing" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/edglas/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/edglas"/>
+<outline type="rss" text="ekxide Blog" title="ekxide Blog" xmlUrl="https://ekxide.io/atom.xml" htmlUrl="https://ekxide.io/"/>
+<outline type="rss" text="Embedded in Academia" title="Embedded in Academia" xmlUrl="https://blog.regehr.org/feed" htmlUrl="https://blog.regehr.org/"/>
+<outline type="rss" text="EMEA Windows Performance" title="EMEA Windows Performance" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/emeaperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/emeaperf"/>
+<outline type="rss" text="endtimes.dev" title="endtimes.dev" xmlUrl="https://endtimes.dev/feed.xml" htmlUrl="https://endtimes.dev/"/>
+<outline type="rss" text="Enterprise Applications on Microsoft SQL Server" title="Enterprise Applications on Microsoft SQL Server" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sql_server_isv/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sql_server_isv"/>
+<outline type="rss" text="Eric Backscheider" title="Eric Backscheider" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpilot/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpilot"/>
+<outline type="rss" text="Eric Eilebrecht&#x27;s blog" title="Eric Eilebrecht&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ericeil/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ericeil"/>
+<outline type="rss" text="Erik Rigtorp" title="Erik Rigtorp" xmlUrl="https://rigtorp.se/index.xml" htmlUrl="https://rigtorp.se/"/>
+<outline type="rss" text="Erik Runyon" title="Erik Runyon" xmlUrl="https://erikrunyon.com/feed.xml" htmlUrl="https://erikrunyon.com/"/>
+<outline type="rss" text="Erlang/OTP" title="Erlang/OTP" xmlUrl="https://www.erlang.org/news.xml" htmlUrl="https://erlang.org/"/>
+<outline type="rss" text="erthalion.info" title="erthalion.info" xmlUrl="https://erthalion.info/atom.xml" htmlUrl="https://erthalion.info/"/>
+<outline type="rss" text="Esecuele Sin Fronteras" title="Esecuele Sin Fronteras" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/esecuelesinfronteras/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/esecuelesinfronteras"/>
+<outline type="rss" text="Especialistas técnicos da Microsoft" title="Especialistas técnicos da Microsoft" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/especialistasmicrosoft/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/especialistasmicrosoft"/>
+<outline type="rss" text="Evan Jones" title="Evan Jones" xmlUrl="https://www.evanjones.ca/index.rss" htmlUrl="https://evanjones.ca/"/>
+<outline type="rss" text="Evil Martians" title="Evil Martians" xmlUrl="https://evilmartians.com/chronicles.atom" htmlUrl="https://evilmartians.com/chronicles"/>
+<outline type="rss" text="Ewan Fairweather" title="Ewan Fairweather" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ewanf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ewanf"/>
+<outline type="rss" text="Exchange Pre-Deployment Testing" title="Exchange Pre-Deployment Testing" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hmlee/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hmlee"/>
+<outline type="rss" text="Exchange, a view from the trenches" title="Exchange, a view from the trenches" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/vytas/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/vytas"/>
+<outline type="rss" text="Experimental chill" title="Experimental chill" xmlUrl="https://danlark.org/feed/" htmlUrl="https://danlark.org/"/>
+<outline type="rss" text="Experiments in program optimisation ququMy blogwewe" title="Experiments in program optimisation ququMy blogwewe" xmlUrl="http://pzemtsov.github.io/feed.xml" htmlUrl="https://pzemtsov.github.io/"/>
+<outline type="rss" text="faber&#x27;s blog" title="faber&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/faber/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/faber"/>
+<outline type="rss" text="fal.ai Blog" title="fal.ai Blog" xmlUrl="https://blog.fal.ai/rss/" htmlUrl="https://blog.fal.ai/"/>
+<outline type="rss" text="Fanael&#x27;s random ruminations" title="Fanael&#x27;s random ruminations" xmlUrl="https://fanael.github.io/feed.xml" htmlUrl="https://fanael.github.io/"/>
+<outline type="rss" text="Fast. Faster. Freak" title="Fast. Faster. Freak" xmlUrl="https://bitcharmer.blogspot.com/feeds/posts/default" htmlUrl="https://bitcharmer.blogspot.com/"/>
+<outline type="rss" text="feaneron" title="feaneron" xmlUrl="https://feaneron.com/feed/" htmlUrl="https://feaneron.com/"/>
+<outline type="rss" text="Feng Yuan (袁峰)" title="Feng Yuan (袁峰)" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fyuan/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fyuan"/>
+<outline type="rss" text="Fernando Simões" title="Fernando Simões" xmlUrl="https://frn.sh/index.xml" htmlUrl="https://frn.sh/"/>
+<outline type="rss" text="filiph.net/text" title="filiph.net/text" xmlUrl="https://filiph.net/text/atom.xml" htmlUrl="https://filiph.net/text"/>
+<outline type="rss" text="Floe Blog" title="Floe Blog" xmlUrl="https://floedb.ai/blog/rss.xml" htmlUrl="https://floedb.ai/blog"/>
+<outline type="rss" text="Follow me down the optimization rabbit hole" title="Follow me down the optimization rabbit hole" xmlUrl="https://bitbanksoftware.blogspot.com/feeds/posts/default" htmlUrl="https://bitbanksoftware.blogspot.com/"/>
+<outline type="rss" text="ForrestTheWoods" title="ForrestTheWoods" xmlUrl="https://www.forrestthewoods.com/rss.xml" htmlUrl="https://forrestthewoods.com/"/>
+<outline type="rss" text="Forward Scattering" title="Forward Scattering" xmlUrl="http://forwardscattering.org/rss.xml" htmlUrl="https://forwardscattering.org/"/>
+<outline type="rss" text="Founder&#x27;s blog" title="Founder&#x27;s blog" xmlUrl="https://www.jitbit.com/alexblog/rss/" htmlUrl="https://jitbit.com/alexblog"/>
+<outline type="rss" text="Frank DENIS random thoughts." title="Frank DENIS random thoughts." xmlUrl="https://00f.net/atom.xml" htmlUrl="https://00f.net/"/>
+<outline type="rss" text="Fredrik Johansson&#x27;s blog" title="Fredrik Johansson&#x27;s blog" xmlUrl="https://fredrikj.net/blog/rss.xml" htmlUrl="https://fredrikj.net/blog"/>
+<outline type="rss" text="Free Associations" title="Free Associations" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/freeassociations/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/freeassociations"/>
+<outline type="rss" text="Funny, It Worked Last Time" title="Funny, It Worked Last Time" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ryanmy/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ryanmy"/>
+<outline type="rss" text="Futhark Developer Blog" title="Futhark Developer Blog" xmlUrl="https://futhark-lang.org/atom.xml" htmlUrl="https://futhark-lang.org/"/>
+<outline type="rss" text="Gabriel’s Blog" title="Gabriel’s Blog" xmlUrl="https://gab-menezes.github.io/feed.xml" htmlUrl="https://gab-menezes.github.io/"/>
+<outline type="rss" text="Gamozo Labs Blog" title="Gamozo Labs Blog" xmlUrl="https://gamozolabs.github.io/feed.xml" htmlUrl="https://gamozolabs.github.io/"/>
+<outline type="rss" text="Gaurav Seth&#x27;s WebLog" title="Gaurav Seth&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/gauravseth/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/gauravseth"/>
+<outline type="rss" text="Georg Hager&#x27;s Blog" title="Georg Hager&#x27;s Blog" xmlUrl="https://blogs.fau.de/hager/feed" htmlUrl="https://blogs.fau.de/hager"/>
+<outline type="rss" text="Georg&#x27;s Log" title="Georg&#x27;s Log" xmlUrl="https://gms.tf/feeds/all.atom.xml" htmlUrl="https://gms.tf/"/>
+<outline type="rss" text="Gianni Rosato" title="Gianni Rosato" xmlUrl="https://giannirosato.com/atom.xml" htmlUrl="https://giannirosato.com/"/>
+<outline type="rss" text="gingerBill" title="gingerBill" xmlUrl="https://www.gingerbill.org/article/index.xml" htmlUrl="https://gingerbill.org/article"/>
+<outline type="rss" text="glandium.org" title="glandium.org" xmlUrl="https://glandium.org/blog/?feed=atom" htmlUrl="https://glandium.org/blog"/>
+<outline type="rss" text="GNSS C++ solutions" title="GNSS C++ solutions" xmlUrl="https://mklimenko.github.io/feed.xml" htmlUrl="https://mklimenko.github.io/"/>
+<outline type="rss" text="Graham King" title="Graham King" xmlUrl="https://darkcoding.net/index.xml" htmlUrl="https://darkcoding.net/"/>
+<outline type="rss" text="GrayCode" title="GrayCode" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/graycode/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/graycode"/>
+<outline type="rss" text="Guillaume Endignoux" title="Guillaume Endignoux" xmlUrl="https://gendignoux.com/blog/feed.xml" htmlUrl="https://gendignoux.com/blog"/>
+<outline type="rss" text="Haki Benita" title="Haki Benita" xmlUrl="https://hakibenita.com/feeds/all.atom.xml" htmlUrl="https://hakibenita.com/"/>
+<outline type="rss" text="Hamed Ahmadi" title="Hamed Ahmadi" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/haahmadi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/haahmadi"/>
+<outline type="rss" text="Hari&#x27;s Blog" title="Hari&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/harip/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/harip"/>
+<outline type="rss" text="Harri Kaimio’s weblog" title="Harri Kaimio’s weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kaimio/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kaimio"/>
+<outline type="rss" text="Hazelcast" title="Hazelcast" xmlUrl="https://hazelcast.com/feed/" htmlUrl="https://hazelcast.com/"/>
+<outline type="rss" text="Hazim Shafi&#x27;s Blog" title="Hazim Shafi&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hshafi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hshafi"/>
+<outline type="rss" text="Headlands Technologies LLC Blog" title="Headlands Technologies LLC Blog" xmlUrl="https://blog.headlandstech.com/feed/" htmlUrl="https://blog.headlandstech.com/"/>
+<outline type="rss" text="HeeJae&#x27;s Blog" title="HeeJae&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/heejaechang/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/heejaechang"/>
+<outline type="rss" text="Henry Hahn" title="Henry Hahn" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/henryh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/henryh"/>
+<outline type="rss" text="Henry Zhu" title="Henry Zhu" xmlUrl="https://maknee.github.io/feed.xml" htmlUrl="https://maknee.github.io/"/>
+<outline type="rss" text="Here snails go jogging every morning" title="Here snails go jogging every morning" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/banibrata_de/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/banibrata_de"/>
+<outline type="rss" text="Home on KAY SINGH" title="Home on KAY SINGH" xmlUrl="https://singhkays.com/index.xml" htmlUrl="https://singhkays.com/"/>
+<outline type="rss" text="Honza Hubička&#x27;s Blog" title="Honza Hubička&#x27;s Blog" xmlUrl="http://hubicka.blogspot.com/feeds/posts/default" htmlUrl="https://hubicka.blogspot.com/"/>
+<outline type="rss" text="Howie Hilliker&#x27;s blog" title="Howie Hilliker&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/howie_hillikers_blog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/howie_hillikers_blog"/>
+<outline type="rss" text="HPC and Azure Observations and Hints" title="HPC and Azure Observations and Hints" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hpc_and_azure_observations_and_hints/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hpc_and_azure_observations_and_hints"/>
+<outline type="rss" text="HPC matters" title="HPC matters" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/drflop/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/drflop"/>
+<outline type="rss" text="Huon on the internet" title="Huon on the internet" xmlUrl="https://huonw.github.io/blog/atom.xml" htmlUrl="https://huonw.github.io/blog"/>
+<outline type="rss" text="I know the answer (it&#x27;s 42)" title="I know the answer (it&#x27;s 42)" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/abhinaba/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/abhinaba"/>
+<outline type="rss" text="ian erik varatalu" title="ian erik varatalu" xmlUrl="https://iev.ee/rss.xml" htmlUrl="https://iev.ee/"/>
+<outline type="rss" text="Ian Jose&#x27;s WebLog" title="Ian Jose&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ianjo/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ianjo"/>
+<outline type="rss" text="Ian’s Blog" title="Ian’s Blog" xmlUrl="https://ianbarber.blog/feed/" htmlUrl="https://ianbarber.blog/"/>
+<outline type="rss" text="Idle Thoughts" title="Idle Thoughts" xmlUrl="https://rjp.io/blog/rss.xml" htmlUrl="https://rjp.io/blog"/>
+<outline type="rss" text="Igor Ostrovsky" title="Igor Ostrovsky" xmlUrl="http://feeds.feedburner.com/igoro" htmlUrl="https://igoro.com/"/>
+<outline type="rss" text="Il y a du thé renversé au bord de la table, by David &quot;Yoric&quot; Teller" title="Il y a du thé renversé au bord de la table, by David &quot;Yoric&quot; Teller" xmlUrl="https://yoric.github.io/post/index.xml" htmlUrl="https://yoric.github.io/post"/>
+<outline type="rss" text="Incremental Thoughts" title="Incremental Thoughts" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chuckeng/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chuckeng"/>
+<outline type="rss" text="indrajit" title="indrajit" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/indrajit/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/indrajit"/>
+<outline type="rss" text="Inside Java" title="Inside Java" xmlUrl="https://inside.java/feed.xml" htmlUrl="https://inside.java/"/>
+<outline type="rss" text="Inside Skylight" title="Inside Skylight" xmlUrl="https://blog.skylight.io/rss/" htmlUrl="https://blog.skylight.io/"/>
+<outline type="rss" text="int08h" title="int08h" xmlUrl="https://int08h.com/index.xml" htmlUrl="https://int08h.com/"/>
+<outline type="rss" text="IT Manageability" title="IT Manageability" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/corydelamarter/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/corydelamarter"/>
+<outline type="rss" text="Jack Vanlightly" title="Jack Vanlightly" xmlUrl="https://jack-vanlightly.com/blog?format=rss" htmlUrl="https://jack-vanlightly.com/"/>
+<outline type="rss" text="Jacob Tomlinson" title="Jacob Tomlinson" xmlUrl="https://jacobtomlinson.dev/feed.xml" htmlUrl="https://jacobtomlinson.dev/"/>
+<outline type="rss" text="Jacob&#x27;s blog" title="Jacob&#x27;s blog" xmlUrl="https://jacobsherin.com/feed/feed.xml" htmlUrl="https://jacobsherin.com/"/>
+<outline type="rss" text="Jacob’s Tech Tavern" title="Jacob’s Tech Tavern" xmlUrl="https://blog.jacobstechtavern.com/feed" htmlUrl="https://blog.jacobstechtavern.com/"/>
+<outline type="rss" text="James Darpinian Blog" title="James Darpinian Blog" xmlUrl="https://james.darpinian.com/blog/atom.xml" htmlUrl="https://james.darpinian.com/blog"/>
+<outline type="rss" text="Jamie&#x27;s Blog" title="Jamie&#x27;s Blog" xmlUrl="https://blog.changs.co.uk/feeds/all.atom.xml" htmlUrl="https://blog.changs.co.uk/"/>
+<outline type="rss" text="Jan Krivanek" title="Jan Krivanek" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jankrivanek/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jankrivanek"/>
+<outline type="rss" text="Jan-Hendrik Peters’ blog" title="Jan-Hendrik Peters’ blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/japete/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/japete"/>
+<outline type="rss" text="Jason Thorsness Blog" title="Jason Thorsness Blog" xmlUrl="https://www.jasonthorsness.com/rss.xml?v=0" htmlUrl="https://jasonthorsness.com/"/>
+<outline type="rss" text="Jaz&#x27;s Blog" title="Jaz&#x27;s Blog" xmlUrl="https://jazco.dev/atom.xml" htmlUrl="https://jazco.dev/"/>
+<outline type="rss" text="Jcoiffin&#x27;s WebLog" title="Jcoiffin&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jcoiffin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jcoiffin"/>
+<outline type="rss" text="Jean-Baptiste Kempf&#x27;s Website" title="Jean-Baptiste Kempf&#x27;s Website" xmlUrl="https://jbkempf.com/blog/index.xml" htmlUrl="https://jbkempf.com/blog"/>
+<outline type="rss" text="Jeremy&#x27;s Blog" title="Jeremy&#x27;s Blog" xmlUrl="https://www.jeremyong.com/%20/feed.xml" htmlUrl="https://jeremyong.com/"/>
+<outline type="rss" text="Jiange Sun&#x27;s WebLog" title="Jiange Sun&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jianges/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jianges"/>
+<outline type="rss" text="Jimmy May, Aspiring Geek: SQL Server Performance, Best Practices, &amp; Pr" title="Jimmy May, Aspiring Geek: SQL Server Performance, Best Practices, &amp; Pr" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jimmymay/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jimmymay"/>
+<outline type="rss" text="JIT, NGen, and other Managed Code Generation Stuff" title="JIT, NGen, and other Managed Code Generation Stuff" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clrcodegeneration/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/clrcodegeneration"/>
+<outline type="rss" text="joc&#x27;s bLog" title="joc&#x27;s bLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ms_joc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ms_joc"/>
+<outline type="rss" text="Joe Duffy&#x27;s Blog" title="Joe Duffy&#x27;s Blog" xmlUrl="https://joeduffyblog.com/feed.xml" htmlUrl="https://joeduffyblog.com/"/>
+<outline type="rss" text="Joel Sikström" title="Joel Sikström" xmlUrl="https://joelsiks.com/index.xml" htmlUrl="https://joelsiks.com/"/>
+<outline type="rss" text="John Farrier" title="John Farrier" xmlUrl="https://johnfarrier.com/rss.xml" htmlUrl="https://johnfarrier.com/"/>
+<outline type="rss" text="Johnny&#x27;s Software Lab" title="Johnny&#x27;s Software Lab" xmlUrl="https://johnnysswlab.com/feed/" htmlUrl="https://johnnysswlab.com/"/>
+<outline type="rss" text="Jonathan Arns" title="Jonathan Arns" xmlUrl="https://notpeerreviewed.com/atom.xml" htmlUrl="https://notpeerreviewed.com/"/>
+<outline type="rss" text="Jonathan Blow&#x27;s blog" title="Jonathan Blow&#x27;s blog" xmlUrl="http://number-none.com/blow/blog/feed.xml" htmlUrl="https://number-none.com/blow/blog"/>
+<outline type="rss" text="Jonathan Hardwick" title="Jonathan Hardwick" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jonathanh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jonathanh"/>
+<outline type="rss" text="Jono Alderson" title="Jono Alderson" xmlUrl="https://www.jonoalderson.com/feed/" htmlUrl="https://jonoalderson.com/"/>
+<outline type="rss" text="Jordi Villar" title="Jordi Villar" xmlUrl="https://jordivillar.com/rss.xml" htmlUrl="https://jordivillar.com/"/>
+<outline type="rss" text="Jose Reyes&#x27;s Blog" title="Jose Reyes&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/josere/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/josere"/>
+<outline type="rss" text="Josep Rubió Piqué" title="Josep Rubió Piqué" xmlUrl="https://joseprupi.github.io/feed.xml" htmlUrl="https://joseprupi.github.io/"/>
+<outline type="rss" text="Josh Haberman" title="Josh Haberman" xmlUrl="https://blog.reverberate.org/feed.xml" htmlUrl="https://blog.reverberate.org/"/>
+<outline type="rss" text="Joyee Cheung&#x27;s Blog" title="Joyee Cheung&#x27;s Blog" xmlUrl="https://joyeecheung.github.io/blog/atom.xml" htmlUrl="https://joyeecheung.github.io/blog"/>
+<outline type="rss" text="JP Camara" title="JP Camara" xmlUrl="https://jpcamara.com/feed.xml" htmlUrl="https://jpcamara.com/"/>
+<outline type="rss" text="JScript Blog" title="JScript Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jscript/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jscript"/>
+<outline type="rss" text="Juan Cruz Viotti" title="Juan Cruz Viotti" xmlUrl="https://www.jviotti.com/feed.xml" htmlUrl="https://jviotti.com/"/>
+<outline type="rss" text="Juho Snellman&#x27;s Weblog" title="Juho Snellman&#x27;s Weblog" xmlUrl="https://www.snellman.net/blog/rss-index.xml" htmlUrl="https://snellman.net/blog"/>
+<outline type="rss" text="JuliaLang" title="JuliaLang" xmlUrl="https://julialang.org/feed.xml" htmlUrl="https://julialang.org/"/>
+<outline type="rss" text="Justin Blank" title="Justin Blank" xmlUrl="https://justinblank.com/atom.xml" htmlUrl="https://justinblank.com/"/>
+<outline type="rss" text="Kang Su&#x27;s Blog" title="Kang Su&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kangsu/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kangsu"/>
+<outline type="rss" text="Kanwaljeet Singla&#x27;s Weblog" title="Kanwaljeet Singla&#x27;s Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kjsingla/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kjsingla"/>
+<outline type="rss" text="Karthick PK &#x27;s Blog" title="Karthick PK &#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/karthick_pk/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/karthick_pk"/>
+<outline type="rss" text="Ken Jin’s Blog" title="Ken Jin’s Blog" xmlUrl="https://fidget-spinner.github.io/feed.xml" htmlUrl="https://fidget-spinner.github.io/"/>
+<outline type="rss" text="Kevin Montrose" title="Kevin Montrose" xmlUrl="https://kevinmontrose.com/feed/" htmlUrl="https://kevinmontrose.com/"/>
+<outline type="rss" text="Kobzol’s blog" title="Kobzol’s blog" xmlUrl="https://kobzol.github.io/feed.xml" htmlUrl="https://kobzol.github.io/"/>
+<outline type="rss" text="Krister Walfridsson’s blog" title="Krister Walfridsson’s blog" xmlUrl="https://kristerw.github.io/feed.xml" htmlUrl="https://kristerw.github.io/"/>
+<outline type="rss" text="Krzysztof Kowalczyk blog" title="Krzysztof Kowalczyk blog" xmlUrl="https://blog.kowalczyk.info/atom.xml" htmlUrl="https://blog.kowalczyk.info/"/>
+<outline type="rss" text="kvark&#x27;s dev blog" title="kvark&#x27;s dev blog" xmlUrl="http://kvark.github.io/feed.xml" htmlUrl="https://kvark.github.io/"/>
+<outline type="rss" text="L. Pereira" title="L. Pereira" xmlUrl="https://tia.mat.br/posts/rss.xml" htmlUrl="https://tia.mat.br/"/>
+<outline type="rss" text="Lalit Maganti" title="Lalit Maganti" xmlUrl="https://lalitm.com/index.xml" htmlUrl="https://lalitm.com/"/>
+<outline type="rss" text="Larst Of Us" title="Larst Of Us" xmlUrl="https://larstofus.com/feed/" htmlUrl="https://larstofus.com/"/>
+<outline type="rss" text="Lei Mao&#x27;s Log Book" title="Lei Mao&#x27;s Log Book" xmlUrl="https://leimao.github.io/atom.xml" htmlUrl="https://leimao.github.io/"/>
+<outline type="rss" text="Lei.Chat()" title="Lei.Chat()" xmlUrl="https://www.lei.chat/index.xml" htmlUrl="https://lei.chat/"/>
+<outline type="rss" text="Leonard&#x27;s Blog" title="Leonard&#x27;s Blog" xmlUrl="https://arnaud-carre.github.io/feed.xml" htmlUrl="https://arnaud-carre.github.io/"/>
+<outline type="rss" text="Linebender" title="Linebender" xmlUrl="https://linebender.org/atom.xml" htmlUrl="https://linebender.org/"/>
+<outline type="rss" text="LinuxBlog.io" title="LinuxBlog.io" xmlUrl="https://linuxblog.io/feed/" htmlUrl="https://linuxblog.io/"/>
+<outline type="rss" text="Litherum" title="Litherum" xmlUrl="https://litherum.blogspot.com/feeds/posts/default" htmlUrl="https://litherum.blogspot.com/"/>
+<outline type="rss" text="Load Test and Beyond" title="Load Test and Beyond" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/edwinh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/edwinh"/>
+<outline type="rss" text="LOBApps" title="LOBApps" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/lobapps/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/lobapps"/>
+<outline type="rss" text="logdahl.net" title="logdahl.net" xmlUrl="https://logdahl.net/rss.xml" htmlUrl="https://logdahl.net/"/>
+<outline type="rss" text="Lonny Kruger&#x27;s Blog on Visual Studio Team System Load Testing" title="Lonny Kruger&#x27;s Blog on Visual Studio Team System Load Testing" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/lkruger/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/lkruger"/>
+<outline type="rss" text="LTTng Project" title="LTTng Project" xmlUrl="https://lttng.org//blog/feed.xml" htmlUrl="https://lttng.org/i/blog"/>
+<outline type="rss" text="Luca Lombardo" title="Luca Lombardo" xmlUrl="https://lukefleed.xyz/rss.xml" htmlUrl="https://lukefleed.xyz/"/>
+<outline type="rss" text="Luna’s Blog" title="Luna’s Blog" xmlUrl="https://blog.xoria.org/atom.xml" htmlUrl="https://blog.xoria.org/"/>
+<outline type="rss" text="Maarten&#x27;s blog" title="Maarten&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/maartenb/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/maartenb"/>
+<outline type="rss" text="Made of Bugs" title="Made of Bugs" xmlUrl="https://blog.nelhage.com/atom.xml" htmlUrl="https://blog.nelhage.com/post"/>
+<outline type="rss" text="MADHU@MICROSOFT BLOG" title="MADHU@MICROSOFT BLOG" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/madhuponduru/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/madhuponduru"/>
+<outline type="rss" text="Mahipal Kante&#x27;s Blog on Visual Studio 2010" title="Mahipal Kante&#x27;s Blog on Visual Studio 2010" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mahipalkante/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mahipalkante"/>
+<outline type="rss" text="Maister&#x27;s Graphics Adventures" title="Maister&#x27;s Graphics Adventures" xmlUrl="https://themaister.net/blog/feed/" htmlUrl="https://themaister.net/blog"/>
+<outline type="rss" text="malisper.me" title="malisper.me" xmlUrl="https://malisper.me/feed/" htmlUrl="https://malisper.me/"/>
+<outline type="rss" text="Manticore Blog" title="Manticore Blog" xmlUrl="https://manticoresearch.com/blog/index.xml" htmlUrl="https://manticoresearch.com/blog"/>
+<outline type="rss" text="Marc Brooker&#x27;s Blog" title="Marc Brooker&#x27;s Blog" xmlUrl="https://brooker.co.za/blog/atom.xml" htmlUrl="https://brooker.co.za/blog"/>
+<outline type="rss" text="Marek&#x27;s idea of the day" title="Marek&#x27;s idea of the day" xmlUrl="https://idea.popcount.org/rss.xml" htmlUrl="https://idea.popcount.org/"/>
+<outline type="rss" text="Margarita Naumova&#x27;s life in SQL" title="Margarita Naumova&#x27;s life in SQL" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/magi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/magi"/>
+<outline type="rss" text="MarioHewardt" title="MarioHewardt" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mariohewardt/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mariohewardt"/>
+<outline type="rss" text="Martin Leitner-Ankerl" title="Martin Leitner-Ankerl" xmlUrl="https://martin.ankerl.com/feed.xml" htmlUrl="https://martin.ankerl.com/"/>
+<outline type="rss" text="Marvin Hagemeister" title="Marvin Hagemeister" xmlUrl="https://marvinh.dev/feed.xml" htmlUrl="https://marvinh.dev/"/>
+<outline type="rss" text="MaskRay" title="MaskRay" xmlUrl="https://maskray.me/blog/atom.xml" htmlUrl="https://maskray.me/blog"/>
+<outline type="rss" text="Mathieu Ropert" title="Mathieu Ropert" xmlUrl="https://mropert.github.io/feed.xml" htmlUrl="https://mropert.github.io/"/>
+<outline type="rss" text="Matt Connew’s Weblog" title="Matt Connew’s Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mconnew/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mconnew"/>
+<outline type="rss" text="Matt Godbolt’s blog" title="Matt Godbolt’s blog" xmlUrl="https://xania.org/feed.atom" htmlUrl="https://xania.org/"/>
+<outline type="rss" text="Matt Keeter" title="Matt Keeter" xmlUrl="https://www.mattkeeter.com/atom.xml" htmlUrl="https://mattkeeter.com/"/>
+<outline type="rss" text="Matt Stuchlik" title="Matt Stuchlik" xmlUrl="https://blog.mattstuchlik.com/feed.xml" htmlUrl="https://blog.mattstuchlik.com/"/>
+<outline type="rss" text="Matthew Plant&#x27;s Blog" title="Matthew Plant&#x27;s Blog" xmlUrl="https://maplant.com/rss.xml" htmlUrl="https://maplant.com/"/>
+<outline type="rss" text="Max Bernstein&#x27;s Blog" title="Max Bernstein&#x27;s Blog" xmlUrl="https://bernsteinbear.com/feed.xml" htmlUrl="https://bernsteinbear.com/"/>
+<outline type="rss" text="Max De Marzi" title="Max De Marzi" xmlUrl="https://maxdemarzi.com/feed/" htmlUrl="https://maxdemarzi.com/"/>
+<outline type="rss" text="Max Slater" title="Max Slater" xmlUrl="https://thenumb.at/index.xml" htmlUrl="https://thenumb.at/"/>
+<outline type="rss" text="mcyoung" title="mcyoung" xmlUrl="https://mcyoung.xyz/atom.xml" htmlUrl="https://mcyoung.xyz/"/>
+<outline type="rss" text="Mert&#x27;s debug and development shop" title="Mert&#x27;s debug and development shop" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mert/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mert"/>
+<outline type="rss" text="mgoldin&#x27;s blog" title="mgoldin&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mgoldin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mgoldin"/>
+<outline type="rss" text="mgrichard" title="mgrichard" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mgrichard/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mgrichard"/>
+<outline type="rss" text="Michael Eiler" title="Michael Eiler" xmlUrl="https://blog.eiler.eu/index.xml" htmlUrl="https://blog.eiler.eu/"/>
+<outline type="rss" text="Michael Kleef ::: MSFT" title="Michael Kleef ::: MSFT" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mkleef/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mkleef"/>
+<outline type="rss" text="Michael Taute&#x27;s Blog" title="Michael Taute&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mtaute/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mtaute"/>
+<outline type="rss" text="microkerneldude" title="microkerneldude" xmlUrl="https://microkerneldude.org/feed/" htmlUrl="https://microkerneldude.org/"/>
+<outline type="rss" text="Microsoft Bob" title="Microsoft Bob" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoftbob/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoftbob"/>
+<outline type="rss" text="Microsoft Dynamics NAV Sustained Engineering Team Blog" title="Microsoft Dynamics NAV Sustained Engineering Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoft_dynamics_nav_sustained_engineering/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoft_dynamics_nav_sustained_engineering"/>
+<outline type="rss" text="Microsoft project code named &quot;Velocity&quot;" title="Microsoft project code named &quot;Velocity&quot;" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/velocity/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/velocity"/>
+<outline type="rss" text="Microsoft SQLCAT ISV Program Management Team" title="Microsoft SQLCAT ISV Program Management Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mssqlisv/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mssqlisv"/>
+<outline type="rss" text="Mike Blumenkrantz" title="Mike Blumenkrantz" xmlUrl="https://www.supergoodcode.com/feed.xml" htmlUrl="https://supergoodcode.com/"/>
+<outline type="rss" text="Mike Lagase" title="Mike Lagase" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mikelag/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mikelag"/>
+<outline type="rss" text="Mike McIntyre&#x27;s Blog" title="Mike McIntyre&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mmcintyr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mmcintyr"/>
+<outline type="rss" text="Mike Volodarsky&#x27;s WebLog" title="Mike Volodarsky&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mvolo/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mvolo"/>
+<outline type="rss" text="minidump.net" title="minidump.net" xmlUrl="https://minidump.net/index.xml" htmlUrl="https://minidump.net/"/>
+<outline type="rss" text="Minutes on BI" title="Minutes on BI" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/minutes_on_bi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/minutes_on_bi"/>
+<outline type="rss" text="Mitchell Hashimoto" title="Mitchell Hashimoto" xmlUrl="https://mitchellh.com/feed.xml" htmlUrl="https://mitchellh.com/"/>
+<outline type="rss" text="Modular Blog" title="Modular Blog" xmlUrl="https://www.modular.com/blog/rss.xml" htmlUrl="https://modular.com/blog"/>
+<outline type="rss" text="Mohammed Abubakr&#x27;s take on Application Performance" title="Mohammed Abubakr&#x27;s take on Application Performance" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfdude/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfdude"/>
+<outline type="rss" text="Moments in Graphics" title="Moments in Graphics" xmlUrl="https://momentsingraphics.de/RSS.xml" htmlUrl="https://momentsingraphics.de/"/>
+<outline type="rss" text="mrale.ph" title="mrale.ph" xmlUrl="https://mrale.ph/atom.xml" htmlUrl="https://mrale.ph/"/>
+<outline type="rss" text="mrb&#x27;s blog" title="mrb&#x27;s blog" xmlUrl="http://blog.zorinaq.com/feed-atom.xml" htmlUrl="https://blog.zorinaq.com/"/>
+<outline type="rss" text="MSSQL Tiger Team" title="MSSQL Tiger Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sql_server_team/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sql_server_team"/>
+<outline type="rss" text="Musings on computer systems" title="Musings on computer systems" xmlUrl="https://buttondown.com/nelhage/rss" htmlUrl="https://buttondown.com/nelhage"/>
+<outline type="rss" text="My Adventures with Microsoft Technologies" title="My Adventures with Microsoft Technologies" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rnarayan/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rnarayan"/>
+<outline type="rss" text="My Code Does What?!" title="My Code Does What?!" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chrissc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chrissc"/>
+<outline type="rss" text="my Timotimo \this" title="my Timotimo \this" xmlUrl="https://wakelift.de/rss/" htmlUrl="https://wakelift.de/"/>
+<outline type="rss" text="nablag ·" title="nablag ·" xmlUrl="https://www.nablag.com/atom.xml" htmlUrl="https://nablag.com/"/>
+<outline type="rss" text="naga" title="naga" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/naga/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/naga"/>
+<outline type="rss" text="Nam, Seungho&#x27;s Blog" title="Nam, Seungho&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nevermet/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nevermet"/>
+<outline type="rss" text="Nate Berkopec" title="Nate Berkopec" xmlUrl="https://www.nateberkopec.com/feed.xml" htmlUrl="https://nateberkopec.com/"/>
+<outline type="rss" text="Nav supporter&#x27;s blog" title="Nav supporter&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nav_developer/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nav_developer"/>
+<outline type="rss" text="Neil Henning" title="Neil Henning" xmlUrl="https://www.neilhenning.dev/index.xml" htmlUrl="https://neilhenning.dev/"/>
+<outline type="rss" text="Nemanja Mijailovic’s Blog" title="Nemanja Mijailovic’s Blog" xmlUrl="https://mijailovic.net/feed.xml" htmlUrl="https://mijailovic.net/"/>
+<outline type="rss" text="neXpert Performance Tool" title="neXpert Performance Tool" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nexpert/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nexpert"/>
+<outline type="rss" text="Nibble Stew" title="Nibble Stew" xmlUrl="https://nibblestew.blogspot.com/feeds/posts/default" htmlUrl="https://nibblestew.blogspot.com/"/>
+<outline type="rss" text="Nicholas Nethercote" title="Nicholas Nethercote" xmlUrl="https://nnethercote.github.io/feed.xml" htmlUrl="https://nnethercote.github.io/"/>
+<outline type="rss" text="Nick Craver" title="Nick Craver" xmlUrl="https://nickcraver.com/blog/feed.xml" htmlUrl="https://nickcraver.com/blog"/>
+<outline type="rss" text="Nick Eales’ blog" title="Nick Eales’ blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/neales/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/neales"/>
+<outline type="rss" text="nickb.dev" title="nickb.dev" xmlUrl="https://nickb.dev/index.xml" htmlUrl="https://nickb.dev/"/>
+<outline type="rss" text="Nicole Sullivan" title="Nicole Sullivan" xmlUrl="https://www.stubbornella.org/feed/" htmlUrl="https://stubbornella.org/"/>
+<outline type="rss" text="niconiconi&#x27;s blog" title="niconiconi&#x27;s blog" xmlUrl="https://niconiconi.neocities.org/index.xml" htmlUrl="https://niconiconi.neocities.org/"/>
+<outline type="rss" text="nicula.xyz blog" title="nicula.xyz blog" xmlUrl="https://nicula.xyz/blog/index.xml" htmlUrl="https://nicula.xyz/"/>
+<outline type="rss" text="nikic&#x27;s blog" title="nikic&#x27;s blog" xmlUrl="https://www.npopov.com/rss.xml" htmlUrl="https://npopov.com/"/>
+<outline type="rss" text="nkamkolkar" title="nkamkolkar" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nkamkolkar/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nkamkolkar"/>
+<outline type="rss" text="Noteflakes" title="Noteflakes" xmlUrl="https://noteflakes.com/feeds/rss" htmlUrl="https://noteflakes.com/"/>
+<outline type="rss" text="Notes from a Platforms Premier Field Engineer" title="Notes from a Platforms Premier Field Engineer" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertsmith/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertsmith"/>
+<outline type="rss" text="Notes from SQL Server Premier Field Engineer" title="Notes from SQL Server Premier Field Engineer" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfe/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfe"/>
+<outline type="rss" text="Notes on computers, programming and all the stuff" title="Notes on computers, programming and all the stuff" xmlUrl="http://wmula.blogspot.com/feeds/posts/default" htmlUrl="https://wmula.blogspot.com/"/>
+<outline type="rss" text="NRK&#x27;s Website" title="NRK&#x27;s Website" xmlUrl="https://nrk.neocities.org/rss.xml" htmlUrl="https://nrk.neocities.org/"/>
+<outline type="rss" text="NSBlog" title="NSBlog" xmlUrl="https://www.mikeash.com/pyblog/rss.py" htmlUrl="https://mikeash.com/pyblog"/>
+<outline type="rss" text="Ntdebugging Blog" title="Ntdebugging Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ntdebugging/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ntdebugging"/>
+<outline type="rss" text="O zarządzaniu, wdrażaniu i utrzymaniu systemów Windows" title="O zarządzaniu, wdrażaniu i utrzymaniu systemów Windows" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pgardy/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pgardy"/>
+<outline type="rss" text="Ocramius&#x27; blog" title="Ocramius&#x27; blog" xmlUrl="https://ocramius.github.io/atom.xml" htmlUrl="https://ocramius.github.io/"/>
+<outline type="rss" text="Octave Larose" title="Octave Larose" xmlUrl="https://octavelarose.github.io/rss.xml" htmlUrl="https://octavelarose.github.io/"/>
+<outline type="rss" text="Offending the testing gods..." title="Offending the testing gods..." xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rogeorge/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rogeorge"/>
+<outline type="rss" text="Old Blog 1" title="Old Blog 1" xmlUrl="https://1f604.blogspot.com/feeds/posts/default" htmlUrl="https://1f604.blogspot.com/"/>
+<outline type="rss" text="On the Edge of Ruby" title="On the Edge of Ruby" xmlUrl="https://eregon.me/blog/feed.xml" htmlUrl="https://eregon.me/blog"/>
+<outline type="rss" text="Optimizing Sharepoint" title="Optimizing Sharepoint" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/waynemo/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/waynemo"/>
+<outline type="rss" text="Orange Kiwi" title="Orange Kiwi" xmlUrl="https://www.orange-kiwi.com/index.xml" htmlUrl="https://orange-kiwi.com/"/>
+<outline type="rss" text="orlp.net" title="orlp.net" xmlUrl="https://orlp.net/blog/atom.xml" htmlUrl="https://orlp.net/blog"/>
+<outline type="rss" text="osor.io" title="osor.io" xmlUrl="https://osor.io/feed.xml" htmlUrl="https://osor.io/"/>
+<outline type="rss" text="Pankaj Mittal [MSFT]" title="Pankaj Mittal [MSFT]" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pamitt/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pamitt"/>
+<outline type="rss" text="panthema.net" title="panthema.net" xmlUrl="https://panthema.net/xmlfeed/weblog-atom10.xml" htmlUrl="https://panthema.net/"/>
+<outline type="rss" text="ParadeDB" title="ParadeDB" xmlUrl="https://www.paradedb.com/feed.xml" htmlUrl="https://paradedb.com/"/>
+<outline type="rss" text="Parag&#x27;s Weblog" title="Parag&#x27;s Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/paraga/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/paraga"/>
+<outline type="rss" text="Parallel Development in Visual Studio" title="Parallel Development in Visual Studio" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/visualizeparallel/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/visualizeparallel"/>
+<outline type="rss" text="Parallel Programming in Native Code" title="Parallel Programming in Native Code" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nativeconcurrency/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nativeconcurrency"/>
+<outline type="rss" text="Pardon the Interrupt" title="Pardon the Interrupt" xmlUrl="https://mattsills.github.io/atom.xml" htmlUrl="https://mattsills.github.io/"/>
+<outline type="rss" text="PathToPerformance" title="PathToPerformance" xmlUrl="https://miguelraz.github.io/feed.xml" htmlUrl="https://miguelraz.github.io/"/>
+<outline type="rss" text="Paul Calvano" title="Paul Calvano" xmlUrl="https://paulcalvano.com/feed.xml" htmlUrl="https://paulcalvano.com/"/>
+<outline type="rss" text="Paul Irish" title="Paul Irish" xmlUrl="https://feeds.feedburner.com/paul-irish" htmlUrl="https://paulirish.com/"/>
+<outline type="rss" text="Paul Khuong: some Lisp" title="Paul Khuong: some Lisp" xmlUrl="https://pvk.ca/atom.xml" htmlUrl="https://pvk.ca/"/>
+<outline type="rss" text="Pavel Panchekha’s Blog" title="Pavel Panchekha’s Blog" xmlUrl="https://pavpanchekha.com/rss.xml" htmlUrl="https://pavpanchekha.com/"/>
+<outline type="rss" text="Pedram Rezaei" title="Pedram Rezaei" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pedram/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pedram"/>
+<outline type="rss" text="PerfGuide" title="PerfGuide" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfguide/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfguide"/>
+<outline type="rss" text="PERFGURU" title="PERFGURU" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfguru/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfguru"/>
+<outline type="rss" text="Performance and Diagnostics" title="Performance and Diagnostics" xmlUrl="https://devblogs.microsoft.com/performance-diagnostics/feed/" htmlUrl="https://devblogs.microsoft.com/performance-diagnostics"/>
+<outline type="rss" text="Performance is a Feature!" title="Performance is a Feature!" xmlUrl="https://mattwarren.org/atom.xml" htmlUrl="https://mattwarren.org/"/>
+<outline type="rss" text="Performance Matters" title="Performance Matters" xmlUrl="https://travisdowns.github.io/feed.xml" htmlUrl="https://travisdowns.github.io/"/>
+<outline type="rss" text="Perfview Command for Capturing Automated High CPU Dumps" title="Perfview Command for Capturing Automated High CPU Dumps" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/highcpucapture/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/highcpucapture"/>
+<outline type="rss" text="PerfWorld.com" title="PerfWorld.com" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfworld/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/perfworld"/>
+<outline type="rss" text="Petabridge: Beyond HTTP" title="Petabridge: Beyond HTTP" xmlUrl="https://petabridge.com/blog/feed.xml" htmlUrl="https://petabridge.com/blog"/>
+<outline type="rss" text="Peter Mbanugo" title="Peter Mbanugo" xmlUrl="https://pmbanugo.me/rss.xml" htmlUrl="https://pmbanugo.me/"/>
+<outline type="rss" text="Peter Zhu" title="Peter Zhu" xmlUrl="https://blog.peterzhu.ca/feed.xml" htmlUrl="https://blog.peterzhu.ca/"/>
+<outline type="rss" text="peteronprogramming" title="peteronprogramming" xmlUrl="https://peteronprogramming.wordpress.com/feed/" htmlUrl="https://peteronprogramming.wordpress.com/"/>
+<outline type="rss" text="pganalyze Blog" title="pganalyze Blog" xmlUrl="https://pganalyze.com/feed.xml" htmlUrl="https://pganalyze.com/blog"/>
+<outline type="rss" text="Phil Pearl&#x27;s Blog" title="Phil Pearl&#x27;s Blog" xmlUrl="https://philpearl.github.io/index.xml" htmlUrl="https://philpearl.github.io/"/>
+<outline type="rss" text="Phil&#x27;s Blog" title="Phil&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/philpenn/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/philpenn"/>
+<outline type="rss" text="Philip Walton" title="Philip Walton" xmlUrl="https://feeds.feedburner.com/philipwalton" htmlUrl="https://philipwalton.com/"/>
+<outline type="rss" text="Philippe Gaultier&#x27;s blog" title="Philippe Gaultier&#x27;s blog" xmlUrl="https://gaultier.github.io/blog/feed.xml" htmlUrl="https://gaultier.github.io/blog"/>
+<outline type="rss" text="phiresky&#x27;s blog" title="phiresky&#x27;s blog" xmlUrl="https://phiresky.github.io/blog/atom.xml" htmlUrl="https://phiresky.github.io/blog"/>
+<outline type="rss" text="PhotoSauce Blog" title="PhotoSauce Blog" xmlUrl="https://photosauce.net/blog/feed/atom/" htmlUrl="https://photosauce.net/"/>
+<outline type="rss" text="phpied.com" title="phpied.com" xmlUrl="https://www.phpied.com/feed/" htmlUrl="https://phpied.com/"/>
+<outline type="rss" text="Pigs Can Fly" title="Pigs Can Fly" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pigscanfly/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pigscanfly"/>
+<outline type="rss" text="PIX on Windows" title="PIX on Windows" xmlUrl="https://devblogs.microsoft.com/pix/feed/" htmlUrl="https://devblogs.microsoft.com/pix"/>
+<outline type="rss" text="pixelcluster’s GPU blog" title="pixelcluster’s GPU blog" xmlUrl="https://pixelcluster.dev/feed.xml" htmlUrl="https://pixelcluster.dev/"/>
+<outline type="rss" text="Platformatic Blog" title="Platformatic Blog" xmlUrl="https://blog.platformatic.dev/rss.xml" htmlUrl="https://blog.platformatic.dev/"/>
+<outline type="rss" text="Pointers Gone Wild" title="Pointers Gone Wild" xmlUrl="https://pointersgonewild.com/rss.xml" htmlUrl="https://pointersgonewild.com/"/>
+<outline type="rss" text="PostgresAI" title="PostgresAI" xmlUrl="https://postgres.ai/blog/atom.xml" htmlUrl="https://postgres.ai/blog"/>
+<outline type="rss" text="Preshing on Programming" title="Preshing on Programming" xmlUrl="https://preshing.com/feed" htmlUrl="https://preshing.com/"/>
+<outline type="rss" text="Probably Dance" title="Probably Dance" xmlUrl="https://probablydance.com/feed/" htmlUrl="https://probablydance.com/"/>
+<outline type="rss" text="Programming tidbits: store &amp; retrieve" title="Programming tidbits: store &amp; retrieve" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/oanapl/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/oanapl"/>
+<outline type="rss" text="purplesyringa&#x27;s blog" title="purplesyringa&#x27;s blog" xmlUrl="https://purplesyringa.moe/blog/feed.rss" htmlUrl="https://purplesyringa.moe/blog"/>
+<outline type="rss" text="PyPy" title="PyPy" xmlUrl="https://pypy.org/rss.xml" htmlUrl="https://pypy.org/"/>
+<outline type="rss" text="Python⇒Speed" title="Python⇒Speed" xmlUrl="https://pythonspeed.com/atom.xml" htmlUrl="https://pythonspeed.com/"/>
+<outline type="rss" text="QuestDB Blog" title="QuestDB Blog" xmlUrl="https://questdb.com/rss.xml" htmlUrl="https://questdb.com/blog"/>
+<outline type="rss" text="RabbitMQ Blog" title="RabbitMQ Blog" xmlUrl="https://www.rabbitmq.com/blog/atom.xml" htmlUrl="https://rabbitmq.com/blog"/>
+<outline type="rss" text="Rafat Sarosh" title="Rafat Sarosh" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rafats/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rafats"/>
+<outline type="rss" text="Rails at Scale" title="Rails at Scale" xmlUrl="https://railsatscale.com/feed.xml" htmlUrl="https://railsatscale.com/"/>
+<outline type="rss" text="rajeshkumarnch" title="rajeshkumarnch" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rajeshkumarnch/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rajeshkumarnch"/>
+<outline type="rss" text="rakyll.org" title="rakyll.org" xmlUrl="https://rakyll.org/index.xml" htmlUrl="https://rakyll.org/"/>
+<outline type="rss" text="Random ASCII" title="Random ASCII" xmlUrl="https://randomascii.wordpress.com/feed/" htmlUrl="https://randomascii.wordpress.com/"/>
+<outline type="rss" text="Random, Happy Dev Thoughts" title="Random, Happy Dev Thoughts" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/random_happy_dev_thoughts/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/random_happy_dev_thoughts"/>
+<outline type="rss" text="Randomisation" title="Randomisation" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/oren/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/oren"/>
+<outline type="rss" text="RasterGrid" title="RasterGrid" xmlUrl="https://www.rastergrid.com/feed/" htmlUrl="https://rastergrid.com/"/>
+<outline type="rss" text="Readyset Blog" title="Readyset Blog" xmlUrl="https://readyset.io/blog/rss.xml" htmlUrl="https://readyset.io/blog"/>
+<outline type="rss" text="RealTime Data Compression" title="RealTime Data Compression" xmlUrl="http://feeds.feedburner.com/FastDataCompression" htmlUrl="https://fastcompression.blogspot.com/"/>
+<outline type="rss" text="Richard Cocks" title="Richard Cocks" xmlUrl="https://blog.eterm.uk/feed.xml" htmlUrl="https://blog.eterm.uk/"/>
+<outline type="rss" text="Richard Geldreich&#x27;s Blog" title="Richard Geldreich&#x27;s Blog" xmlUrl="https://richg42.blogspot.com/feeds/posts/default" htmlUrl="https://richg42.blogspot.com/"/>
+<outline type="rss" text="Rick Brewster&#x27;s blog" title="Rick Brewster&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rickbrew/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rickbrew"/>
+<outline type="rss" text="Rick Rainey" title="Rick Rainey" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rickrain/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rickrain"/>
+<outline type="rss" text="Rico Mariani&#x27;s Performance Tidbits" title="Rico Mariani&#x27;s Performance Tidbits" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ricom/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ricom"/>
+<outline type="rss" text="Riham Selim&#x27;s Blog" title="Riham Selim&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rihamselim/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rihamselim"/>
+<outline type="rss" text="Risman Adnan Mattotorang" title="Risman Adnan Mattotorang" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/risman/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/risman"/>
+<outline type="rss" text="Ritesh Oedayrajsingh Varma" title="Ritesh Oedayrajsingh Varma" xmlUrl="https://rovarma.com/rss.xml" htmlUrl="https://rovarma.com/"/>
+<outline type="rss" text="Robin&#x27;s SharePoint blog" title="Robin&#x27;s SharePoint blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rmeure/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rmeure"/>
+<outline type="rss" text="Robotic Pandas" title="Robotic Pandas" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sean_mcdirmid/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sean_mcdirmid"/>
+<outline type="rss" text="RocksDB" title="RocksDB" xmlUrl="https://rocksdb.org/feed.xml" htmlUrl="https://rocksdb.org/blog"/>
+<outline type="rss" text="RoRvsWild&#x27;s blog" title="RoRvsWild&#x27;s blog" xmlUrl="https://www.rorvswild.com/blog.rss" htmlUrl="https://rorvswild.com/blog"/>
+<outline type="rss" text="Rubel&#x27;s Blog" title="Rubel&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rubel/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rubel"/>
+<outline type="rss" text="Ruby and Rust developer specializing in backend performance" title="Ruby and Rust developer specializing in backend performance" xmlUrl="https://pawelurbanek.com/feed.xml" htmlUrl="https://pawelurbanek.com/"/>
+<outline type="rss" text="Rust GPU Blog" title="Rust GPU Blog" xmlUrl="https://rust-gpu.github.io/blog/atom.xml" htmlUrl="https://rust-gpu.github.io/blog"/>
+<outline type="rss" text="Sajay&#x27;s Blog" title="Sajay&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sajay/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sajay"/>
+<outline type="rss" text="Sakthi&#x27;s SQL Server Channel" title="Sakthi&#x27;s SQL Server Channel" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlsakthi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlsakthi"/>
+<outline type="rss" text="salykova" title="salykova" xmlUrl="https://salykova.github.io/feed.xml" htmlUrl="https://salykova.github.io/"/>
+<outline type="rss" text="Sam Estep" title="Sam Estep" xmlUrl="https://samestep.com/rss.xml" htmlUrl="https://samestep.com/"/>
+<outline type="rss" text="Sam Saffron" title="Sam Saffron" xmlUrl="https://samsaffron.com/feed.xml" htmlUrl="https://samsaffron.com/"/>
+<outline type="rss" text="samwho.dev" title="samwho.dev" xmlUrl="https://samwho.dev/rss.xml" htmlUrl="https://samwho.dev/"/>
+<outline type="rss" text="Savio s Blog" title="Savio s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/saviofigueiredo/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/saviofigueiredo"/>
+<outline type="rss" text="scaramanga" title="scaramanga" xmlUrl="https://giannitedesco.github.io/feed.xml" htmlUrl="https://giannitedesco.github.io/"/>
+<outline type="rss" text="scarroll&#x27;s Blog" title="scarroll&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scarroll/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scarroll"/>
+<outline type="rss" text="Scattered Thoughts" title="Scattered Thoughts" xmlUrl="https://www.scattered-thoughts.net/atom.xml" htmlUrl="https://scattered-thoughts.net/"/>
+<outline type="rss" text="Schneems" title="Schneems" xmlUrl="https://schneems.com/feed.xml" htmlUrl="https://schneems.com/"/>
+<outline type="rss" text="Scott Holden&#x27;s Blog" title="Scott Holden&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scottholden/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scottholden"/>
+<outline type="rss" text="Sean Heelan&#x27;s Blog" title="Sean Heelan&#x27;s Blog" xmlUrl="https://sean.heelan.io/feed/" htmlUrl="https://sean.heelan.io/"/>
+<outline type="rss" text="Sean Lumley&#x27;s Blog" title="Sean Lumley&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slumley/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slumley"/>
+<outline type="rss" text="Sebastian Witowski" title="Sebastian Witowski" xmlUrl="https://switowski.com/feed.xml" htmlUrl="https://switowski.com/"/>
+<outline type="rss" text="Serdar Doğruyol" title="Serdar Doğruyol" xmlUrl="https://serdardogruyol.com/feed.xml" htmlUrl="https://serdardogruyol.com/"/>
+<outline type="rss" text="Serge Skoredin" title="Serge Skoredin" xmlUrl="https://skoredin.pro/rss.xml" htmlUrl="https://skoredin.pro/blog"/>
+<outline type="rss" text="Sergey &quot;Shnatsel&quot; Davidoff" title="Sergey &quot;Shnatsel&quot; Davidoff" xmlUrl="https://shnatsel.github.io/atom.xml" htmlUrl="https://shnatsel.github.io/"/>
+<outline type="rss" text="shanyu" title="shanyu" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shanyu/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shanyu"/>
+<outline type="rss" text="Sharad Cornejo Altuzar&#x27;s blog" title="Sharad Cornejo Altuzar&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shacorn/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shacorn"/>
+<outline type="rss" text="SharePoint MinimaList Blog" title="SharePoint MinimaList Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rgullick/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rgullick"/>
+<outline type="rss" text="SharePoint Strategery" title="SharePoint Strategery" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sharepoint_strategery/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sharepoint_strategery"/>
+<outline type="rss" text="Sharepoint изнутри" title="Sharepoint изнутри" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tatianasv/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tatianasv"/>
+<outline type="rss" text="Shenanigans with SharePoint" title="Shenanigans with SharePoint" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mimorr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mimorr"/>
+<outline type="rss" text="Silverlight for Windows Phone Performance team blog" title="Silverlight for Windows Phone Performance team blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slmperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slmperf"/>
+<outline type="rss" text="Silverlight Performance Blog" title="Silverlight Performance Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slperf"/>
+<outline type="rss" text="SilverLite" title="SilverLite" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/seema/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/seema"/>
+<outline type="rss" text="Simon Eskildsen" title="Simon Eskildsen" xmlUrl="https://sirupsen.com/atom.xml" htmlUrl="https://sirupsen.com/"/>
+<outline type="rss" text="Simon Marlow" title="Simon Marlow" xmlUrl="https://simonmar.github.io/atom.xml" htmlUrl="https://simonmar.github.io/"/>
+<outline type="rss" text="SixteenBPP Blog" title="SixteenBPP Blog" xmlUrl="https://16bpp.net/feed/" htmlUrl="https://16bpp.net/blog"/>
+<outline type="rss" text="Slava Oks&#x27;s WebLog" title="Slava Oks&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slavao/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/slavao"/>
+<outline type="rss" text="Small Datum" title="Small Datum" xmlUrl="https://smalldatum.blogspot.com/feeds/posts/default" htmlUrl="https://smalldatum.blogspot.com/"/>
+<outline type="rss" text="smolnero" title="smolnero" xmlUrl="https://smolnero.com/posts_feed" htmlUrl="https://smolnero.com/"/>
+<outline type="rss" text="Sneller" title="Sneller" xmlUrl="https://sneller.ai/index.xml" htmlUrl="https://sneller.ai/"/>
+<outline type="rss" text="Solidean" title="Solidean" xmlUrl="https://solidean.com/blog/atom.xml" htmlUrl="https://solidean.com/blog"/>
+<outline type="rss" text="Some Assembly Required" title="Some Assembly Required" xmlUrl="https://mindfruit.co.uk/index.xml" htmlUrl="https://mindfruit.co.uk/"/>
+<outline type="rss" text="Space Intentionally Left Blank" title="Space Intentionally Left Blank" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andy_sterland/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andy_sterland"/>
+<outline type="rss" text="SpankyJ" title="SpankyJ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/joshwil/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/joshwil"/>
+<outline type="rss" text="Speculative Branches" title="Speculative Branches" xmlUrl="https://specbranch.com/posts/index.xml" htmlUrl="https://specbranch.com/posts"/>
+<outline type="rss" text="SpiderMonkey JavaScript/WebAssembly Engine" title="SpiderMonkey JavaScript/WebAssembly Engine" xmlUrl="https://spidermonkey.dev/feed.xml" htmlUrl="https://spidermonkey.dev/"/>
+<outline type="rss" text="Spiral" title="Spiral" xmlUrl="https://spiraldb.com/rss/feed.xml" htmlUrl="https://spiraldb.com/"/>
+<outline type="rss" text="SQL Canada (@SQLCAN)" title="SQL Canada (@SQLCAN)" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlcan/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlcan"/>
+<outline type="rss" text="SQL Database Engine Blog" title="SQL Database Engine Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlserverstorageengine/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlserverstorageengine"/>
+<outline type="rss" text="SQL in Stockholm" title="SQL in Stockholm" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/grahamk/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/grahamk"/>
+<outline type="rss" text="SQL Journey" title="SQL Journey" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqljourney/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqljourney"/>
+<outline type="rss" text="SQL Programmability &amp; API Development Team Blog" title="SQL Programmability &amp; API Development Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlprogrammability/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlprogrammability"/>
+<outline type="rss" text="SQL Server According to Bob" title="SQL Server According to Bob" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bobsql/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bobsql"/>
+<outline type="rss" text="SQL Server Blogs" title="SQL Server Blogs" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/batala/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/batala"/>
+<outline type="rss" text="SQL Server Customer Advisory Team" title="SQL Server Customer Advisory Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlcat/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlcat"/>
+<outline type="rss" text="SQL Server Engine Tips" title="SQL Server Engine Tips" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqltips/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqltips"/>
+<outline type="rss" text="SQL Server in Enterprise" title="SQL Server in Enterprise" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shiyangqiu/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shiyangqiu"/>
+<outline type="rss" text="SQL Server Performance" title="SQL Server Performance" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlperf/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlperf"/>
+<outline type="rss" text="SQL Server Premier Field Engineers in Deutschland" title="SQL Server Premier Field Engineers in Deutschland" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfede/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfede"/>
+<outline type="rss" text="SQL Server SQLOS team blog" title="SQL Server SQLOS team blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlos/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlos"/>
+<outline type="rss" text="SQL Server 開発チーム ブログ" title="SQL Server 開発チーム ブログ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqljapan/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqljapan"/>
+<outline type="rss" text="Sql Stuff" title="Sql Stuff" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chadboyd/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/chadboyd"/>
+<outline type="rss" text="SQL With A Plan" title="SQL With A Plan" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mikecha/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mikecha"/>
+<outline type="rss" text="SQLAdventurer" title="SQLAdventurer" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqladventurer/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqladventurer"/>
+<outline type="rss" text="SQLPFE.IL" title="SQLPFE.IL" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfeil/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlpfeil"/>
+<outline type="rss" text="SQLServer Support France" title="SQLServer Support France" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/support_sql_france/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/support_sql_france"/>
+<outline type="rss" text="Stefan-Marr.de" title="Stefan-Marr.de" xmlUrl="https://stefan-marr.de/feed/index.xml" htmlUrl="https://stefan-marr.de/"/>
+<outline type="rss" text="Steven Giesel" title="Steven Giesel" xmlUrl="https://steven-giesel.com/feed.rss" htmlUrl="https://steven-giesel.com/"/>
+<outline type="rss" text="Steven Pratschner&#x27;s .Net CF WebLog" title="Steven Pratschner&#x27;s .Net CF WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/stevenpr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/stevenpr"/>
+<outline type="rss" text="Stochastic Lifestyle" title="Stochastic Lifestyle" xmlUrl="https://www.stochasticlifestyle.com/feed/" htmlUrl="https://stochasticlifestyle.com/"/>
+<outline type="rss" text="stoppels.ch" title="stoppels.ch" xmlUrl="https://stoppels.ch/rss.xml" htmlUrl="https://stoppels.ch/"/>
+<outline type="rss" text="Stories by Ryonald Teofilo on Medium" title="Stories by Ryonald Teofilo on Medium" xmlUrl="https://medium.com/feed/@ryonaldteofilo" htmlUrl="https://medium.com/@ryonaldteofilo"/>
+<outline type="rss" text="storytime.ivysaur.me" title="storytime.ivysaur.me" xmlUrl="https://storytime.ivysaur.me/index.xml" htmlUrl="https://storytime.ivysaur.me/"/>
+<outline type="rss" text="Sue Loh&#x27;s blog" title="Sue Loh&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sloh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sloh"/>
+<outline type="rss" text="surma.dev" title="surma.dev" xmlUrl="https://surma.dev/index.xml" htmlUrl="https://surma.dev/"/>
+<outline type="rss" text="Sustainable Software" title="Sustainable Software" xmlUrl="https://devblogs.microsoft.com/sustainable-software/feed/" htmlUrl="https://devblogs.microsoft.com/sustainable-software"/>
+<outline type="rss" text="Symas Blog" title="Symas Blog" xmlUrl="https://www.symas.com/blog-feed.php" htmlUrl="https://symas.com/blog.php"/>
+<outline type="rss" text="Tales from the Smart Client" title="Tales from the Smart Client" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/johngossman/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/johngossman"/>
+<outline type="rss" text="Tanel Poder Blog" title="Tanel Poder Blog" xmlUrl="https://tanelpoder.com/index.xml" htmlUrl="https://tanelpoder.com/"/>
+<outline type="rss" text="Taras&#x27; Blog on AI, Perf, Hacks" title="Taras&#x27; Blog on AI, Perf, Hacks" xmlUrl="https://taras.glek.net/index.xml" htmlUrl="https://taras.glek.net/"/>
+<outline type="rss" text="tavianator.com" title="tavianator.com" xmlUrl="https://tavianator.com/feed.atom" htmlUrl="https://tavianator.com/"/>
+<outline type="rss" text="Tea and Bits" title="Tea and Bits" xmlUrl="https://ohadravid.github.io/index.xml" htmlUrl="https://ohadravid.github.io/"/>
+<outline type="rss" text="TechEmpower" title="TechEmpower" xmlUrl="https://www.techempower.com/feed/" htmlUrl="https://techempower.com/"/>
+<outline type="rss" text="Technology blog" title="Technology blog" xmlUrl="https://www.jakobmeier.ch/feed.xml" htmlUrl="https://jakobmeier.ch/"/>
+<outline type="rss" text="teideal glic deisbhéalach" title="teideal glic deisbhéalach" xmlUrl="https://www.serpentine.com/posts/index.xml" htmlUrl="https://serpentine.com/posts"/>
+<outline type="rss" text="template&lt;class BoostedCpp&gt;" title="template&lt;class BoostedCpp&gt;" xmlUrl="https://boostedcpp.net/feed/" htmlUrl="https://boostedcpp.net/"/>
+<outline type="rss" text="Tenderlove Making" title="Tenderlove Making" xmlUrl="https://tenderlovemaking.com/atom.xml" htmlUrl="https://tenderlovemaking.com/"/>
+<outline type="rss" text="Testing The Testing Strategy" title="Testing The Testing Strategy" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/geoffgr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/geoffgr"/>
+<outline type="rss" text="The 9z, by Chris Davis" title="The 9z, by Chris Davis" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_9z_by_chris_davis/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_9z_by_chris_davis"/>
+<outline type="rss" text="The Audio Fool" title="The Audio Fool" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/audiofool/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/audiofool"/>
+<outline type="rss" text="The Burning Basis Vector" title="The Burning Basis Vector" xmlUrl="http://www.joshbarczak.com/blog/?feed=rss2" htmlUrl="https://joshbarczak.com/blog"/>
+<outline type="rss" text="The Comonad Reader" title="The Comonad Reader" xmlUrl="https://comonad.com/feed.xml" htmlUrl="https://comonad.com/reader"/>
+<outline type="rss" text="The Consensus (Paywall)" title="The Consensus (Paywall)" xmlUrl="https://theconsensus.dev/rss.xml" htmlUrl="https://theconsensus.dev/"/>
+<outline type="rss" text="The D Blog" title="The D Blog" xmlUrl="https://blog.dlang.org/feed.xml" htmlUrl="https://blog.dlang.org/"/>
+<outline type="rss" text="The Danger Zone" title="The Danger Zone" xmlUrl="https://therealmjp.github.io/index.xml" htmlUrl="https://therealmjp.github.io/"/>
+<outline type="rss" text="The Garbage Pile" title="The Garbage Pile" xmlUrl="http://conorstokes.github.io/atom.xml" htmlUrl="https://conorstokes.github.io/"/>
+<outline type="rss" text="The HFT Guy" title="The HFT Guy" xmlUrl="https://thehftguy.com/feed/" htmlUrl="https://thehftguy.com/"/>
+<outline type="rss" text="The latest from GitHub&#x27;s engineering team" title="The latest from GitHub&#x27;s engineering team" xmlUrl="https://github.blog/engineering.atom" htmlUrl="https://githubengineering.com/"/>
+<outline type="rss" text="The Microsoft HPC &amp; Batch Team Blog" title="The Microsoft HPC &amp; Batch Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/windowshpc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/windowshpc"/>
+<outline type="rss" text="The mole is digging" title="The mole is digging" xmlUrl="https://alexandrnikitin.github.io/blog/feed.xml" htmlUrl="https://alexandrnikitin.github.io/blog"/>
+<outline type="rss" text="The Pasture" title="The Pasture" xmlUrl="https://thephd.dev/feed.xml" htmlUrl="https://thephd.dev/"/>
+<outline type="rss" text="The ryg blog" title="The ryg blog" xmlUrl="https://fgiesen.wordpress.com/feed/" htmlUrl="https://fgiesen.wordpress.com/"/>
+<outline type="rss" text="Thinking about Performance enough?" title="Thinking about Performance enough?" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ambhrin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ambhrin"/>
+<outline type="rss" text="Thomas Marquardt&#x27;s Blog" title="Thomas Marquardt&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tmarq/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tmarq"/>
+<outline type="rss" text="Thonk From First Principles" title="Thonk From First Principles" xmlUrl="https://www.thonking.ai/feed" htmlUrl="https://thonking.ai/"/>
+<outline type="rss" text="Thoughts on coding ..." title="Thoughts on coding ..." xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fkaduk/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/fkaduk"/>
+<outline type="rss" text="Tim Cahill" title="Tim Cahill" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/timothyc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/timothyc"/>
+<outline type="rss" text="Tim Chapman" title="Tim Chapman" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/timchapman/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/timchapman"/>
+<outline type="rss" text="Tim Kadlec" title="Tim Kadlec" xmlUrl="https://timkadlec.com/atom.xml" htmlUrl="https://timkadlec.com/"/>
+<outline type="rss" text="Tinkering" title="Tinkering" xmlUrl="https://tinkering.xyz/rss.xml" htmlUrl="https://tinkering.xyz/"/>
+<outline type="rss" text="Tinybird Blog" title="Tinybird Blog" xmlUrl="https://www.tinybird.co/blog/rss.xml" htmlUrl="https://tinybird.co/blog"/>
+<outline type="rss" text="Tips, Tricks, and Advice from the SQL Server Query Optimization Team" title="Tips, Tricks, and Advice from the SQL Server Query Optimization Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/queryoptteam/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/queryoptteam"/>
+<outline type="rss" text="Tips, Tricks, and Advice from the SQL Server Query Processing Team" title="Tips, Tricks, and Advice from the SQL Server Query Processing Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlqueryprocessing/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlqueryprocessing"/>
+<outline type="rss" text="Todd&#x27;s Blog" title="Todd&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/toddca/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/toddca"/>
+<outline type="rss" text="Tomas Vondra" title="Tomas Vondra" xmlUrl="https://vondra.me/index.xml" htmlUrl="https://vondra.me/"/>
+<outline type="rss" text="Tony Schreiner&#x27;s Blog" title="Tony Schreiner&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tonyschr/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tonyschr"/>
+<outline type="rss" text="TooSlowException" title="TooSlowException" xmlUrl="https://tooslowexception.com/feed/" htmlUrl="https://tooslowexception.com/"/>
+<outline type="rss" text="Torgo 3000" title="Torgo 3000" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/torgo3000/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/torgo3000"/>
+<outline type="rss" text="Tristan Hume" title="Tristan Hume" xmlUrl="https://thume.ca/atom.xml" htmlUrl="https://thume.ca/"/>
+<outline type="rss" text="tschatzl @ github" title="tschatzl @ github" xmlUrl="https://tschatzl.github.io/feed.xml" htmlUrl="https://tschatzl.github.io/"/>
+<outline type="rss" text="turbopuffer Blog" title="turbopuffer Blog" xmlUrl="https://turbopuffer.com/blog/rss.xml" htmlUrl="https://turbopuffer.com/blog"/>
+<outline type="rss" text="Turgay Sahtiyan" title="Turgay Sahtiyan" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/turgays/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/turgays"/>
+<outline type="rss" text="Under The Hood" title="Under The Hood" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/matt_pietrek/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/matt_pietrek"/>
+<outline type="rss" text="Undocumented Matlab" title="Undocumented Matlab" xmlUrl="https://undocumentedmatlab.com/feed" htmlUrl="https://undocumentedmatlab.com/"/>
+<outline type="rss" text="Unixism" title="Unixism" xmlUrl="https://unixism.net/feed/" htmlUrl="https://unixism.net/"/>
+<outline type="rss" text="Upcoder" title="Upcoder" xmlUrl="https://upcoder.com/feed" htmlUrl="https://upcoder.com/"/>
+<outline type="rss" text="Use The Index, Luke!" title="Use The Index, Luke!" xmlUrl="https://use-the-index-luke.com/blog/feed" htmlUrl="https://use-the-index-luke.com/blog"/>
+<outline type="rss" text="V8" title="V8" xmlUrl="https://v8.dev/blog.atom" htmlUrl="https://v8.dev/"/>
+<outline type="rss" text="Vance Morrison&#x27;s Weblog" title="Vance Morrison&#x27;s Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/vancem/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/vancem"/>
+<outline type="rss" text="Vanilla Java" title="Vanilla Java" xmlUrl="http://blog.vanillajava.blog/feeds/posts/default" htmlUrl="https://blog.vanillajava.blog/"/>
+<outline type="rss" text="Varnish Cache" title="Varnish Cache" xmlUrl="https://www.varnish.org/index.xml" htmlUrl="https://varnish.org/"/>
+<outline type="rss" text="Varnish Software Blog" title="Varnish Software Blog" xmlUrl="https://info.varnish-software.com/blog/rss.xml" htmlUrl="https://info.varnish-software.com/blog"/>
+<outline type="rss" text="Vectorized" title="Vectorized" xmlUrl="https://vectrx.substack.com/feed" htmlUrl="https://vectrx.substack.com/"/>
+<outline type="rss" text="Vidar&#x27;s Blog" title="Vidar&#x27;s Blog" xmlUrl="https://www.vidarholen.net/contents/blog/?feed=rss2" htmlUrl="https://vidarholen.net/contents/blog"/>
+<outline type="rss" text="viralinstruction" title="viralinstruction" xmlUrl="https://viralinstruction.com/feed.xml" htmlUrl="https://viralinstruction.com/"/>
+<outline type="rss" text="Visual Studio Graphics Debugging" title="Visual Studio Graphics Debugging" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ianhu/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ianhu"/>
+<outline type="rss" text="Visual Studio Profiler Team Blog" title="Visual Studio Profiler Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/profiler/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/profiler"/>
+<outline type="rss" text="vitaut.net" title="vitaut.net" xmlUrl="https://vitaut.net/index.xml" htmlUrl="https://vitaut.net/"/>
+<outline type="rss" text="vkSegfault" title="vkSegfault" xmlUrl="https://vksegfault.github.io/feed.xml" htmlUrl="https://vksegfault.github.io/"/>
+<outline type="rss" text="Vlad Mihalcea" title="Vlad Mihalcea" xmlUrl="https://vladmihalcea.com/feed/" htmlUrl="https://vladmihalcea.com/"/>
+<outline type="rss" text="vLLM Blog" title="vLLM Blog" xmlUrl="https://vllm.ai/blog/atom.xml" htmlUrl="https://vllm.ai/blog"/>
+<outline type="rss" text="Vorner’s random stuff" title="Vorner’s random stuff" xmlUrl="https://vorner.github.io/feed.xml" htmlUrl="https://vorner.github.io/"/>
+<outline type="rss" text="WaspDev Blog" title="WaspDev Blog" xmlUrl="https://waspdev.com/atom" htmlUrl="https://waspdev.com/"/>
+<outline type="rss" text="Web Performance Blog" title="Web Performance Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/web_performance_blog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/web_performance_blog"/>
+<outline type="rss" text="WebKit" title="WebKit" xmlUrl="https://webkit.org/feed/atom/" htmlUrl="https://webkit.org/"/>
+<outline type="rss" text="Well-Typed Blog" title="Well-Typed Blog" xmlUrl="https://well-typed.com/blog/atom.xml" htmlUrl="https://well-typed.com/blog"/>
+<outline type="rss" text="Wenlong Dong&#x27;s Blog" title="Wenlong Dong&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/wenlong/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/wenlong"/>
+<outline type="rss" text="What are you optimizing for?" title="What are you optimizing for?" xmlUrl="https://fprox.substack.com/feed" htmlUrl="https://fprox.substack.com/"/>
+<outline type="rss" text="Where in the API is Andrew Richards?" title="Where in the API is Andrew Richards?" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andrew_richards/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andrew_richards"/>
+<outline type="rss" text="Willy Tarreau&#x27;s stuff" title="Willy Tarreau&#x27;s stuff" xmlUrl="https://wtarreau.blogspot.com/feeds/posts/default" htmlUrl="https://wtarreau.blogspot.com/"/>
+<outline type="rss" text="Wilson Lin" title="Wilson Lin" xmlUrl="https://blog.wilsonl.in/rss.xml" htmlUrl="https://blog.wilsonl.in/"/>
+<outline type="rss" text="Windows Client aus Sicht eines PFE’s" title="Windows Client aus Sicht eines PFE’s" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/thoughts_on_platform/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/thoughts_on_platform"/>
+<outline type="rss" text="Windows HPC goes mainstream and Cloud" title="Windows HPC goes mainstream and Cloud" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nshibata/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nshibata"/>
+<outline type="rss" text="Windows Server Performance Team Blog" title="Windows Server Performance Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/winserverperformance/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/winserverperformance"/>
+<outline type="rss" text="wingolog" title="wingolog" xmlUrl="https://wingolog.org/feed/atom" htmlUrl="https://wingolog.org/"/>
+<outline type="rss" text="Wojciech Muła --- website" title="Wojciech Muła --- website" xmlUrl="http://0x80.pl/feed.xml" htmlUrl="https://0x80.pl/"/>
+<outline type="rss" text="wolog" title="wolog" xmlUrl="https://winwang.blog/rss.xml" htmlUrl="https://winwang.blog/"/>
+<outline type="rss" text="WPF Performance and .NET Framework Client Profile" title="WPF Performance and .NET Framework Client Profile" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jgoldb/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jgoldb"/>
+<outline type="rss" text="WPF Performance Whitepaper" title="WPF Performance Whitepaper" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kiranku/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kiranku"/>
+<outline type="rss" text="Wunk" title="Wunk" xmlUrl="https://wunkolo.github.io/index.xml" htmlUrl="https://wunkolo.github.io/"/>
+<outline type="rss" text="xavier roche&#x27;s homework" title="xavier roche&#x27;s homework" xmlUrl="https://blog.httrack.com/atom.xml" htmlUrl="https://blog.httrack.com/"/>
+<outline type="rss" text="yingqin" title="yingqin" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/yingqin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/yingqin"/>
+<outline type="rss" text="Yongwei’s Blog" title="Yongwei’s Blog" xmlUrl="https://yongweiwu.wordpress.com/feed/" htmlUrl="https://yongweiwu.wordpress.com/"/>
+<outline type="rss" text="Yoshinori Matsunobu&#x27;s blog" title="Yoshinori Matsunobu&#x27;s blog" xmlUrl="http://yoshinorimatsunobu.blogspot.com/feeds/posts/default" htmlUrl="https://yoshinorimatsunobu.blogspot.com/"/>
+<outline type="rss" text="Yossi Kreinin" title="Yossi Kreinin" xmlUrl="https://yosefk.com/blog/feed" htmlUrl="https://yosefk.com/blog"/>
+<outline type="rss" text="Yottaa" title="Yottaa" xmlUrl="https://www.yottaa.com/feed/" htmlUrl="https://yottaa.com/"/>
+<outline type="rss" text="You had me at &quot;Hello World&quot;" title="You had me at &quot;Hello World&quot;" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/helloworld/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/helloworld"/>
+<outline type="rss" text="Youssef M&#x27;s Blog" title="Youssef M&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/youssefm/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/youssefm"/>
+<outline type="rss" text="Yoyo Code" title="Yoyo Code" xmlUrl="https://yoyo-code.com/atom.xml" htmlUrl="https://yoyo-code.com/"/>
+<outline type="rss" text="Yves Dolce" title="Yves Dolce" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/yvesdolc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/yvesdolc"/>
+<outline type="rss" text="Zach Bjornson" title="Zach Bjornson" xmlUrl="http://blog.zachbjornson.com/feed.xml" htmlUrl="https://blog.zachbjornson.com/"/>
+<outline type="rss" text="zeux.io" title="zeux.io" xmlUrl="https://zeux.io/feed/" htmlUrl="https://zeux.io/"/>
+<outline type="rss" text="Ziad&#x27;s Rants and Ramblings" title="Ziad&#x27;s Rants and Ramblings" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/zelmalki/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/zelmalki"/>
+<outline type="rss" text="Блог инженеров технической поддержки SQL Server. Microsoft. Россия" title="Блог инженеров технической поддержки SQL Server. Microsoft. Россия" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlruteam/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sqlruteam"/>
+<outline type="rss" text="Команда разработки Windows 7" title="Команда разработки Windows 7" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7ru/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7ru"/>
+<outline type="rss" text="Русский блог по разработке для HPC" title="Русский блог по разработке для HPC" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ru-hpc/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ru-hpc"/>
+<outline type="rss" text="マイクロソフトのEngineering Windows 7 ブログ" title="マイクロソフトのEngineering Windows 7 ブログ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7jp/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/e7jp"/>
+<outline type="rss" text="岩田 雅樹 のブログ" title="岩田 雅樹 のブログ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/masaki/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/masaki"/>
+<outline type="rss" text="📜 Programming notes · Caolan" title="📜 Programming notes · Caolan" xmlUrl="https://caolan.uk/feed/notes/" htmlUrl="https://caolan.uk/notes"/>
+</body></opml>

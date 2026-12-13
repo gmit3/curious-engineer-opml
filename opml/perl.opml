@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>The Curious Engineer: Perl / Raku</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<outline type="rss" text="./make" title="./make" xmlUrl="https://andrews.substack.com/feed" htmlUrl="https://andrews.substack.com/"/>
+<outline type="rss" text="beatworm.co.uk" title="beatworm.co.uk" xmlUrl="https://www.beatworm.co.uk/blog/index.rss" htmlUrl="https://beatworm.co.uk/blog?end=20&amp;start=0"/>
+<outline type="rss" text="blogs.perl.org" title="blogs.perl.org" xmlUrl="https://blogs.perl.org/atom.xml" htmlUrl="https://blogs.perl.org/"/>
+<outline type="rss" text="Code" title="Code" xmlUrl="https://blog.dnmfarrell.com/index.xml" htmlUrl="https://blog.dnmfarrell.com/"/>
+<outline type="rss" text="Dobrica Pavlinušić&#x27;s Weblog / Blog" title="Dobrica Pavlinušić&#x27;s Weblog / Blog" xmlUrl="https://blog.rot13.org/atom.xml" htmlUrl="https://blog.rot13.org/"/>
+<outline type="rss" text="fREW Schmidt&#x27;s Foolish Manifesto" title="fREW Schmidt&#x27;s Foolish Manifesto" xmlUrl="https://blog.afoolishmanifesto.com/index.xml" htmlUrl="https://blog.afoolishmanifesto.com/"/>
+<outline type="rss" text="House Absolute(ly Pointless)" title="House Absolute(ly Pointless)" xmlUrl="https://blog.urth.org/index.xml" htmlUrl="https://blog.urth.org/"/>
+<outline type="rss" text="Lee A Johnson" title="Lee A Johnson" xmlUrl="https://leejo.github.io/feed.xml" htmlUrl="https://leejo.github.io/"/>
+<outline type="rss" text="my Timotimo \this" title="my Timotimo \this" xmlUrl="https://wakelift.de/rss/" htmlUrl="https://wakelift.de/"/>
+<outline type="rss" text="Olaf Alders" title="Olaf Alders" xmlUrl="https://www.olafalders.com/index.xml" htmlUrl="https://olafalders.com/"/>
+<outline type="rss" text="plasmasturm.org" title="plasmasturm.org" xmlUrl="http://plasmasturm.org/feed" htmlUrl="https://plasmasturm.org/"/>
+<outline type="rss" text="Raku Advent Calendar" title="Raku Advent Calendar" xmlUrl="https://raku-advent.blog/feed/" htmlUrl="https://raku-advent.blog/"/>
+<outline type="rss" text="rjbs forgot what he was saying" title="rjbs forgot what he was saying" xmlUrl="https://rjbs.cloud/feed.xml" htmlUrl="https://rjbs.cloud/"/>
+<outline type="rss" text="Software and business articles by Ovid" title="Software and business articles by Ovid" xmlUrl="https://curtispoe.org/article.rss" htmlUrl="https://curtispoe.org/articles"/>
+<outline type="rss" text="The Phoenix Trap" title="The Phoenix Trap" xmlUrl="https://phoenixtrap-com.us.stackstaging.com/feed/atom/" htmlUrl="https://phoenixtrap.com/"/>
+</body></opml>

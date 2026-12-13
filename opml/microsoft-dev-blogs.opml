@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>The Curious Engineer: Microsoft dev blogs</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<outline type="rss" text="#ifdef Windows" title="#ifdef Windows" xmlUrl="https://devblogs.microsoft.com/ifdef-windows/feed/" htmlUrl="https://devblogs.microsoft.com/ifdef-windows"/>
+<outline type="rss" text=".NET Blog" title=".NET Blog" xmlUrl="https://devblogs.microsoft.com/dotnet/feed/" htmlUrl="https://devblogs.microsoft.com/dotnet"/>
+<outline type="rss" text=".NET中文官方博客" title=".NET中文官方博客" xmlUrl="https://devblogs.microsoft.com/dotnet-ch/feed/" htmlUrl="https://devblogs.microsoft.com/dotnet-ch"/>
+<outline type="rss" text="All things Azure" title="All things Azure" xmlUrl="https://devblogs.microsoft.com/all-things-azure/feed/" htmlUrl="https://devblogs.microsoft.com/all-things-azure"/>
+<outline type="rss" text="App Center Blog" title="App Center Blog" xmlUrl="https://devblogs.microsoft.com/appcenter/feed/" htmlUrl="https://devblogs.microsoft.com/appcenter"/>
+<outline type="rss" text="Aspire Blog" title="Aspire Blog" xmlUrl="https://devblogs.microsoft.com/aspire/feed/" htmlUrl="https://devblogs.microsoft.com/aspire"/>
+<outline type="rss" text="AutoGen Blog" title="AutoGen Blog" xmlUrl="https://devblogs.microsoft.com/autogen/feed/" htmlUrl="https://devblogs.microsoft.com/autogen"/>
+<outline type="rss" text="Azure Cosmos DB Blog" title="Azure Cosmos DB Blog" xmlUrl="https://devblogs.microsoft.com/cosmosdb/feed/" htmlUrl="https://devblogs.microsoft.com/cosmosdb"/>
+<outline type="rss" text="Azure Depth Platform" title="Azure Depth Platform" xmlUrl="https://devblogs.microsoft.com/azure-depth-platform/feed/" htmlUrl="https://devblogs.microsoft.com/azure-depth-platform"/>
+<outline type="rss" text="Azure DevOps Blog" title="Azure DevOps Blog" xmlUrl="https://devblogs.microsoft.com/devops/feed/" htmlUrl="https://devblogs.microsoft.com/devops"/>
+<outline type="rss" text="Azure DevOps Service" title="Azure DevOps Service" xmlUrl="https://devblogs.microsoft.com/devopsservice/feed/" htmlUrl="https://devblogs.microsoft.com/devopsservice"/>
+<outline type="rss" text="Azure DocumentDB Blog" title="Azure DocumentDB Blog" xmlUrl="https://devblogs.microsoft.com/documentdb/feed/" htmlUrl="https://devblogs.microsoft.com/documentdb"/>
+<outline type="rss" text="Azure Government" title="Azure Government" xmlUrl="https://devblogs.microsoft.com/azuregov/feed/" htmlUrl="https://devblogs.microsoft.com/azuregov"/>
+<outline type="rss" text="Azure Notification Hubs Blog" title="Azure Notification Hubs Blog" xmlUrl="https://devblogs.microsoft.com/azure-notification-hubs/feed/" htmlUrl="https://devblogs.microsoft.com/azure-notification-hubs"/>
+<outline type="rss" text="Azure SDK Blog" title="Azure SDK Blog" xmlUrl="https://devblogs.microsoft.com/azure-sdk/feed/" htmlUrl="https://devblogs.microsoft.com/azure-sdk"/>
+<outline type="rss" text="Azure SQL Dev Corner" title="Azure SQL Dev Corner" xmlUrl="https://devblogs.microsoft.com/azure-sql/feed/" htmlUrl="https://devblogs.microsoft.com/azure-sql"/>
+<outline type="rss" text="Azure VM Runtime Team" title="Azure VM Runtime Team" xmlUrl="https://devblogs.microsoft.com/azure-vm-runtime/feed/" htmlUrl="https://devblogs.microsoft.com/azure-vm-runtime"/>
+<outline type="rss" text="Brian Harry&#x27;s Blog" title="Brian Harry&#x27;s Blog" xmlUrl="https://devblogs.microsoft.com/bharry/feed/" htmlUrl="https://devblogs.microsoft.com/bharry"/>
+<outline type="rss" text="Buck Hodges" title="Buck Hodges" xmlUrl="https://devblogs.microsoft.com/buckh/feed/" htmlUrl="https://devblogs.microsoft.com/buckh"/>
+<outline type="rss" text="C++ Team Blog" title="C++ Team Blog" xmlUrl="https://devblogs.microsoft.com/cppblog/feed/" htmlUrl="https://devblogs.microsoft.com/cppblog"/>
+<outline type="rss" text="Cesar de la Torre" title="Cesar de la Torre" xmlUrl="https://devblogs.microsoft.com/cesardelatorre/feed/" htmlUrl="https://devblogs.microsoft.com/cesardelatorre"/>
+<outline type="rss" text="Creating Startups" title="Creating Startups" xmlUrl="https://devblogs.microsoft.com/startups/feed/" htmlUrl="https://devblogs.microsoft.com/startups"/>
+<outline type="rss" text="Develop from the cloud" title="Develop from the cloud" xmlUrl="https://devblogs.microsoft.com/develop-from-the-cloud/feed/" htmlUrl="https://devblogs.microsoft.com/develop-from-the-cloud"/>
+<outline type="rss" text="DirectX Developer Blog" title="DirectX Developer Blog" xmlUrl="https://devblogs.microsoft.com/directx/feed/" htmlUrl="https://devblogs.microsoft.com/directx"/>
+<outline type="rss" text="Dr. International" title="Dr. International" xmlUrl="https://devblogs.microsoft.com/i18n/feed/" htmlUrl="https://devblogs.microsoft.com/i18n"/>
+<outline type="rss" text="Engineering@Microsoft" title="Engineering@Microsoft" xmlUrl="https://devblogs.microsoft.com/engineering-at-microsoft/feed/" htmlUrl="https://devblogs.microsoft.com/engineering-at-microsoft"/>
+<outline type="rss" text="Inside MSIX" title="Inside MSIX" xmlUrl="https://devblogs.microsoft.com/insidemsix/feed/" htmlUrl="https://devblogs.microsoft.com/insidemsix"/>
+<outline type="rss" text="IoT Developer" title="IoT Developer" xmlUrl="https://devblogs.microsoft.com/iotdev/feed/" htmlUrl="https://devblogs.microsoft.com/iotdev"/>
+<outline type="rss" text="ISE Developer Blog" title="ISE Developer Blog" xmlUrl="https://devblogs.microsoft.com/ise/feed/" htmlUrl="https://devblogs.microsoft.com/ise"/>
+<outline type="rss" text="Java Blog in Chinese" title="Java Blog in Chinese" xmlUrl="https://devblogs.microsoft.com/java-ch/feed/" htmlUrl="https://devblogs.microsoft.com/java-ch"/>
+<outline type="rss" text="Math in Office" title="Math in Office" xmlUrl="https://devblogs.microsoft.com/math-in-office/feed/" htmlUrl="https://devblogs.microsoft.com/math-in-office"/>
+<outline type="rss" text="Microsoft 365 Developer Blog" title="Microsoft 365 Developer Blog" xmlUrl="https://devblogs.microsoft.com/microsoft365dev/feed/" htmlUrl="https://devblogs.microsoft.com/microsoft365dev"/>
+<outline type="rss" text="Microsoft Agent Framework" title="Microsoft Agent Framework" xmlUrl="https://devblogs.microsoft.com/agent-framework/feed/" htmlUrl="https://devblogs.microsoft.com/agent-framework"/>
+<outline type="rss" text="Microsoft Edge Blog" title="Microsoft Edge Blog" xmlUrl="https://blogs.windows.com/msedgedev/feed/" htmlUrl="https://blogs.windows.com/msedgedev"/>
+<outline type="rss" text="Microsoft Entra Identity Platform" title="Microsoft Entra Identity Platform" xmlUrl="https://devblogs.microsoft.com/identity/feed/" htmlUrl="https://devblogs.microsoft.com/identity"/>
+<outline type="rss" text="Microsoft Entra PowerShell" title="Microsoft Entra PowerShell" xmlUrl="https://devblogs.microsoft.com/entrapowershell/feed/" htmlUrl="https://devblogs.microsoft.com/entrapowershell"/>
+<outline type="rss" text="Microsoft for Go Developers" title="Microsoft for Go Developers" xmlUrl="https://devblogs.microsoft.com/go/feed/" htmlUrl="https://devblogs.microsoft.com/go"/>
+<outline type="rss" text="Microsoft for Java Developers" title="Microsoft for Java Developers" xmlUrl="https://devblogs.microsoft.com/java/feed/" htmlUrl="https://devblogs.microsoft.com/java"/>
+<outline type="rss" text="Microsoft for Python Developers Blog" title="Microsoft for Python Developers Blog" xmlUrl="https://devblogs.microsoft.com/python/feed/" htmlUrl="https://devblogs.microsoft.com/python"/>
+<outline type="rss" text="Microsoft Foundry Blog" title="Microsoft Foundry Blog" xmlUrl="https://devblogs.microsoft.com/foundry/feed/" htmlUrl="https://devblogs.microsoft.com/foundry"/>
+<outline type="rss" text="Microsoft Foundry on Windows Blog" title="Microsoft Foundry on Windows Blog" xmlUrl="https://devblogs.microsoft.com/foundry-on-windows/feed/" htmlUrl="https://devblogs.microsoft.com/foundry-on-windows"/>
+<outline type="rss" text="OData" title="OData" xmlUrl="https://devblogs.microsoft.com/odata/feed/" htmlUrl="https://devblogs.microsoft.com/odata"/>
+<outline type="rss" text="OpenAPI at Microsoft" title="OpenAPI at Microsoft" xmlUrl="https://devblogs.microsoft.com/openapi/feed/" htmlUrl="https://devblogs.microsoft.com/openapi"/>
+<outline type="rss" text="Performance and Diagnostics" title="Performance and Diagnostics" xmlUrl="https://devblogs.microsoft.com/performance-diagnostics/feed/" htmlUrl="https://devblogs.microsoft.com/performance-diagnostics"/>
+<outline type="rss" text="PIX on Windows" title="PIX on Windows" xmlUrl="https://devblogs.microsoft.com/pix/feed/" htmlUrl="https://devblogs.microsoft.com/pix"/>
+<outline type="rss" text="Power Platform Developer Blog" title="Power Platform Developer Blog" xmlUrl="https://devblogs.microsoft.com/powerplatform/feed/" htmlUrl="https://devblogs.microsoft.com/powerplatform"/>
+<outline type="rss" text="PowerShell Community" title="PowerShell Community" xmlUrl="https://devblogs.microsoft.com/powershell-community/feed/" htmlUrl="https://devblogs.microsoft.com/powershell-community"/>
+<outline type="rss" text="PowerShell Team" title="PowerShell Team" xmlUrl="https://devblogs.microsoft.com/powershell/feed/" htmlUrl="https://devblogs.microsoft.com/powershell"/>
+<outline type="rss" text="React Native" title="React Native" xmlUrl="https://devblogs.microsoft.com/react-native/feed/" htmlUrl="https://devblogs.microsoft.com/react-native"/>
+<outline type="rss" text="Scripting Blog [archived]" title="Scripting Blog [archived]" xmlUrl="https://devblogs.microsoft.com/scripting/feed/" htmlUrl="https://devblogs.microsoft.com/scripting"/>
+<outline type="rss" text="Sergey Tepliakov, Author at Developer Support" title="Sergey Tepliakov, Author at Developer Support" xmlUrl="https://devblogs.microsoft.com/premier-developer/feed/" htmlUrl="https://devblogs.microsoft.com/premier-developer"/>
+<outline type="rss" text="Surface Duo Blog" title="Surface Duo Blog" xmlUrl="https://devblogs.microsoft.com/surface-duo/feed/" htmlUrl="https://devblogs.microsoft.com/surface-duo"/>
+<outline type="rss" text="Sustainable Software" title="Sustainable Software" xmlUrl="https://devblogs.microsoft.com/sustainable-software/feed/" htmlUrl="https://devblogs.microsoft.com/sustainable-software"/>
+<outline type="rss" text="The Old New Thing" title="The Old New Thing" xmlUrl="https://devblogs.microsoft.com/oldnewthing/feed/" htmlUrl="https://devblogs.microsoft.com/oldnewthing"/>
+<outline type="rss" text="TypeScript" title="TypeScript" xmlUrl="https://devblogs.microsoft.com/typescript/feed/" htmlUrl="https://devblogs.microsoft.com/typescript"/>
+<outline type="rss" text="Unified Data Model at Microsoft" title="Unified Data Model at Microsoft" xmlUrl="https://devblogs.microsoft.com/udm/feed/" htmlUrl="https://devblogs.microsoft.com/udm"/>
+<outline type="rss" text="Visual Basic Blog" title="Visual Basic Blog" xmlUrl="https://devblogs.microsoft.com/vbteam/feed/" htmlUrl="https://devblogs.microsoft.com/vbteam"/>
+<outline type="rss" text="Visual Studio Blog" title="Visual Studio Blog" xmlUrl="https://devblogs.microsoft.com/visualstudio/feed/" htmlUrl="https://devblogs.microsoft.com/visualstudio"/>
+<outline type="rss" text="Visual Studio news feed" title="Visual Studio news feed" xmlUrl="https://devblogs.microsoft.com/vsnews/feed/" htmlUrl="https://devblogs.microsoft.com/vsnews"/>
+<outline type="rss" text="Visual Studio Setup" title="Visual Studio Setup" xmlUrl="https://devblogs.microsoft.com/setup/feed/" htmlUrl="https://devblogs.microsoft.com/setup"/>
+<outline type="rss" text="Windows AI Platform" title="Windows AI Platform" xmlUrl="https://devblogs.microsoft.com/windowsai/feed/" htmlUrl="https://devblogs.microsoft.com/windowsai"/>
+<outline type="rss" text="Windows Command Line" title="Windows Command Line" xmlUrl="https://devblogs.microsoft.com/commandline/feed/" htmlUrl="https://devblogs.microsoft.com/commandline"/>
+<outline type="rss" text="Windows Developer Blog" title="Windows Developer Blog" xmlUrl="https://blogs.windows.com/windowsdeveloper/feed/" htmlUrl="https://blogs.windows.com/windowsdeveloper"/>
+<outline type="rss" text="Windows MIDI and Music dev" title="Windows MIDI and Music dev" xmlUrl="https://devblogs.microsoft.com/windows-music-dev/feed/" htmlUrl="https://devblogs.microsoft.com/windows-music-dev"/>
+<outline type="rss" text="Windows Search Platform" title="Windows Search Platform" xmlUrl="https://devblogs.microsoft.com/windows-search-platform/feed/" htmlUrl="https://devblogs.microsoft.com/windows-search-platform"/>
+<outline type="rss" text="Xcode" title="Xcode" xmlUrl="https://devblogs.microsoft.com/xcode/feed/" htmlUrl="https://devblogs.microsoft.com/xcode"/>
+</body></opml>
