@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: AI / ML</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: AI / ML</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="(iterate think thoughts)" title="(iterate think thoughts)" xmlUrl="https://yogthos.net/feed.xml" htmlUrl="https://yogthos.net/"/>
 <outline type="rss" text=".NET Blog" title=".NET Blog" xmlUrl="https://devblogs.microsoft.com/dotnet/feed/" htmlUrl="https://devblogs.microsoft.com/dotnet"/>
 <outline type="rss" text="/* 🤖🛠️ */" title="/* 🤖🛠️ */" xmlUrl="https://anniecherkaev.com/feed.xml" htmlUrl="https://anniecherkaev.com/"/>
 <outline type="rss" text="0xkato" title="0xkato" xmlUrl="https://www.0xkato.xyz/feed.xml" htmlUrl="https://0xkato.xyz/"/>
 <outline type="rss" text="12 Grams of Carbon" title="12 Grams of Carbon" xmlUrl="https://12gramsofcarbon.com/feed" htmlUrl="https://12gramsofcarbon.com/"/>
+<outline type="rss" text="13報" title="13報" xmlUrl="https://ethanhuang13.plus/rss/" htmlUrl="https://ethanhuang13.plus/"/>
+<outline type="rss" text="3NSOFTS Engineering Feed" title="3NSOFTS Engineering Feed" xmlUrl="https://3nsofts.com/feed.xml" htmlUrl="https://3nsofts.com/"/>
 <outline type="rss" text="808labs" title="808labs" xmlUrl="https://bartongeorge.io/feed/" htmlUrl="https://bartongeorge.io/"/>
 <outline type="rss" text="8th Light Insights" title="8th Light Insights" xmlUrl="https://8thlight.com/insights/feed/atom.xml" htmlUrl="https://8thlight.com/insights"/>
 <outline type="rss" text="&lt;antirez&gt;" title="&lt;antirez&gt;" xmlUrl="https://antirez.com/rss" htmlUrl="https://antirez.com/"/>
@@ -31,8 +33,10 @@
 <outline type="rss" text="Adam Karvonen" title="Adam Karvonen" xmlUrl="https://adamkarvonen.github.io/feed.xml" htmlUrl="https://adamkarvonen.github.io/"/>
 <outline type="rss" text="Adam Scherlis" title="Adam Scherlis" xmlUrl="https://adam.scherl.is/feed.xml" htmlUrl="https://adam.scherl.is/"/>
 <outline type="rss" text="Adam Warski: programming articles &amp; videos" title="Adam Warski: programming articles &amp; videos" xmlUrl="https://warski.org/blog/index.xml" htmlUrl="https://warski.org/blog"/>
+<outline type="rss" text="Adam Wulf" title="Adam Wulf" xmlUrl="https://adamwulf.me/index.xml" htmlUrl="https://adamwulf.me/"/>
 <outline type="rss" text="ADD / XOR / ROL" title="ADD / XOR / ROL" xmlUrl="https://addxorrol.blogspot.com/feeds/posts/default" htmlUrl="https://addxorrol.blogspot.com/"/>
 <outline type="rss" text="AddyOsmani.com" title="AddyOsmani.com" xmlUrl="https://addyosmani.com/rss.xml" htmlUrl="https://addyosmani.com/"/>
+<outline type="rss" text="Adrian&#x27;s Corner" title="Adrian&#x27;s Corner" xmlUrl="https://adrian.schoenig.me/feed.xml" htmlUrl="https://adrian.schoenig.me/"/>
 <outline type="rss" text="Advanced Analytics" title="Advanced Analytics" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mlblog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mlblog"/>
 <outline type="rss" text="Aggressively Paraphrasing Me" title="Aggressively Paraphrasing Me" xmlUrl="https://aggressivelyparaphrasing.me/feed/" htmlUrl="https://aggressivelyparaphrasing.me/"/>
 <outline type="rss" text="Ahead of AI" title="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/"/>
@@ -80,15 +84,18 @@
 <outline type="rss" text="Amit Merchant" title="Amit Merchant" xmlUrl="https://www.amitmerchant.com/feed.xml" htmlUrl="https://amitmerchant.com/"/>
 <outline type="rss" text="Amit&#x27;s Thoughts" title="Amit&#x27;s Thoughts" xmlUrl="https://amitp.blogspot.com/feeds/posts/default" htmlUrl="https://amitp.blogspot.com/"/>
 <outline type="rss" text="Amplitude" title="Amplitude" xmlUrl="https://amplitude.com/feed" htmlUrl="https://amplitude.com/"/>
+<outline type="rss" text="Amy is a cute iOS Developer" title="Amy is a cute iOS Developer" xmlUrl="https://cuteios.dev/feed.xml" htmlUrl="https://cuteios.dev/"/>
 <outline type="rss" text="Anaconda" title="Anaconda" xmlUrl="https://www.anaconda.com/feed" htmlUrl="https://anaconda.com/"/>
 <outline type="rss" text="andersource" title="andersource" xmlUrl="http://andersource.dev/feed.xml" htmlUrl="https://andersource.dev/andersource.github.io"/>
 <outline type="rss" text="Andraž Bajt&#x27;s blog" title="Andraž Bajt&#x27;s blog" xmlUrl="https://edofic.com/index.xml" htmlUrl="https://edofic.com/"/>
 <outline type="rss" text="Andrea Grandi" title="Andrea Grandi" xmlUrl="https://www.andreagrandi.it/index.xml" htmlUrl="https://andreagrandi.it/"/>
 <outline type="rss" text="Andrea Pivetta" title="Andrea Pivetta" xmlUrl="https://andreapivetta.com/rss.xml" htmlUrl="https://andreapivetta.com/"/>
+<outline type="rss" text="Andrea Verlicchi" title="Andrea Verlicchi" xmlUrl="https://www.andreaverlicchi.eu/en/feed/feed.xml" htmlUrl="https://andreaverlicchi.eu/en"/>
 <outline type="rss" text="Andreas De Ruiter&#x27;s BI blog" title="Andreas De Ruiter&#x27;s BI blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andreasderuiter/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/andreasderuiter"/>
 <outline type="rss" text="Andrej Karpathy blog" title="Andrej Karpathy blog" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/"/>
 <outline type="rss" text="Andrew Quinn&#x27;s TILs" title="Andrew Quinn&#x27;s TILs" xmlUrl="https://til.andrew-quinn.me/index.xml" htmlUrl="https://til.andrew-quinn.me/"/>
 <outline type="rss" text="Andrew Wheeler" title="Andrew Wheeler" xmlUrl="https://andrewpwheeler.com/feed/" htmlUrl="https://andrewpwheeler.com/"/>
+<outline type="rss" text="Android Developers&#x27; Blog" title="Android Developers&#x27; Blog" xmlUrl="https://developer.android.com/static/blog/atom.xml" htmlUrl="https://android-developers.googleblog.com/"/>
 <outline type="rss" text="andy l jones" title="andy l jones" xmlUrl="https://andyljones.com/rss.xml" htmlUrl="https://andyljones.com/"/>
 <outline type="rss" text="Andy Masley" title="Andy Masley" xmlUrl="https://blog.andymasley.com/feed" htmlUrl="https://blog.andymasley.com/"/>
 <outline type="rss" text="Anecdotal Value" title="Anecdotal Value" xmlUrl="https://hollisrobbinsanecdotal.substack.com/feed" htmlUrl="https://hollisrobbinsanecdotal.substack.com/"/>
@@ -109,7 +116,8 @@
 <outline type="rss" text="Aphyr: Posts" title="Aphyr: Posts" xmlUrl="https://aphyr.com/posts.atom" htmlUrl="https://aphyr.com/"/>
 <outline type="rss" text="API Evangelist" title="API Evangelist" xmlUrl="https://apievangelist.com/atom.xml" htmlUrl="https://apievangelist.com/"/>
 <outline type="rss" text="Apify Blog" title="Apify Blog" xmlUrl="https://blog.apify.com/rss/" htmlUrl="https://blog.apify.com/"/>
-<outline type="rss" text="App Consult Team" title="App Consult Team" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/appconsult/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/appconsult"/>
+<outline type="rss" text="AppForce1" title="AppForce1" xmlUrl="https://appforce1.net/blog/rss.php" htmlUrl="https://appforce1.net/blog"/>
+<outline type="rss" text="Apple Coding Daily" title="Apple Coding Daily" xmlUrl="https://cuonda.com/apple-coding-daily/feed" htmlUrl="https://cuonda.com/apple-coding-daily"/>
 <outline type="rss" text="Apple Machine Learning Research" title="Apple Machine Learning Research" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com/"/>
 <outline type="rss" text="ARC Prize" title="ARC Prize" xmlUrl="https://arcprize.org/feed.xml" htmlUrl="https://arcprize.org/"/>
 <outline type="rss" text="Arcturus Labs" title="Arcturus Labs" xmlUrl="https://arcturus-labs.com/feed_rss_created.xml" htmlUrl="https://arcturus-labs.com/"/>
@@ -119,8 +127,10 @@
 <outline type="rss" text="Armin Ronacher&#x27;s Thoughts and Writings" title="Armin Ronacher&#x27;s Thoughts and Writings" xmlUrl="https://lucumr.pocoo.org/feed.atom" htmlUrl="https://lucumr.pocoo.org/"/>
 <outline type="rss" text="Arnon Shimoni" title="Arnon Shimoni" xmlUrl="https://arnon.dk/feed/" htmlUrl="https://arnon.dk/"/>
 <outline type="rss" text="Arpit Bhayani" title="Arpit Bhayani" xmlUrl="https://arpitbhayani.me/rss.xml" htmlUrl="https://arpitbhayani.me/"/>
+<outline type="rss" text="Artem Novichkov" title="Artem Novichkov" xmlUrl="https://artemnovichkov.com/feed.xml" htmlUrl="https://artemnovichkov.com/"/>
 <outline type="rss" text="Artificial Ignorance" title="Artificial Ignorance" xmlUrl="https://www.ignorance.ai/feed" htmlUrl="https://ignorance.ai/"/>
 <outline type="rss" text="Artur Piszek" title="Artur Piszek" xmlUrl="https://piszek.com/feed/" htmlUrl="https://piszek.com/"/>
+<outline type="rss" text="Ash Furrow&#x27;s Blog" title="Ash Furrow&#x27;s Blog" xmlUrl="https://ashfurrow.com/feed.xml" htmlUrl="https://ashfurrow.com/"/>
 <outline type="rss" text="Ashish Thapliyal&#x27;s Blog" title="Ashish Thapliyal&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ashish/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ashish"/>
 <outline type="rss" text="Astral Codex Ten" title="Astral Codex Ten" xmlUrl="https://www.astralcodexten.com/feed" htmlUrl="https://astralcodexten.com/"/>
 <outline type="rss" text="atomic14" title="atomic14" xmlUrl="https://atomic14.com/feed.xml" htmlUrl="https://atomic14.com/"/>
@@ -147,6 +157,7 @@
 <outline type="rss" text="BackSlasher" title="BackSlasher" xmlUrl="https://blog.backslasher.net/feed.xml" htmlUrl="https://blog.backslasher.net/"/>
 <outline type="rss" text="Bad Software Advice" title="Bad Software Advice" xmlUrl="https://badsoftwareadvice.substack.com/feed" htmlUrl="https://badsoftwareadvice.substack.com/"/>
 <outline type="rss" text="Baldur Bjarnason&#x27;s Notes on the Web" title="Baldur Bjarnason&#x27;s Notes on the Web" xmlUrl="https://feedpress.me/baldurbjarnason" htmlUrl="https://baldurbjarnason.com/"/>
+<outline type="rss" text="bandarra.me" title="bandarra.me" xmlUrl="https://bandarra.me/feed/feed.xml" htmlUrl="https://bandarra.me/"/>
 <outline type="rss" text="Bart de Goede" title="Bart de Goede" xmlUrl="https://bart.degoe.de/index.xml" htmlUrl="https://bart.degoe.de/"/>
 <outline type="rss" text="Basta’s Notes" title="Basta’s Notes" xmlUrl="https://blog.mattbasta.com/feed" htmlUrl="https://blog.mattbasta.com/"/>
 <outline type="rss" text="Beetle Space" title="Beetle Space" xmlUrl="https://blog.nawaz.org/feeds/all.atom.xml" htmlUrl="https://blog.nawaz.org/"/>
@@ -156,7 +167,6 @@
 <outline type="rss" text="Ben Houston&#x27;s Website" title="Ben Houston&#x27;s Website" xmlUrl="https://ben3d.ca/api/rss" htmlUrl="https://ben3d.ca/"/>
 <outline type="rss" text="Ben Howdle" title="Ben Howdle" xmlUrl="https://benhowdle.im/feed.xml" htmlUrl="https://benhowdle.im/"/>
 <outline type="rss" text="Ben Werdmuller" title="Ben Werdmuller" xmlUrl="https://werd.io/rss/" htmlUrl="https://werd.io/"/>
-<outline type="rss" text="Benn Jordan" title="Benn Jordan" xmlUrl="https://www.bennjordan.com/blog?format=rss" htmlUrl="https://bennjordan.com/blog"/>
 <outline type="rss" text="benzblog" title="benzblog" xmlUrl="https://bentsukun.ch/index.xml" htmlUrl="https://bentsukun.ch/"/>
 <outline type="rss" text="Beren&#x27;s Blog" title="Beren&#x27;s Blog" xmlUrl="https://www.beren.io/feed.xml" htmlUrl="https://beren.io/"/>
 <outline type="rss" text="Beto Dealmeida" title="Beto Dealmeida" xmlUrl="https://robida.net/feed.atom" htmlUrl="https://robida.net/"/>
@@ -172,6 +182,7 @@
 <outline type="rss" text="Bites of code" title="Bites of code" xmlUrl="https://bitesofcode.wordpress.com/feed/" htmlUrl="https://bitesofcode.wordpress.com/"/>
 <outline type="rss" text="Bits of DNA" title="Bits of DNA" xmlUrl="https://liorpachter.wordpress.com/feed/" htmlUrl="https://liorpachter.wordpress.com/"/>
 <outline type="rss" text="BitWorking" title="BitWorking" xmlUrl="https://bitworking.org/feed/" htmlUrl="https://bitworking.org/"/>
+<outline type="rss" text="Blake Crosley Blog" title="Blake Crosley Blog" xmlUrl="https://blakecrosley.com/blog/feed.xml" htmlUrl="https://blakecrosley.com/blog"/>
 <outline type="rss" text="blank" title="blank" xmlUrl="https://christopherkrapu.com/feed.xml" htmlUrl="https://christopherkrapu.com/blog"/>
 <outline type="rss" text="Blog Archives &amp;mdash; Product Development Studio" title="Blog Archives &amp;mdash; Product Development Studio" xmlUrl="https://www.mindk.com/blog/feed/" htmlUrl="https://mindk.com/blog"/>
 <outline type="rss" text="Blog Azure Data Platform, BI &amp; EPM" title="Blog Azure Data Platform, BI &amp; EPM" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/franmer/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/franmer"/>
@@ -201,8 +212,10 @@
 <outline type="rss" text="Brendan Long" title="Brendan Long" xmlUrl="https://www.brendanlong.com/feeds/all.atom.xml" htmlUrl="https://brendanlong.com/"/>
 <outline type="rss" text="brennan.day" title="brennan.day" xmlUrl="https://brennan.day/feed.xml" htmlUrl="https://brennan.day/"/>
 <outline type="rss" text="BrianChristner.io" title="BrianChristner.io" xmlUrl="https://brianchristner.io/rss/" htmlUrl="https://brianchristner.io/"/>
+<outline type="rss" text="BrightDigit" title="BrightDigit" xmlUrl="https://brightdigit.com/feed.rss" htmlUrl="https://brightdigit.com/"/>
 <outline type="rss" text="Brilliantly wrong" title="Brilliantly wrong" xmlUrl="https://arogozhnikov.github.io/feed.xml" htmlUrl="https://arogozhnikov.github.io/"/>
 <outline type="rss" text="Browser Use Blog" title="Browser Use Blog" xmlUrl="https://browser-use.com/rss.xml" htmlUrl="https://browser-use.com/"/>
+<outline type="rss" text="Bruno Rocha" title="Bruno Rocha" xmlUrl="https://swiftrocks.com/rss.xml" htmlUrl="https://swiftrocks.com/"/>
 <outline type="rss" text="build mode" title="build mode" xmlUrl="https://newsletter.posthog.com/feed" htmlUrl="https://newsletter.posthog.com/"/>
 <outline type="rss" text="Builder.io Blog" title="Builder.io Blog" xmlUrl="https://www.builder.io/blog/feed/atom" htmlUrl="https://builder.io/blog"/>
 <outline type="rss" text="Building Nubank" title="Building Nubank" xmlUrl="https://building.nu.com/feed/" htmlUrl="https://building.nu.com/"/>
@@ -211,6 +224,7 @@
 <outline type="rss" text="Bytepawn" title="Bytepawn" xmlUrl="https://bytepawn.com/feeds/all.atom.xml" htmlUrl="https://bytepawn.com/"/>
 <outline type="rss" text="ByteSauna Blog" title="ByteSauna Blog" xmlUrl="https://bytesauna.com/posts.rss" htmlUrl="https://bytesauna.com/"/>
 <outline type="rss" text="c0de517e&#x27;s blog RSS feed" title="c0de517e&#x27;s blog RSS feed" xmlUrl="https://c0de517e.com/rss.xml" htmlUrl="https://c0de517e.com/"/>
+<outline type="rss" text="Caddora build notes" title="Caddora build notes" xmlUrl="https://caddora.ie/blog/rss.xml" htmlUrl="https://caddora.ie/blog"/>
 <outline type="rss" text="caleb gross" title="caleb gross" xmlUrl="https://noperator.dev/index.xml" htmlUrl="https://noperator.dev/"/>
 <outline type="rss" text="Calvin French-Owen" title="Calvin French-Owen" xmlUrl="https://calv.info/atom.xml" htmlUrl="https://calv.info/"/>
 <outline type="rss" text="Cam Pedersen" title="Cam Pedersen" xmlUrl="https://campedersen.com/feed.xml" htmlUrl="https://campedersen.com/"/>
@@ -238,6 +252,7 @@
 <outline type="rss" text="chreke.com" title="chreke.com" xmlUrl="https://chreke.com/index.xml" htmlUrl="https://chreke.com/"/>
 <outline type="rss" text="Chris Dzombak" title="Chris Dzombak" xmlUrl="https://www.dzombak.com/blog/rss/" htmlUrl="https://dzombak.com/blog"/>
 <outline type="rss" text="Chris Hulbert is Splinter Software" title="Chris Hulbert is Splinter Software" xmlUrl="https://feeds.feedburner.com/splintersw" htmlUrl="https://splinter.com.au/"/>
+<outline type="rss" text="Chris LaChance" title="Chris LaChance" xmlUrl="https://chrislachance.com/feed/" htmlUrl="https://chrislachance.com/"/>
 <outline type="rss" text="Chris Loy" title="Chris Loy" xmlUrl="https://chrisloy.dev/rss.xml" htmlUrl="https://chrisloy.dev/"/>
 <outline type="rss" text="Chris Maury" title="Chris Maury" xmlUrl="https://chrismaury.com/rss/" htmlUrl="https://chrismaury.com/"/>
 <outline type="rss" text="Chris Parsons" title="Chris Parsons" xmlUrl="https://www.chrismdp.com/feed.xml" htmlUrl="https://chrismdp.com/"/>
@@ -254,7 +269,6 @@
 <outline type="rss" text="Cloudflare Blog" title="Cloudflare Blog" xmlUrl="https://blog.cloudflare.com/rss/" htmlUrl="https://blog.cloudflare.com/"/>
 <outline type="rss" text="Cloudinary Blog" title="Cloudinary Blog" xmlUrl="https://cloudinary.com/blog/feed" htmlUrl="https://cloudinary.com/blog"/>
 <outline type="rss" text="cmart&#x27;s blog" title="cmart&#x27;s blog" xmlUrl="https://cmart.blog/index.xml" htmlUrl="https://cmart.blog/"/>
-<outline type="rss" text="Cocoa with Love" title="Cocoa with Love" xmlUrl="https://cocoawithlove.com/feed.xml" htmlUrl="https://cocoawithlove.com/"/>
 <outline type="rss" text="Cocoanetics" title="Cocoanetics" xmlUrl="https://www.cocoanetics.com/feed/" htmlUrl="https://cocoanetics.com/"/>
 <outline type="rss" text="Codacy" title="Codacy" xmlUrl="https://blog.codacy.com/rss.xml" htmlUrl="https://blog.codacy.com/"/>
 <outline type="rss" text="Code" title="Code" xmlUrl="https://blog.dnmfarrell.com/index.xml" htmlUrl="https://blog.dnmfarrell.com/"/>
@@ -265,6 +279,7 @@
 <outline type="rss" text="CodeFaster" title="CodeFaster" xmlUrl="https://codefaster.substack.com/feed" htmlUrl="https://codefaster.substack.com/"/>
 <outline type="rss" text="Codelitt" title="Codelitt" xmlUrl="https://www.codelitt.com/blog-feed.xml" htmlUrl="https://codelitt.com/blog"/>
 <outline type="rss" text="Codemanship&#x27;s Blog" title="Codemanship&#x27;s Blog" xmlUrl="https://codemanship.wordpress.com/feed/" htmlUrl="https://codemanship.wordpress.com/"/>
+<outline type="rss" text="Codename One" title="Codename One" xmlUrl="https://www.codenameone.com/blog/index.xml" htmlUrl="https://codenameone.com/blog"/>
 <outline type="rss" text="Coder Blog" title="Coder Blog" xmlUrl="https://coder.com/api/rss.xml" htmlUrl="https://coder.com/blog"/>
 <outline type="rss" text="Codesolvent Blog" title="Codesolvent Blog" xmlUrl="https://blog.codesolvent.com/feeds/posts/default" htmlUrl="https://blog.codesolvent.com/"/>
 <outline type="rss" text="Coffee on the Keyboard" title="Coffee on the Keyboard" xmlUrl="https://www.coffeeonthekeyboard.com/rss/" htmlUrl="https://coffeeonthekeyboard.com/"/>
@@ -284,7 +299,9 @@
 <outline type="rss" text="Cory Zue" title="Cory Zue" xmlUrl="https://www.coryzue.com/feed.xml" htmlUrl="https://coryzue.com/"/>
 <outline type="rss" text="Count Bayesie" title="Count Bayesie" xmlUrl="https://www.countbayesie.com/blog?format=rss" htmlUrl="https://countbayesie.com/"/>
 <outline type="rss" text="Coyote Tracks" title="Coyote Tracks" xmlUrl="https://coyotetracks.org/blog/atom.xml" htmlUrl="https://coyotetracks.org/blog"/>
+<outline type="rss" text="Coywolf" title="Coywolf" xmlUrl="https://coywolf.com/feed/" htmlUrl="https://coywolf.com/"/>
 <outline type="rss" text="Cra.mr" title="Cra.mr" xmlUrl="https://cra.mr/rss.xml" htmlUrl="https://cra.mr/"/>
+<outline type="rss" text="Craig Abbott" title="Craig Abbott" xmlUrl="https://www.craigabbott.co.uk/feed.xml" htmlUrl="https://craigabbott.co.uk/"/>
 <outline type="rss" text="Crazy Stupid Tech" title="Crazy Stupid Tech" xmlUrl="https://crazystupidtech.com/feed/" htmlUrl="https://crazystupidtech.com/"/>
 <outline type="rss" text="Creating Startups" title="Creating Startups" xmlUrl="https://devblogs.microsoft.com/startups/feed/" htmlUrl="https://devblogs.microsoft.com/startups"/>
 <outline type="rss" text="Curalate Engineering Blog" title="Curalate Engineering Blog" xmlUrl="http://engineering.curalate.com/feed.xml" htmlUrl="https://engineering.curalate.com/"/>
@@ -299,6 +316,7 @@
 <outline type="rss" text="Daniel Lawrence Lu&#x27;s blog" title="Daniel Lawrence Lu&#x27;s blog" xmlUrl="https://daniel.lawrence.lu/blog/rss.xml" htmlUrl="https://daniel.lawrence.lu/blog"/>
 <outline type="rss" text="Daniel Mangum" title="Daniel Mangum" xmlUrl="https://danielmangum.com/posts/index.xml" htmlUrl="https://danielmangum.com/posts"/>
 <outline type="rss" text="Daniel Miessler" title="Daniel Miessler" xmlUrl="https://danielmiessler.com/feed.rss" htmlUrl="https://danielmiessler.com/"/>
+<outline type="rss" text="Daniel Saidi" title="Daniel Saidi" xmlUrl="https://danielsaidi.com/feed.xml" htmlUrl="https://danielsaidi.com/"/>
 <outline type="rss" text="danieltenner.com" title="danieltenner.com" xmlUrl="https://danieltenner.com/rss/" htmlUrl="https://danieltenner.com/"/>
 <outline type="rss" text="danluu.com" title="danluu.com" xmlUrl="https://danluu.com/atom.xml" htmlUrl="https://danluu.com/"/>
 <outline type="rss" text="danmcquillan.org" title="danmcquillan.org" xmlUrl="https://danmcquillan.org/index.xml" htmlUrl="https://danmcquillan.org/"/>
@@ -335,13 +353,16 @@
 <outline type="rss" text="Derek Thompson" title="Derek Thompson" xmlUrl="https://www.derekthompson.org/feed" htmlUrl="https://derekthompson.org/"/>
 <outline type="rss" text="derekrodriguez.dev" title="derekrodriguez.dev" xmlUrl="https://derekrodriguez.dev/posts/index.xml" htmlUrl="https://derekrodriguez.dev/posts"/>
 <outline type="rss" text="Developing Analytics Solutions with the Data &amp; AI Global Practice" title="Developing Analytics Solutions with the Data &amp; AI Global Practice" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/data_insights_global_practice/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/data_insights_global_practice"/>
+<outline type="rss" text="Development Blog" title="Development Blog" xmlUrl="https://alejandromp.com/development/feed.rss" htmlUrl="https://alejandromp.com/development"/>
 <outline type="rss" text="Devin Blog" title="Devin Blog" xmlUrl="https://devin.ai/rss.xml" htmlUrl="https://devin.ai/"/>
 <outline type="rss" text="Dewan’s Blog" title="Dewan’s Blog" xmlUrl="https://www.dewanahmed.com/feed.xml" htmlUrl="https://dewanahmed.com/"/>
+<outline type="rss" text="Dhananjay Kumar" title="Dhananjay Kumar" xmlUrl="https://debugmode.net/feed/" htmlUrl="https://debugmode.net/"/>
 <outline type="rss" text="Die wunderbare Welt von Isotopp" title="Die wunderbare Welt von Isotopp" xmlUrl="https://blog.koehntopp.info/feed.xml" htmlUrl="https://blog.koehntopp.info/"/>
 <outline type="rss" text="Diego Pacheco Blog" title="Diego Pacheco Blog" xmlUrl="http://feeds.feedburner.com/DiegoPacheco" htmlUrl="https://diego-pacheco.blogspot.com/"/>
 <outline type="rss" text="Diffblog" title="Diffblog" xmlUrl="https://blog.diffbot.com/feed/" htmlUrl="https://blog.diffbot.com/"/>
 <outline type="rss" text="DigitalOcean Blog" title="DigitalOcean Blog" xmlUrl="https://www.digitalocean.com/rss/blog.atom" htmlUrl="https://digitalocean.com/blog"/>
 <outline type="rss" text="Diomidis D. Spinellis Web Log" title="Diomidis D. Spinellis Web Log" xmlUrl="https://www.spinellis.gr/blog/dds-blog-rss.xml" htmlUrl="https://spinellis.gr/blog"/>
+<outline type="rss" text="Dion Almaer" title="Dion Almaer" xmlUrl="https://blog.almaer.com/feed/" htmlUrl="https://blog.almaer.com/"/>
 <outline type="rss" text="Directing Attention" title="Directing Attention" xmlUrl="https://directing.attention.to/feed" htmlUrl="https://directing.attention.to/"/>
 <outline type="rss" text="Distill" title="Distill" xmlUrl="https://distill.pub/rss.xml" htmlUrl="https://distill.pub/"/>
 <outline type="rss" text="djh" title="djh" xmlUrl="https://djharper.dev/index.xml" htmlUrl="https://djhworld.github.io/"/>
@@ -376,9 +397,11 @@
 <outline type="rss" text="Earendil Posts" title="Earendil Posts" xmlUrl="https://earendil.com/posts/feed.atom" htmlUrl="https://earendil.com/"/>
 <outline type="rss" text="Ecce Homology on Bastian Grossenbacher Rieck&#x27;s personal homepage" title="Ecce Homology on Bastian Grossenbacher Rieck&#x27;s personal homepage" xmlUrl="https://bastian.rieck.me/blog/index.xml" htmlUrl="https://bastian.rieck.me/blog"/>
 <outline type="rss" text="Ed Zitron&#x27;s Where&#x27;s Your Ed At" title="Ed Zitron&#x27;s Where&#x27;s Your Ed At" xmlUrl="https://www.wheresyoured.at/rss/" htmlUrl="https://wheresyoured.at/"/>
+<outline type="rss" text="Edilec Blog" title="Edilec Blog" xmlUrl="https://edilec.com/feed.xml" htmlUrl="https://edilec.com/blog"/>
 <outline type="rss" text="Educated Guesswork" title="Educated Guesswork" xmlUrl="https://educatedguesswork.org/feed/feed.xml" htmlUrl="https://educatedguesswork.org/"/>
 <outline type="rss" text="Elad Blog" title="Elad Blog" xmlUrl="https://blog.eladgil.com/feed" htmlUrl="https://blog.eladgil.com/"/>
 <outline type="rss" text="Eleanor on Everything" title="Eleanor on Everything" xmlUrl="https://everything.intellectronica.net/feed" htmlUrl="https://everything.intellectronica.net/"/>
+<outline type="rss" text="Elegant Chaos" title="Elegant Chaos" xmlUrl="https://elegantchaos.com/atom" htmlUrl="https://elegantchaos.com/"/>
 <outline type="rss" text="Elena&#x27;s Growth Scoop" title="Elena&#x27;s Growth Scoop" xmlUrl="https://www.elenaverna.com/feed" htmlUrl="https://elenaverna.com/"/>
 <outline type="rss" text="Elevate" title="Elevate" xmlUrl="https://addyo.substack.com/feed" htmlUrl="https://addyo.substack.com/"/>
 <outline type="rss" text="Elias Ebner" title="Elias Ebner" xmlUrl="https://eliasebner.com/rss.xml" htmlUrl="https://eliasebner.com/"/>
@@ -398,6 +421,7 @@
 <outline type="rss" text="Entropic Thoughts" title="Entropic Thoughts" xmlUrl="https://entropicthoughts.com/feed" htmlUrl="https://entropicthoughts.com/"/>
 <outline type="rss" text="Eric Jang" title="Eric Jang" xmlUrl="https://evjang.com/feed.xml" htmlUrl="https://evjang.com/"/>
 <outline type="rss" text="Eric Mann&#x27;s Blog" title="Eric Mann&#x27;s Blog" xmlUrl="https://eric.mann.blog/feed/" htmlUrl="https://eric.mann.blog/"/>
+<outline type="rss" text="Eric&#x27;s Space" title="Eric&#x27;s Space" xmlUrl="https://ericsspace.com/rss.xml" htmlUrl="https://ericsspace.com/"/>
 <outline type="rss" text="Erich Grunewald&#x27;s Blog" title="Erich Grunewald&#x27;s Blog" xmlUrl="https://www.erichgrunewald.com/feed.xml" htmlUrl="https://erichgrunewald.com/"/>
 <outline type="rss" text="Erik Bernhardsson" title="Erik Bernhardsson" xmlUrl="https://erikbern.com/atom.xml" htmlUrl="https://erikbern.com/"/>
 <outline type="rss" text="Erik Schluntz" title="Erik Schluntz" xmlUrl="https://erikschluntz.com/feed.xml" htmlUrl="https://erikschluntz.com/"/>
@@ -429,17 +453,21 @@
 <outline type="rss" text="Feedzai Techblog" title="Feedzai Techblog" xmlUrl="https://medium.com/feed/feedzaitech" htmlUrl="https://medium.com/feedzaitech"/>
 <outline type="rss" text="Felienne Hermans" title="Felienne Hermans" xmlUrl="https://www.felienne.com/feed" htmlUrl="https://felienne.com/"/>
 <outline type="rss" text="Felix Rieseberg" title="Felix Rieseberg" xmlUrl="https://felixrieseberg.com/rss/" htmlUrl="https://felixrieseberg.com/"/>
+<outline type="rss" text="felix-arntz.me" title="felix-arntz.me" xmlUrl="https://felix-arntz.me/feed/" htmlUrl="https://felix-arntz.me/"/>
 <outline type="rss" text="Fernando Borretti" title="Fernando Borretti" xmlUrl="https://borretti.me/feed.xml" htmlUrl="https://borretti.me/"/>
 <outline type="rss" text="Ferns" title="Ferns" xmlUrl="https://howonlee.github.io/feed.xml" htmlUrl="https://howonlee.github.io/"/>
 <outline type="rss" text="fi-le.net" title="fi-le.net" xmlUrl="https://fi-le.net/feed.xml" htmlUrl="https://fi-le.net/"/>
 <outline type="rss" text="Filip Mares" title="Filip Mares" xmlUrl="https://filipmares.com/rss.xml" htmlUrl="https://filipmares.com/"/>
 <outline type="rss" text="FINN Technology" title="FINN Technology" xmlUrl="http://tech.finn.no/atom.xml" htmlUrl="https://tech.finn.no/"/>
 <outline type="rss" text="Firethering" title="Firethering" xmlUrl="https://firethering.com/feed/" htmlUrl="https://firethering.com/"/>
+<outline type="rss" text="firt.dev" title="firt.dev" xmlUrl="https://firt.dev/feed/feed.xml" htmlUrl="https://firt.dev/"/>
 <outline type="rss" text="Flavio Copes" title="Flavio Copes" xmlUrl="https://flaviocopes.com/rss.xml" htmlUrl="https://flaviocopes.com/"/>
+<outline type="rss" text="FlineDev" title="FlineDev" xmlUrl="https://fline.dev/feed.xml" htmlUrl="https://fline.dev/"/>
 <outline type="rss" text="Flo Crivello" title="Flo Crivello" xmlUrl="https://flocrivello.com/rss/" htmlUrl="https://flocrivello.com/"/>
 <outline type="rss" text="Florents Tselai" title="Florents Tselai" xmlUrl="https://tselai.com/feed.xml" htmlUrl="https://tselai.com/"/>
 <outline type="rss" text="Florian Hartmann" title="Florian Hartmann" xmlUrl="https://florian.github.io//feed.xml" htmlUrl="https://florian.github.io/"/>
 <outline type="rss" text="Florian Herrengt" title="Florian Herrengt" xmlUrl="https://blog.florianherrengt.com/rss.xml" htmlUrl="https://blog.florianherrengt.com/"/>
+<outline type="rss" text="Flowdeck Blog" title="Flowdeck Blog" xmlUrl="https://feed.flowdeck.studio/rss.xml" htmlUrl="https://flowdeck.studio/"/>
 <outline type="rss" text="Focused Chaos" title="Focused Chaos" xmlUrl="https://www.focusedchaos.co/feed" htmlUrl="https://focusedchaos.co/"/>
 <outline type="rss" text="ForgeCode Blog: Engineering the Software Factory" title="ForgeCode Blog: Engineering the Software Factory" xmlUrl="https://forgecode.dev/blog/atom.xml" htmlUrl="https://forgecode.dev/blog"/>
 <outline type="rss" text="Formal" title="Formal" xmlUrl="https://formal.ai/blog/index.xml" htmlUrl="https://formal.ai/blog"/>
@@ -471,9 +499,11 @@
 <outline type="rss" text="George Mandis" title="George Mandis" xmlUrl="https://george.mand.is/feed.xml" htmlUrl="https://george.mand.is/"/>
 <outline type="rss" text="George&#x27;s Techblog" title="George&#x27;s Techblog" xmlUrl="https://blog.georgovassilis.com/feed/" htmlUrl="https://blog.georgovassilis.com/"/>
 <outline type="rss" text="German Velasco" title="German Velasco" xmlUrl="https://www.germanvelasco.com/feed.xml" htmlUrl="https://germanvelasco.com/"/>
+<outline type="rss" text="Gett Tech" title="Gett Tech" xmlUrl="https://medium.com/feed/gett-engineering" htmlUrl="https://medium.com/gett-engineering"/>
 <outline type="rss" text="Giant Robots Smashing Into Other Giant Robots" title="Giant Robots Smashing Into Other Giant Robots" xmlUrl="https://feed.thoughtbot.com/" htmlUrl="https://thoughtbot.com/blog"/>
 <outline type="rss" text="Giles&#x27; blog" title="Giles&#x27; blog" xmlUrl="https://www.gilesthomas.com/feed/rss.xml" htmlUrl="https://gilesthomas.com/"/>
 <outline type="rss" text="GitLab Monthly Releases" title="GitLab Monthly Releases" xmlUrl="https://docs.gitlab.com/releases/releases.xml" htmlUrl="https://about.gitlab.com/blog"/>
+<outline type="rss" text="Giuseppe Gurgone" title="Giuseppe Gurgone" xmlUrl="https://giuseppegurgone.com/feed.xml" htmlUrl="https://giuseppegurgone.com/"/>
 <outline type="rss" text="Giventocode" title="Giventocode" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/giventocode/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/giventocode"/>
 <outline type="rss" text="Glama Blog" title="Glama Blog" xmlUrl="https://glama.ai/blog/rss.xml" htmlUrl="https://glama.ai/blog"/>
 <outline type="rss" text="Global Nerdy" title="Global Nerdy" xmlUrl="https://www.globalnerdy.com/feed/" htmlUrl="https://globalnerdy.com/"/>
@@ -489,6 +519,7 @@
 <outline type="rss" text="Gordon&#x27;s Notes" title="Gordon&#x27;s Notes" xmlUrl="https://notes.kateva.org/feeds/posts/default" htmlUrl="https://notes.kateva.org/"/>
 <outline type="rss" text="Grab Tech" title="Grab Tech" xmlUrl="https://engineering.grab.com/feed.xml" htmlUrl="https://engineering.grab.com/"/>
 <outline type="rss" text="Grammarly Blog" title="Grammarly Blog" xmlUrl="https://www.grammarly.com/blog/feed/" htmlUrl="https://grammarly.com/blog"/>
+<outline type="rss" text="Grant Isom" title="Grant Isom" xmlUrl="https://grantisom.com/feed.xml" htmlUrl="https://grantisom.com/"/>
 <outline type="rss" text="Grant Slatton&#x27;s Blog" title="Grant Slatton&#x27;s Blog" xmlUrl="https://grantslatton.com/rss.xml" htmlUrl="https://grantslatton.com/"/>
 <outline type="rss" text="Graphomane" title="Graphomane" xmlUrl="https://nealstephenson.substack.com/feed" htmlUrl="https://nealstephenson.substack.com/"/>
 <outline type="rss" text="Greg Baugues" title="Greg Baugues" xmlUrl="https://www.baugues.com/rss/" htmlUrl="https://baugues.com/"/>
@@ -508,15 +539,17 @@
 <outline type="rss" text="Hamel&#x27;s Blog" title="Hamel&#x27;s Blog" xmlUrl="https://hamel.dev/index.xml" htmlUrl="https://hamel.dev/"/>
 <outline type="rss" text="Han, Not Solo" title="Han, Not Solo" xmlUrl="https://leehanchung.github.io/feed.xml" htmlUrl="https://leehanchung.github.io/"/>
 <outline type="rss" text="hank.bond" title="hank.bond" xmlUrl="https://hank.bond/index.xml" htmlUrl="https://hank.bond/"/>
+<outline type="rss" text="Hans Reinl" title="Hans Reinl" xmlUrl="https://www.hansreinl.de/feed" htmlUrl="https://hansreinl.de/blog"/>
 <outline type="rss" text="Haptik Tech Blog" title="Haptik Tech Blog" xmlUrl="https://www.haptik.ai/tech/rss.xml" htmlUrl="https://haptik.ai/tech"/>
 <outline type="rss" text="Hardcore Software by Steven Sinofsky" title="Hardcore Software by Steven Sinofsky" xmlUrl="https://hardcoresoftware.learningbyshipping.com/feed" htmlUrl="https://hardcoresoftware.learningbyshipping.com/"/>
+<outline type="rss" text="Hashrocket" title="Hashrocket" xmlUrl="https://hashrocket.com/blog/posts.rss" htmlUrl="https://hashrocket.com/blog"/>
 <outline type="rss" text="Haskell for all" title="Haskell for all" xmlUrl="https://haskellforall.com/rss.xml" htmlUrl="https://haskellforall.com/"/>
 <outline type="rss" text="HelixML" title="HelixML" xmlUrl="https://blog.helix.ml/feed" htmlUrl="https://blog.helix.ml/"/>
 <outline type="rss" text="Helloform" title="Helloform" xmlUrl="https://helloform.com/rss.xml" htmlUrl="https://helloform.com/"/>
 <outline type="rss" text="Henrik Warne&#x27;s blog" title="Henrik Warne&#x27;s blog" xmlUrl="https://henrikwarne.com/feed/" htmlUrl="https://henrikwarne.com/"/>
 <outline type="rss" text="Henry Zhu" title="Henry Zhu" xmlUrl="https://maknee.github.io/feed.xml" htmlUrl="https://maknee.github.io/"/>
 <outline type="rss" text="Hexmos Journal" title="Hexmos Journal" xmlUrl="https://journal.hexmos.com/rss/" htmlUrl="https://journal.hexmos.com/"/>
-<outline type="rss" text="High Caffeine Content" title="High Caffeine Content" xmlUrl="https://www.highcaffeinecontent.com/blog/rss.xml" htmlUrl="https://highcaffeinecontent.com/blog"/>
+<outline type="rss" text="Hidde&#x27;s blog" title="Hidde&#x27;s blog" xmlUrl="https://hidde.blog/feed.xml" htmlUrl="https://hidde.blog/"/>
 <outline type="rss" text="High Growth Engineer" title="High Growth Engineer" xmlUrl="https://read.highgrowthengineer.com/feed" htmlUrl="https://read.highgrowthengineer.com/"/>
 <outline type="rss" text="Home on Harper Reed&#x27;s Blog" title="Home on Harper Reed&#x27;s Blog" xmlUrl="https://harper.blog/index.xml" htmlUrl="https://harper.blog/"/>
 <outline type="rss" text="Home on Lagomorph" title="Home on Lagomorph" xmlUrl="https://lagomor.ph/index.xml" htmlUrl="https://lagomor.ph/"/>
@@ -524,13 +557,14 @@
 <outline type="rss" text="Home on The Log Book of Manuel Kießling" title="Home on The Log Book of Manuel Kießling" xmlUrl="https://manuel.kiessling.net/index.xml" htmlUrl="https://manuel.kiessling.net/"/>
 <outline type="rss" text="Home on Verdi Kapuku" title="Home on Verdi Kapuku" xmlUrl="https://verdikapuku.com/index.xml" htmlUrl="https://verdikapuku.com/"/>
 <outline type="rss" text="Hopeful Monsters" title="Hopeful Monsters" xmlUrl="https://www.hopefulmons.com/feed" htmlUrl="https://hopefulmons.com/"/>
+<outline type="rss" text="Hubert Sablonnière" title="Hubert Sablonnière" xmlUrl="https://www.hsablonniere.com/articles-feed.xml" htmlUrl="https://hsablonniere.com/"/>
 <outline type="rss" text="HubSpot Product Blog (Live)" title="HubSpot Product Blog (Live)" xmlUrl="https://product.hubspot.com/blog/rss.xml" htmlUrl="https://product.hubspot.com/blog"/>
 <outline type="rss" text="Hugging Face" title="Hugging Face" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog"/>
 <outline type="rss" text="Hugh Howey" title="Hugh Howey" xmlUrl="https://hughhowey.com/feed/" htmlUrl="https://hughhowey.com/"/>
-<outline type="rss" text="Hugo Tunius" title="Hugo Tunius" xmlUrl="https://hugotunius.se/feed.xml" htmlUrl="https://hugotunius.se/"/>
 <outline type="rss" text="Human Who Codes" title="Human Who Codes" xmlUrl="https://humanwhocodes.com/feeds/blog.xml" htmlUrl="https://humanwhocodes.com/"/>
 <outline type="rss" text="Humane AI" title="Humane AI" xmlUrl="https://royapakzad.substack.com/feed" htmlUrl="https://royapakzad.substack.com/"/>
 <outline type="rss" text="Humane Ingenuity" title="Humane Ingenuity" xmlUrl="https://newsletter.dancohen.org/rss" htmlUrl="https://newsletter.dancohen.org/"/>
+<outline type="rss" text="Hwee-Boon Yar" title="Hwee-Boon Yar" xmlUrl="https://hboon.com/feed.xml" htmlUrl="https://hboon.com/"/>
 <outline type="rss" text="I am" title="I am" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/christianb/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/christianb"/>
 <outline type="rss" text="I Am Not a Robot" title="I Am Not a Robot" xmlUrl="https://iamnotarobot.substack.com/feed" htmlUrl="https://iamnotarobot.substack.com/"/>
 <outline type="rss" text="i am trask" title="i am trask" xmlUrl="https://iamtrask.github.io/feed.xml" htmlUrl="https://iamtrask.github.io/"/>
@@ -540,8 +574,10 @@
 <outline type="rss" text="Ian Duncan" title="Ian Duncan" xmlUrl="https://www.iankduncan.com/rss.xml" htmlUrl="https://iankduncan.com/"/>
 <outline type="rss" text="Ian’s Blog" title="Ian’s Blog" xmlUrl="https://ianbarber.blog/feed/" htmlUrl="https://ianbarber.blog/"/>
 <outline type="rss" text="ideas on data insights" title="ideas on data insights" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/seokjin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/seokjin"/>
+<outline type="rss" text="idiots With iOS" title="idiots With iOS" xmlUrl="https://idiotswithios.com/feed/" htmlUrl="https://idiotswithios.com/"/>
 <outline type="rss" text="Idle Thoughts" title="Idle Thoughts" xmlUrl="https://rjp.io/blog/rss.xml" htmlUrl="https://rjp.io/blog"/>
 <outline type="rss" text="IEEE Spectrum" title="IEEE Spectrum" xmlUrl="https://spectrum.ieee.org/feeds/feed.rss" htmlUrl="https://spectrum.ieee.org/"/>
+<outline type="rss" text="Igor Kulman" title="Igor Kulman" xmlUrl="https://blog.kulman.sk/index.xml" htmlUrl="https://blog.kulman.sk/"/>
 <outline type="rss" text="Igor Ostrovsky" title="Igor Ostrovsky" xmlUrl="http://feeds.feedburner.com/igoro" htmlUrl="https://igoro.com/"/>
 <outline type="rss" text="Igor&#x27;s Techno Club" title="Igor&#x27;s Techno Club" xmlUrl="https://igorstechnoclub.com/feed/" htmlUrl="https://igorstechnoclub.com/"/>
 <outline type="rss" text="IMG.LY: Blog" title="IMG.LY: Blog" xmlUrl="https://img.ly/blog/rss.xml" htmlUrl="https://img.ly/blog"/>
@@ -552,12 +588,14 @@
 <outline type="rss" text="Industrial Empathy" title="Industrial Empathy" xmlUrl="https://www.industrialempathy.com/feed/feed.xml" htmlUrl="https://industrialempathy.com/"/>
 <outline type="rss" text="inFERENCe" title="inFERENCe" xmlUrl="https://www.inference.vc/rss/" htmlUrl="https://inference.vc/"/>
 <outline type="rss" text="Infinity Interactive Blog" title="Infinity Interactive Blog" xmlUrl="https://iinteractive.com/resources/blog/feed.xml" htmlUrl="https://iinteractive.com/resources/blog"/>
+<outline type="rss" text="Information Overload" title="Information Overload" xmlUrl="https://information-overload.net/index.xml" htmlUrl="https://information-overload.net/"/>
 <outline type="rss" text="Infrastructure as Code" title="Infrastructure as Code" xmlUrl="https://infrastructure-as-code.com/feed.xml" htmlUrl="https://infrastructure-as-code.com/"/>
 <outline type="rss" text="inkdroid" title="inkdroid" xmlUrl="https://inkdroid.org/feed.xml" htmlUrl="https://inkdroid.org/"/>
 <outline type="rss" text="Innolitics" title="Innolitics" xmlUrl="https://innolitics.com/feed.xml" htmlUrl="https://innolitics.com/"/>
 <outline type="rss" text="INNOQ" title="INNOQ" xmlUrl="https://www.innoq.com/en/feed.atom" htmlUrl="https://innoq.com/en"/>
 <outline type="rss" text="Innovation Nation" title="Innovation Nation" xmlUrl="https://innovationnation.blog/feed" htmlUrl="https://innovationnation.blog/"/>
 <outline type="rss" text="Inside Atlassian" title="Inside Atlassian" xmlUrl="https://www.atlassian.com/blog/feed" htmlUrl="https://atlassian.com/blog"/>
+<outline type="rss" text="Inside GOV.UK" title="Inside GOV.UK" xmlUrl="https://insidegovuk.blog.gov.uk/feed/" htmlUrl="https://insidegovuk.blog.gov.uk/"/>
 <outline type="rss" text="Inside Nutrient" title="Inside Nutrient" xmlUrl="https://www.nutrient.io/blog/feed.atom" htmlUrl="https://nutrient.io/blog"/>
 <outline type="rss" text="Inside the AI Data Cloud" title="Inside the AI Data Cloud" xmlUrl="https://publish-p57963-e462109.adobeaemcloud.com/feed/?lang=en" htmlUrl="https://snowflake.com/en/blog"/>
 <outline type="rss" text="Insights" title="Insights" xmlUrl="https://www.reaktor.com/insights-and-events/rss.xml" htmlUrl="https://reaktor.com/insights-and-events"/>
@@ -570,19 +608,23 @@
 <outline type="rss" text="Interjected Future" title="Interjected Future" xmlUrl="https://interjectedfuture.com/rss/" htmlUrl="https://interjectedfuture.com/"/>
 <outline type="rss" text="Inverted Passion" title="Inverted Passion" xmlUrl="https://invertedpassion.com/feed/" htmlUrl="https://invertedpassion.com/"/>
 <outline type="rss" text="Inviting Epiphany" title="Inviting Epiphany" xmlUrl="https://richardminerich.com/feed/" htmlUrl="https://richardminerich.com/"/>
+<outline type="rss" text="iOS Development on Ivan: Thinking" title="iOS Development on Ivan: Thinking" xmlUrl="https://ivanthinking.net/tags/ios-development/index.xml" htmlUrl="https://ivanthinking.net/tags/ios-development"/>
 <outline type="rss" text="IoT hiker&#x27;s guide to the cloud" title="IoT hiker&#x27;s guide to the cloud" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jmservera/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jmservera"/>
 <outline type="rss" text="Iouri Khramtsov" title="Iouri Khramtsov" xmlUrl="https://www.i-kh.net/feed" htmlUrl="https://i-kh.net/"/>
 <outline type="rss" text="Irrational Exuberance" title="Irrational Exuberance" xmlUrl="https://lethain.com/feeds.xml" htmlUrl="https://lethain.com/"/>
 <outline type="rss" text="Isaac Su" title="Isaac Su" xmlUrl="https://isaacsu.com/feed/" htmlUrl="https://isaacsu.com/"/>
 <outline type="rss" text="ISE Developer Blog" title="ISE Developer Blog" xmlUrl="https://devblogs.microsoft.com/ise/feed/" htmlUrl="https://devblogs.microsoft.com/ise"/>
+<outline type="rss" text="Ivan Magda" title="Ivan Magda" xmlUrl="https://ivanmagda.dev/rss.xml" htmlUrl="https://ivanmagda.dev/"/>
 <outline type="rss" text="IWB Blog" title="IWB Blog" xmlUrl="https://blog.irvingwb.com/feed" htmlUrl="https://blog.irvingwb.com/"/>
 <outline type="rss" text="Jack Franklin" title="Jack Franklin" xmlUrl="https://www.jackfranklin.co.uk/feed.xml" htmlUrl="https://jackfranklin.co.uk/"/>
 <outline type="rss" text="Jacob Tomlinson" title="Jacob Tomlinson" xmlUrl="https://jacobtomlinson.dev/feed.xml" htmlUrl="https://jacobtomlinson.dev/"/>
 <outline type="rss" text="Jacques Corby-Tuech" title="Jacques Corby-Tuech" xmlUrl="https://www.jacquescorbytuech.com/rss.xml" htmlUrl="https://jacquescorbytuech.com/"/>
+<outline type="rss" text="Jaim Zuber" title="Jaim Zuber" xmlUrl="https://jaimzuber.com/feed.xml" htmlUrl="https://jaimzuber.com/"/>
 <outline type="rss" text="Jake Gold" title="Jake Gold" xmlUrl="https://jacob.gold/index.xml" htmlUrl="https://jacob.gold/"/>
 <outline type="rss" text="jaketrent.com" title="jaketrent.com" xmlUrl="https://jaketrent.com/post/feed.xml" htmlUrl="https://jaketrent.com/post"/>
 <outline type="rss" text="Jam.dev blog" title="Jam.dev blog" xmlUrl="https://jam.dev/blog/rss/" htmlUrl="https://jam.dev/blog"/>
 <outline type="rss" text="James Haydon" title="James Haydon" xmlUrl="https://jameshaydon.github.io/atom.xml" htmlUrl="https://jameshaydon.github.io/"/>
+<outline type="rss" text="James O&#x27;Claire" title="James O&#x27;Claire" xmlUrl="https://jamesoclaire.com/feed/" htmlUrl="https://jamesoclaire.com/"/>
 <outline type="rss" text="Jamie D" title="Jamie D" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jamiedalton/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jamiedalton"/>
 <outline type="rss" text="Jamie&#x27;s Junk" title="Jamie&#x27;s Junk" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jamiemac/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jamiemac"/>
 <outline type="rss" text="Jampa.dev" title="Jampa.dev" xmlUrl="https://www.jampa.dev/feed" htmlUrl="https://jampa.dev/"/>
@@ -603,7 +645,9 @@
 <outline type="rss" text="Jeremy&#x27;s Programming Blog" title="Jeremy&#x27;s Programming Blog" xmlUrl="https://www.jeremymorgan.com/blog/index.xml" htmlUrl="https://jeremymorgan.com/blog"/>
 <outline type="rss" text="Jeroen Janssens" title="Jeroen Janssens" xmlUrl="https://jeroenjanssens.com/feed.xml" htmlUrl="https://jeroenjanssens.com/"/>
 <outline type="rss" text="jerpint" title="jerpint" xmlUrl="https://www.jerpint.io/rss.xml" htmlUrl="https://jerpint.io/"/>
+<outline type="rss" text="Jerry Jones" title="Jerry Jones" xmlUrl="https://jerryjones.dev/feed/" htmlUrl="https://jerryjones.dev/"/>
 <outline type="rss" text="Jessitron" title="Jessitron" xmlUrl="https://jessitron.com/feed/" htmlUrl="https://jessitron.com/"/>
+<outline type="rss" text="Jevgeni Agnevstsikov" title="Jevgeni Agnevstsikov" xmlUrl="https://jevgenitig.github.io/my-apps/feed.xml" htmlUrl="https://jevgenitig.github.io/my-apps/writing"/>
 <outline type="rss" text="Ji-Ha&#x27;s Blog" title="Ji-Ha&#x27;s Blog" xmlUrl="https://jiha-kim.github.io/feed.xml" htmlUrl="https://jiha-kim.github.io/"/>
 <outline type="rss" text="Jigger Wit" title="Jigger Wit" xmlUrl="https://jiggerwit.wordpress.com/feed/" htmlUrl="https://jiggerwit.wordpress.com/"/>
 <outline type="rss" text="jimmyhmiller.github.io" title="jimmyhmiller.github.io" xmlUrl="http://jimmyhmiller.com/feed.xml" htmlUrl="https://jimmyhmiller.com/"/>
@@ -619,6 +663,7 @@
 <outline type="rss" text="Jon Udell" title="Jon Udell" xmlUrl="https://blog.jonudell.net/feed/" htmlUrl="https://blog.jonudell.net/"/>
 <outline type="rss" text="jonathannen.com" title="jonathannen.com" xmlUrl="https://jonathannen.com/rss.xml" htmlUrl="https://jonathannen.com/"/>
 <outline type="rss" text="jonno.nz" title="jonno.nz" xmlUrl="https://jonno.nz/feed.xml" htmlUrl="https://jonno.nz/"/>
+<outline type="rss" text="Jono&#x27;s Corner" title="Jono&#x27;s Corner" xmlUrl="https://www.dgt.is/blog/feed/feed.xml" htmlUrl="https://dgt.is/blog"/>
 <outline type="rss" text="jonstokes.com" title="jonstokes.com" xmlUrl="https://www.jonstokes.com/feed" htmlUrl="https://jonstokes.com/"/>
 <outline type="rss" text="Joost.blog" title="Joost.blog" xmlUrl="https://joost.blog/feed.xml" htmlUrl="https://joost.blog/"/>
 <outline type="rss" text="Jordan Cooper&#x27;s Blog: startups, venture capital, etc…" title="Jordan Cooper&#x27;s Blog: startups, venture capital, etc…" xmlUrl="https://jordancooper.blog/feed/" htmlUrl="https://jordancooper.blog/"/>
@@ -629,6 +674,7 @@
 <outline type="rss" text="Joshtronic" title="Joshtronic" xmlUrl="https://joshtronic.com/atom.xml" htmlUrl="https://joshtronic.com/"/>
 <outline type="rss" text="Joshua Rogers’ Scribbles" title="Joshua Rogers’ Scribbles" xmlUrl="https://joshua.hu/feed.xml" htmlUrl="https://joshua.hu/"/>
 <outline type="rss" text="Juan Reyero" title="Juan Reyero" xmlUrl="https://juanreyero.com/index.xml" htmlUrl="https://juanreyero.com/"/>
+<outline type="rss" text="Juanpe Catalán" title="Juanpe Catalán" xmlUrl="https://juanpecatalan.com/feed.xml" htmlUrl="https://juanpecatalan.com/blog"/>
 <outline type="rss" text="Julien&#x27;s DevRel corner" title="Julien&#x27;s DevRel corner" xmlUrl="https://lengrand.fr/rss/" htmlUrl="https://lengrand.fr/"/>
 <outline type="rss" text="Justin Abrahms" title="Justin Abrahms" xmlUrl="https://justin.abrah.ms/rss.xml" htmlUrl="https://justin.abrah.ms/"/>
 <outline type="rss" text="Justin Jackson" title="Justin Jackson" xmlUrl="https://justinjackson.ca/feed" htmlUrl="https://justinjackson.ca/"/>
@@ -654,27 +700,35 @@
 <outline type="rss" text="Kevin Lacker&#x27;s blog" title="Kevin Lacker&#x27;s blog" xmlUrl="https://lacker.io/feed.xml" htmlUrl="https://lacker.io/"/>
 <outline type="rss" text="Kevin Lin" title="Kevin Lin" xmlUrl="https://kevinslin.com/rss.xml" htmlUrl="https://kevinslin.com/"/>
 <outline type="rss" text="Kevin Rose" title="Kevin Rose" xmlUrl="https://www.kevinrose.com/rss/" htmlUrl="https://kevinrose.com/"/>
+<outline type="rss" text="Khoa Pham" title="Khoa Pham" xmlUrl="https://onmyway133.com/index.xml" htmlUrl="https://onmyway133.com/"/>
 <outline type="rss" text="Kilo Blog" title="Kilo Blog" xmlUrl="https://blog.kilo.ai/feed" htmlUrl="https://blog.kilo.ai/"/>
 <outline type="rss" text="Kiran&#x27;s Blog" title="Kiran&#x27;s Blog" xmlUrl="https://kirancodes.me/rss.xml" htmlUrl="https://kirancodes.me/"/>
+<outline type="rss" text="KIRUPA" title="KIRUPA" xmlUrl="https://www.kirupa.com/modular/kirupa.xml" htmlUrl="https://kirupa.com/"/>
 <outline type="rss" text="KK" title="KK" xmlUrl="https://kevinkelly.substack.com/feed" htmlUrl="https://kevinkelly.substack.com/"/>
 <outline type="rss" text="koaning.io" title="koaning.io" xmlUrl="https://koaning.io/feed.xml" htmlUrl="https://koaning.io/"/>
+<outline type="rss" text="Kodeco" title="Kodeco" xmlUrl="https://www.kodeco.com:443/feed" htmlUrl="https://kodeco.com/"/>
 <outline type="rss" text="Koen van Gilst" title="Koen van Gilst" xmlUrl="https://koenvangilst.nl/feed.xml" htmlUrl="https://koenvangilst.nl/"/>
 <outline type="rss" text="Kogan.com Dev Blog" title="Kogan.com Dev Blog" xmlUrl="https://devblog.kogan.com/blog?format=rss" htmlUrl="https://devblog.kogan.com/"/>
 <outline type="rss" text="Kong Konnect" title="Kong Konnect" xmlUrl="https://konghq.com/feed/rss/blogs" htmlUrl="https://konghq.com/blog/tag/insomnia"/>
 <outline type="rss" text="Korny’s Blog" title="Korny’s Blog" xmlUrl="https://blog.korny.info/feed.xml" htmlUrl="https://blog.korny.info/"/>
 <outline type="rss" text="kosasaki&#x27;s Analytics Blog" title="kosasaki&#x27;s Analytics Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kosasaki/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kosasaki"/>
+<outline type="rss" text="kouworks" title="kouworks" xmlUrl="https://en.kou-works.jp/rss.xml" htmlUrl="https://en.kou-works.jp/"/>
 <outline type="rss" text="Koyeb" title="Koyeb" xmlUrl="https://www.koyeb.com/feed.xml" htmlUrl="https://koyeb.com/"/>
 <outline type="rss" text="Krayorn" title="Krayorn" xmlUrl="https://www.krayorn.com/rss.xml" htmlUrl="https://krayorn.com/"/>
+<outline type="rss" text="Krzysztof Zabłocki" title="Krzysztof Zabłocki" xmlUrl="https://merowing.info/rss.xml" htmlUrl="https://merowing.info/"/>
 <outline type="rss" text="Kurtis&#x27; Blog" title="Kurtis&#x27; Blog" xmlUrl="https://kurtis.weblog.lol/atom.xml" htmlUrl="https://kurtis.weblog.lol/"/>
 <outline type="rss" text="kvark&#x27;s dev blog" title="kvark&#x27;s dev blog" xmlUrl="http://kvark.github.io/feed.xml" htmlUrl="https://kvark.github.io/"/>
 <outline type="rss" text="kvz.io" title="kvz.io" xmlUrl="https://kvz.io/feed.xml" htmlUrl="https://kvz.io/blog"/>
+<outline type="rss" text="kyle.cascade.family" title="kyle.cascade.family" xmlUrl="https://kyle.cascade.family/index.xml" htmlUrl="https://kyle.cascade.family/"/>
 <outline type="rss" text="Kyrylo Silin" title="Kyrylo Silin" xmlUrl="https://kyrylo.org/feed.xml" htmlUrl="https://kyrylo.org/"/>
 <outline type="rss" text="Kyunghyun Cho" title="Kyunghyun Cho" xmlUrl="https://kyunghyuncho.me/feed/" htmlUrl="https://kyunghyuncho.me/"/>
 <outline type="rss" text="Labnotes (by Assaf Arkin)" title="Labnotes (by Assaf Arkin)" xmlUrl="https://labnotes.org/rss/" htmlUrl="https://labnotes.org/"/>
+<outline type="rss" text="Langur Monkey" title="Langur Monkey" xmlUrl="https://tonisagrista.com/index.xml" htmlUrl="https://tonisagrista.com/"/>
 <outline type="rss" text="Latent.Space" title="Latent.Space" xmlUrl="https://www.latent.space/feed" htmlUrl="https://latent.space/"/>
 <outline type="rss" text="LaunchDarkly Blog RSS Feed" title="LaunchDarkly Blog RSS Feed" xmlUrl="https://launchdarkly.com/blog/feed/" htmlUrl="https://launchdarkly.com/blog"/>
 <outline type="rss" text="Lawrence Jones" title="Lawrence Jones" xmlUrl="https://blog.lawrencejones.dev/feed.xml" htmlUrl="https://blog.lawrencejones.dev/"/>
 <outline type="rss" text="lcamtuf’s thing" title="lcamtuf’s thing" xmlUrl="https://blog.coredump.cx/feed" htmlUrl="https://blog.coredump.cx/"/>
+<outline type="rss" text="LDomaradzki.com" title="LDomaradzki.com" xmlUrl="https://ldomaradzki.com/atom.xml" htmlUrl="https://ldomaradzki.com/"/>
 <outline type="rss" text="Le Café Central de DeVa" title="Le Café Central de DeVa" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/deva/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/deva"/>
 <outline type="rss" text="Leadership Garden" title="Leadership Garden" xmlUrl="https://leadership.garden/atom/" htmlUrl="https://leadership.garden/"/>
 <outline type="rss" text="leblancfg.com" title="leblancfg.com" xmlUrl="https://leblancfg.com/feeds/all.atom.xml" htmlUrl="https://leblancfg.com/"/>
@@ -687,11 +741,13 @@
 <outline type="rss" text="Life plus Linux" title="Life plus Linux" xmlUrl="http://lifepluslinux.blogspot.com/feeds/posts/default" htmlUrl="https://lifepluslinux.blogspot.com/"/>
 <outline type="rss" text="Lift High The Muse" title="Lift High The Muse" xmlUrl="https://justismills.substack.com/feed" htmlUrl="https://justismills.substack.com/"/>
 <outline type="rss" text="Lil&#x27;Log" title="Lil&#x27;Log" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/"/>
+<outline type="rss" text="Limboy&#x27;s HQ" title="Limboy&#x27;s HQ" xmlUrl="https://limboy.me/rss.xml" htmlUrl="https://limboy.me/"/>
 <outline type="rss" text="lincolnquirk.com" title="lincolnquirk.com" xmlUrl="https://www.lincolnquirk.com/feed.xml" htmlUrl="https://lincolnquirk.com/"/>
 <outline type="rss" text="Lior Sinai" title="Lior Sinai" xmlUrl="https://liorsinai.github.io/feed.xml" htmlUrl="https://liorsinai.github.io/"/>
 <outline type="rss" text="liquidbrain" title="liquidbrain" xmlUrl="https://liquidbrain.net/rss/" htmlUrl="https://liquidbrain.net/"/>
 <outline type="rss" text="Little Man In My Head" title="Little Man In My Head" xmlUrl="https://littlemaninmyhead.wordpress.com/feed/" htmlUrl="https://littlemaninmyhead.wordpress.com/"/>
 <outline type="rss" text="Little Short Bulletins" title="Little Short Bulletins" xmlUrl="https://leebutterman.com/feed.xml" htmlUrl="https://leebutterman.com/"/>
+<outline type="rss" text="Livsy Code" title="Livsy Code" xmlUrl="https://livsycode.com/feed/" htmlUrl="https://livsycode.com/"/>
 <outline type="rss" text="Locklin on science" title="Locklin on science" xmlUrl="https://scottlocklin.wordpress.com/feed/" htmlUrl="https://scottlocklin.wordpress.com/"/>
 <outline type="rss" text="Loeber on Substack" title="Loeber on Substack" xmlUrl="https://essays.johnloeber.com/feed" htmlUrl="https://essays.johnloeber.com/"/>
 <outline type="rss" text="Lorenzo Pieri’s Blog" title="Lorenzo Pieri’s Blog" xmlUrl="https://lorenzopieri.com/feed.xml" htmlUrl="https://lorenzopieri.com/"/>
@@ -704,6 +760,8 @@
 <outline type="rss" text="Luminousmen Blog" title="Luminousmen Blog" xmlUrl="https://luminousmen.com/feeds/" htmlUrl="https://luminousmen.com/"/>
 <outline type="rss" text="luttig&#x27;s learnings" title="luttig&#x27;s learnings" xmlUrl="https://blog.johnluttig.com/feed" htmlUrl="https://blog.johnluttig.com/"/>
 <outline type="rss" text="Lutz Roeder" title="Lutz Roeder" xmlUrl="https://www.lutzroeder.com/feed" htmlUrl="https://lutzroeder.com/"/>
+<outline type="rss" text="Lyonesse Research" title="Lyonesse Research" xmlUrl="https://lyonesse.app/feed.xml" htmlUrl="https://lyonesse.app/blog.html"/>
+<outline type="rss" text="macbox guides" title="macbox guides" xmlUrl="https://macbox.ai/guides/rss.xml" htmlUrl="https://macbox.ai/guides"/>
 <outline type="rss" text="Machine" title="Machine" xmlUrl="https://www.machine.news/rss/" htmlUrl="https://machine.news/"/>
 <outline type="rss" text="Machine Learning (Theory)" title="Machine Learning (Theory)" xmlUrl="https://hunch.net/?feed=rss2" htmlUrl="https://hunch.net/"/>
 <outline type="rss" text="Machine Learning and BI Solutions on Cloud" title="Machine Learning and BI Solutions on Cloud" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/business_intelligence1/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/business_intelligence1"/>
@@ -722,6 +780,7 @@
 <outline type="rss" text="Make Art with Python" title="Make Art with Python" xmlUrl="https://www.makeartwithpython.com/blog/feed.xml" htmlUrl="https://makeartwithpython.com/blog"/>
 <outline type="rss" text="Malte Lantin" title="Malte Lantin" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/malte_lantin/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/malte_lantin"/>
 <outline type="rss" text="mandates" title="mandates" xmlUrl="https://ethanding.substack.com/feed" htmlUrl="https://ethanding.substack.com/"/>
+<outline type="rss" text="Manton Reece" title="Manton Reece" xmlUrl="https://www.manton.org/feed.xml" htmlUrl="https://manton.org/"/>
 <outline type="rss" text="Manual do Usuário" title="Manual do Usuário" xmlUrl="https://manualdousuario.net/en/feed/" htmlUrl="https://notes.ghed.in/"/>
 <outline type="rss" text="Marc Brooker&#x27;s Blog" title="Marc Brooker&#x27;s Blog" xmlUrl="https://brooker.co.za/blog/atom.xml" htmlUrl="https://brooker.co.za/blog"/>
 <outline type="rss" text="marcgg#blog" title="marcgg#blog" xmlUrl="https://marcgg.com/atom/blog.xml" htmlUrl="https://marcgg.com/"/>
@@ -796,11 +855,15 @@
 <outline type="rss" text="Microsoft Machine Learning Server" title="Microsoft Machine Learning Server" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mlserver/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/mlserver"/>
 <outline type="rss" text="Microsoft Research" title="Microsoft Research" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://microsoft.com/en-us/research"/>
 <outline type="rss" text="Microsoft Web N-Gram" title="Microsoft Web N-Gram" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/webngram/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/webngram"/>
+<outline type="rss" text="Mihaela&#x27;s Lab" title="Mihaela&#x27;s Lab" xmlUrl="https://aleahim.com/rss.xml" htmlUrl="https://aleahim.com/"/>
 <outline type="rss" text="Mike Ayles" title="Mike Ayles" xmlUrl="https://www.mikeayles.com/rss.xml" htmlUrl="https://mikeayles.com/"/>
 <outline type="rss" text="Mike Grouchy" title="Mike Grouchy" xmlUrl="https://mikegrouchy.com/rss.xml" htmlUrl="https://mikegrouchy.com/"/>
 <outline type="rss" text="Mike Kasberg&#x27;s Blog" title="Mike Kasberg&#x27;s Blog" xmlUrl="https://www.mikekasberg.com/feed.xml" htmlUrl="https://mikekasberg.com/"/>
+<outline type="rss" text="Mike Zornek" title="Mike Zornek" xmlUrl="https://mikezornek.com/index.xml" htmlUrl="https://mikezornek.com/"/>
 <outline type="rss" text="Miloš Švaňa" title="Miloš Švaňa" xmlUrl="https://svana.name/feed/" htmlUrl="https://svana.name/"/>
 <outline type="rss" text="MIND THE NERD" title="MIND THE NERD" xmlUrl="https://mindthenerd.com/rss/" htmlUrl="https://mindthenerd.com/"/>
+<outline type="rss" text="Mindless Rambling Nonsense" title="Mindless Rambling Nonsense" xmlUrl="https://pauldambra.dev/feed.xml" htmlUrl="https://pauldambra.dev/"/>
+<outline type="rss" text="minimal swift" title="minimal swift" xmlUrl="https://laurentbrusa.hashnode.dev/rss.xml" htmlUrl="https://laurentbrusa.hashnode.dev/"/>
 <outline type="rss" text="Minko Gechev&#x27;s blog" title="Minko Gechev&#x27;s blog" xmlUrl="https://blog.mgechev.com/feed.xml" htmlUrl="https://blog.mgechev.com/"/>
 <outline type="rss" text="Mintlify Blog" title="Mintlify Blog" xmlUrl="https://www.mintlify.com/feed.xml" htmlUrl="https://mintlify.com/blog"/>
 <outline type="rss" text="Mira Welner&#x27;s Tech Blog!" title="Mira Welner&#x27;s Tech Blog!" xmlUrl="https://mirawelner.com/atom.xml" htmlUrl="https://mirawelner.com/"/>
@@ -816,10 +879,12 @@
 <outline type="rss" text="Moncef Abboud" title="Moncef Abboud" xmlUrl="https://cefboud.com/feed.xml" htmlUrl="https://cefboud.com/"/>
 <outline type="rss" text="MongoDB" title="MongoDB" xmlUrl="https://www.mongodb.com/company/blog/rss" htmlUrl="https://mongodb.com/blog"/>
 <outline type="rss" text="MoonBit Blog" title="MoonBit Blog" xmlUrl="https://www.moonbitlang.com/blog/atom.xml" htmlUrl="https://moonbitlang.com/blog"/>
+<outline type="rss" text="Morax Cheng" title="Morax Cheng" xmlUrl="https://moraxcheng.me/rss.xml" htmlUrl="https://moraxcheng.me/blog"/>
 <outline type="rss" text="Morten Just" title="Morten Just" xmlUrl="https://mortenjust.com/rss/" htmlUrl="https://mortenjust.com/"/>
 <outline type="rss" text="moser’s frame shop" title="moser’s frame shop" xmlUrl="https://anthonymoser.github.io/writing/feed.xml" htmlUrl="https://anthonymoser.github.io/writing"/>
 <outline type="rss" text="mostlymaths.net" title="mostlymaths.net" xmlUrl="https://mostlymaths.net/index.xml" htmlUrl="https://mostlymaths.net/"/>
 <outline type="rss" text="MotherDuck Blog posts" title="MotherDuck Blog posts" xmlUrl="https://motherduck.com/atom.xml" htmlUrl="https://motherduck.com/"/>
+<outline type="rss" text="Mozilla Foundation Blog" title="Mozilla Foundation Blog" xmlUrl="https://www.mozillafoundation.org/en/blog/rss/" htmlUrl="https://mozillafoundation.org/en/blog"/>
 <outline type="rss" text="Mozilla.ai" title="Mozilla.ai" xmlUrl="https://blog.mozilla.ai/rss/" htmlUrl="https://blog.mozilla.ai/"/>
 <outline type="rss" text="mrandri19.github.io" title="mrandri19.github.io" xmlUrl="https://mrandri19.github.io/feed.xml" htmlUrl="https://mrandri19.github.io/"/>
 <outline type="rss" text="MSDN TechTalks" title="MSDN TechTalks" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/techtalks/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/techtalks"/>
@@ -832,6 +897,7 @@
 <outline type="rss" text="My Ramblings" title="My Ramblings" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/speak/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/speak"/>
 <outline type="rss" text="My Very Best AI Slop" title="My Very Best AI Slop" xmlUrl="https://www.vinniefalco.com/feed" htmlUrl="https://vinniefalco.com/"/>
 <outline type="rss" text="N=1 (marcua’s blog)" title="N=1 (marcua’s blog)" xmlUrl="https://blog.marcua.net/feed.xml" htmlUrl="https://blog.marcua.net/"/>
+<outline type="rss" text="nadol.dev" title="nadol.dev" xmlUrl="https://nadol.dev/rss.xml" htmlUrl="https://nadol.dev/"/>
 <outline type="rss" text="Nango" title="Nango" xmlUrl="https://nango.dev/blog/rss.xml" htmlUrl="https://nango.dev/blog"/>
 <outline type="rss" text="Nanonets Blog" title="Nanonets Blog" xmlUrl="https://nanonets.com/blog/rss/" htmlUrl="https://nanonets.com/blog"/>
 <outline type="rss" text="Nat Eliason" title="Nat Eliason" xmlUrl="https://www.nateliason.com/feed.xml" htmlUrl="https://nateliason.com/blog"/>
@@ -864,9 +930,12 @@
 <outline type="rss" text="Ninjas and Robots" title="Ninjas and Robots" xmlUrl="https://ninjasandrobots.com/feed" htmlUrl="https://ninjasandrobots.com/"/>
 <outline type="rss" text="Nintil" title="Nintil" xmlUrl="https://nintil.com/rss.xml" htmlUrl="https://nintil.com/"/>
 <outline type="rss" text="Nishant Soni" title="Nishant Soni" xmlUrl="https://blog.nishantsoni.com/feed" htmlUrl="https://blog.nishantsoni.com/"/>
+<outline type="rss" text="Nitay Neeman&#x27;s Website" title="Nitay Neeman&#x27;s Website" xmlUrl="https://nitayneeman.com/index.xml" htmlUrl="https://nitayneeman.com/"/>
+<outline type="rss" text="NN/g latest articles and announcements" title="NN/g latest articles and announcements" xmlUrl="https://www.nngroup.com/feed/rss/" htmlUrl="https://nngroup.com/"/>
 <outline type="rss" text="NO Complexity" title="NO Complexity" xmlUrl="https://nocomplexity.com/feed/" htmlUrl="https://nocomplexity.com/"/>
 <outline type="rss" text="No One&#x27;s Happy" title="No One&#x27;s Happy" xmlUrl="https://nooneshappy.com/rss.xml" htmlUrl="https://nooneshappy.com/"/>
 <outline type="rss" text="Noahpinion" title="Noahpinion" xmlUrl="https://www.noahpinion.blog/feed" htmlUrl="https://noahpinion.blog/"/>
+<outline type="rss" text="Noam Efergan" title="Noam Efergan" xmlUrl="https://nowham.dev/rss.xml" htmlUrl="https://nowham.dev/"/>
 <outline type="rss" text="NonZero Newsletter" title="NonZero Newsletter" xmlUrl="https://www.nonzero.org/feed" htmlUrl="https://nonzero.org/"/>
 <outline type="rss" text="Noos" title="Noos" xmlUrl="https://noos.blog/atom.xml" htmlUrl="https://noos.blog/"/>
 <outline type="rss" text="Normcore Tech" title="Normcore Tech" xmlUrl="https://newsletter.vickiboykis.com/rss" htmlUrl="https://newsletter.vickiboykis.com/"/>
@@ -880,7 +949,9 @@
 <outline type="rss" text="Nylas" title="Nylas" xmlUrl="https://www.nylas.com/blog/feed/" htmlUrl="https://nylas.com/blog"/>
 <outline type="rss" text="Nym HQ" title="Nym HQ" xmlUrl="https://app.nymhq.com/writing/rss" htmlUrl="https://adambreckler.com/"/>
 <outline type="rss" text="N’s Blog" title="N’s Blog" xmlUrl="https://nmn.gl/blog/feed.xml" htmlUrl="https://nmn.gl/blog"/>
-<outline type="rss" text="Observational Hazard" title="Observational Hazard" xmlUrl="https://www.observationalhazard.com/feeds/posts/default" htmlUrl="https://observationalhazard.com/"/>
+<outline type="rss" text="o-LIVE-r" title="o-LIVE-r" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/olivers/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/olivers"/>
+<outline type="rss" text="Obelisk Club" title="Obelisk Club" xmlUrl="https://obelisk.club/feed.xml" htmlUrl="https://obelisk.club/blog"/>
+<outline type="rss" text="ObjectBox" title="ObjectBox" xmlUrl="https://objectbox.io/feed/" htmlUrl="https://objectbox.io/"/>
 <outline type="rss" text="OCTO Talks !" title="OCTO Talks !" xmlUrl="https://blog.octo.com/feed" htmlUrl="https://blog.octo.com/"/>
 <outline type="rss" text="Office Natural Language Team Blog" title="Office Natural Language Team Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/naturallanguage/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/naturallanguage"/>
 <outline type="rss" text="Ofir Press" title="Ofir Press" xmlUrl="https://ofir.io/feed.xml" htmlUrl="https://ofir.io/ofir.io"/>
@@ -891,6 +962,7 @@
 <outline type="rss" text="Omar Abid" title="Omar Abid" xmlUrl="https://omarabid.com/feed.xml" htmlUrl="https://omarabid.com/"/>
 <outline type="rss" text="On my Om" title="On my Om" xmlUrl="https://om.co/feed/" htmlUrl="https://om.co/"/>
 <outline type="rss" text="One Useful Thing" title="One Useful Thing" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://oneusefulthing.org/"/>
+<outline type="rss" text="OneV&#x27;s Den" title="OneV&#x27;s Den" xmlUrl="https://onevcat.com/feed.xml" htmlUrl="https://onevcat.com/"/>
 <outline type="rss" text="Onur Solmaz blog" title="Onur Solmaz blog" xmlUrl="https://solmaz.io/feed/articles.xml" htmlUrl="https://solmaz.io/"/>
 <outline type="rss" text="OpenAI Engineering News" title="OpenAI Engineering News" xmlUrl="https://openai.com/news/engineering/rss.xml" htmlUrl="https://openai.com/news/engineering"/>
 <outline type="rss" text="OpenGenus IQ: Pioneering AI Engineering &amp;amp; Algorithms" title="OpenGenus IQ: Pioneering AI Engineering &amp;amp; Algorithms" xmlUrl="https://iq.opengenus.org/rss/" htmlUrl="https://iq.opengenus.org/"/>
@@ -926,12 +998,17 @@
 <outline type="rss" text="personal-site" title="personal-site" xmlUrl="https://jackcook.com/feed.xml" htmlUrl="https://jackcook.com/"/>
 <outline type="rss" text="Pete Warden&#x27;s blog" title="Pete Warden&#x27;s blog" xmlUrl="https://petewarden.com/feed/" htmlUrl="https://petewarden.com/"/>
 <outline type="rss" text="Peter Drougge" title="Peter Drougge" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/drougge/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/drougge"/>
+<outline type="rss" text="Peter Friese" title="Peter Friese" xmlUrl="https://peterfriese.dev/rss.xml" htmlUrl="https://peterfriese.dev/"/>
+<outline type="rss" text="Peter Gasston" title="Peter Gasston" xmlUrl="https://petergasston.co.uk/feed/" htmlUrl="https://petergasston.co.uk/"/>
 <outline type="rss" text="Peter Hrynkow" title="Peter Hrynkow" xmlUrl="https://peterhrynkow.com/feed.xml" htmlUrl="https://peterhrynkow.com/"/>
+<outline type="rss" text="Peter O&#x27;Shaughnessy" title="Peter O&#x27;Shaughnessy" xmlUrl="https://peteroshaughnessy.com/rss.xml" htmlUrl="https://peteroshaughnessy.com/"/>
 <outline type="rss" text="Peter Steinberger" title="Peter Steinberger" xmlUrl="https://steipete.me/rss.xml" htmlUrl="https://steipete.me/"/>
 <outline type="rss" text="Peter Yared&#x27;s Musings" title="Peter Yared&#x27;s Musings" xmlUrl="https://www.yared.com/feeds/posts/default" htmlUrl="https://yared.com/"/>
 <outline type="rss" text="peterbloem.nl" title="peterbloem.nl" xmlUrl="https://peterbloem.nl/blog/rss.xml" htmlUrl="https://peterbloem.nl/blog"/>
+<outline type="rss" text="PeterWitham.com’s Blog" title="PeterWitham.com’s Blog" xmlUrl="https://peterwitham.com/rss.xml" htmlUrl="https://peterwitham.com/"/>
 <outline type="rss" text="Peter’s Notes" title="Peter’s Notes" xmlUrl="https://peterroelants.github.io/feed.xml" htmlUrl="https://peterroelants.github.io/"/>
 <outline type="rss" text="Phil Calçado" title="Phil Calçado" xmlUrl="https://philcalcado.com/feed.xml" htmlUrl="https://philcalcado.com/"/>
+<outline type="rss" text="Phil Nash" title="Phil Nash" xmlUrl="https://philna.sh/feed.xml" htmlUrl="https://philna.sh/"/>
 <outline type="rss" text="Philip Greenspun’s Weblog" title="Philip Greenspun’s Weblog" xmlUrl="https://philip.greenspun.com/blog/feed/" htmlUrl="https://philip.greenspun.com/blog"/>
 <outline type="rss" text="Philip O&#x27;Toole" title="Philip O&#x27;Toole" xmlUrl="https://philipotoole.com/feed/" htmlUrl="https://philipotoole.com/"/>
 <outline type="rss" text="Philipp D. Dubach" title="Philipp D. Dubach" xmlUrl="https://philippdubach.com/index.xml" htmlUrl="https://philippdubach.com/"/>
@@ -942,6 +1019,7 @@
 <outline type="rss" text="Physical AI" title="Physical AI" xmlUrl="https://blog.noumenalai.com/rss/" htmlUrl="https://blog.noumenalai.com/"/>
 <outline type="rss" text="Piekniewski&#x27;s blog" title="Piekniewski&#x27;s blog" xmlUrl="https://blog.piekniewski.info/feed/" htmlUrl="https://blog.piekniewski.info/"/>
 <outline type="rss" text="Pierce Freeman" title="Pierce Freeman" xmlUrl="https://pierce.dev/rss.xml" htmlUrl="https://pierce.dev/"/>
+<outline type="rss" text="Pilot Coder" title="Pilot Coder" xmlUrl="https://pilotcoder.com/feed/" htmlUrl="https://pilotcoder.com/"/>
 <outline type="rss" text="Piotr Migdał&#x27;s Blog" title="Piotr Migdał&#x27;s Blog" xmlUrl="https://p.migdal.pl/feed.xml" htmlUrl="https://p.migdal.pl/"/>
 <outline type="rss" text="Pivotal" title="Pivotal" xmlUrl="https://pivotal.substack.com/feed" htmlUrl="https://pivotal.substack.com/"/>
 <outline type="rss" text="Pixeljets" title="Pixeljets" xmlUrl="https://pixeljets.com/blog/rss/" htmlUrl="https://pixeljets.com/blog"/>
@@ -956,6 +1034,7 @@
 <outline type="rss" text="Positive Security" title="Positive Security" xmlUrl="http://positive.security/blog/rss.xml" htmlUrl="https://positive.security/blog"/>
 <outline type="rss" text="PostHog&#x27;s RSS Feed" title="PostHog&#x27;s RSS Feed" xmlUrl="https://posthog.com/rss.xml" htmlUrl="https://posthog.com/"/>
 <outline type="rss" text="Postman Blog" title="Postman Blog" xmlUrl="https://blog.postman.com/feed/" htmlUrl="https://blog.postman.com/"/>
+<outline type="rss" text="Posts Feed" title="Posts Feed" xmlUrl="https://pm.dartus.fr/feed.xml" htmlUrl="https://pm.dartus.fr/"/>
 <outline type="rss" text="praeclarum" title="praeclarum" xmlUrl="https://praeclarum.org/rss" htmlUrl="https://praeclarum.org/"/>
 <outline type="rss" text="Praetorian" title="Praetorian" xmlUrl="https://www.praetorian.com/feed/" htmlUrl="https://praetorian.com/"/>
 <outline type="rss" text="Pretty Good Blog" title="Pretty Good Blog" xmlUrl="https://prettygoodblog.com/feed" htmlUrl="https://prettygoodblog.com/"/>
@@ -968,6 +1047,7 @@
 <outline type="rss" text="Pulumi Blog" title="Pulumi Blog" xmlUrl="https://www.pulumi.com/blog/rss.xml" htmlUrl="https://pulumi.com/blog"/>
 <outline type="rss" text="Pursuit Of Laziness" title="Pursuit Of Laziness" xmlUrl="https://jesseduffield.com/feed.xml" htmlUrl="https://jesseduffield.com/"/>
 <outline type="rss" text="PyImageSearch" title="PyImageSearch" xmlUrl="https://pyimagesearch.com/feed/" htmlUrl="https://pyimagesearch.com/"/>
+<outline type="rss" text="Q42 Engineering" title="Q42 Engineering" xmlUrl="https://engineering.q42.nl/rss/" htmlUrl="https://engineering.q42.nl/"/>
 <outline type="rss" text="Qodo" title="Qodo" xmlUrl="https://www.qodo.ai/feed/" htmlUrl="https://qodo.ai/"/>
 <outline type="rss" text="Qt Blog" title="Qt Blog" xmlUrl="https://www.qt.io/blog/rss.xml" htmlUrl="https://qt.io/blog"/>
 <outline type="rss" text="Quansight Consulting" title="Quansight Consulting" xmlUrl="https://quansight.com/feed/" htmlUrl="https://quansight.com/"/>
@@ -979,6 +1059,7 @@
 <outline type="rss" text="Quixi AI" title="Quixi AI" xmlUrl="https://erichartford.com/rss.xml" htmlUrl="https://erichartford.com/"/>
 <outline type="rss" text="Qwen" title="Qwen" xmlUrl="https://qwenlm.github.io/blog/index.xml" htmlUrl="https://qwenlm.github.io/blog"/>
 <outline type="rss" text="R&amp;A IT Strategy &amp; Architecture" title="R&amp;A IT Strategy &amp; Architecture" xmlUrl="https://ea.rna.nl/feed/" htmlUrl="https://ea.rna.nl/"/>
+<outline type="rss" text="Race Condition" title="Race Condition" xmlUrl="https://racecondition.software/feed.xml" htmlUrl="https://racecondition.software/"/>
 <outline type="rss" text="Rachel Thomas, PhD" title="Rachel Thomas, PhD" xmlUrl="https://rachel.fast.ai/index.xml" htmlUrl="https://rachel.fast.ai/"/>
 <outline type="rss" text="Radar" title="Radar" xmlUrl="https://www.oreilly.com/radar/feed/" htmlUrl="https://oreilly.com/radar"/>
 <outline type="rss" text="Radek Pazdera" title="Radek Pazdera" xmlUrl="https://radek.io/rss.xml" htmlUrl="https://radek.io/"/>
@@ -995,37 +1076,46 @@
 <outline type="rss" text="REA Group Tech Blog" title="REA Group Tech Blog" xmlUrl="https://www.rea-group.com/category/tech/feed/" htmlUrl="https://rea-group.com/category/tech"/>
 <outline type="rss" text="Read the Tea Leaves" title="Read the Tea Leaves" xmlUrl="https://nolanlawson.com/feed/atom/" htmlUrl="https://nolanlawson.com/"/>
 <outline type="rss" text="Ready, Set, Cloud!" title="Ready, Set, Cloud!" xmlUrl="https://www.readysetcloud.io/blog/index.json" htmlUrl="https://readysetcloud.io/blog"/>
+<outline type="rss" text="Reboot" title="Reboot" xmlUrl="https://joinreboot.org/feed" htmlUrl="https://joinreboot.org/"/>
 <outline type="rss" text="Recent Posts on Tim&#x27;s Blog" title="Recent Posts on Tim&#x27;s Blog" xmlUrl="https://cpldcpu.github.io/index.xml" htmlUrl="https://cpldcpu.github.io/"/>
 <outline type="rss" text="Red Hat Enterprise Linux channel" title="Red Hat Enterprise Linux channel" xmlUrl="https://www.redhat.com/rss/blog/channel/red-hat-enterprise-linux" htmlUrl="https://redhat.com/en/blog/channel/red-hat-enterprise-linux"/>
 <outline type="rss" text="Red Hat Security" title="Red Hat Security" xmlUrl="https://www.redhat.com/rss/blog/channel/security" htmlUrl="https://redhat.com/en/blog/channel/security"/>
+<outline type="rss" text="Reda Lemeden" title="Reda Lemeden" xmlUrl="https://redalemeden.com/feed.xml" htmlUrl="https://redalemeden.com/"/>
 <outline type="rss" text="Reed Fansler’s Office 365 Development Blog" title="Reed Fansler’s Office 365 Development Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/reedfansler/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/reedfansler"/>
 <outline type="rss" text="Refactoring" title="Refactoring" xmlUrl="https://refactoring.fm/feed" htmlUrl="https://refactoring.fm/"/>
 <outline type="rss" text="Regular Geek" title="Regular Geek" xmlUrl="https://regulargeek.com/feed/" htmlUrl="https://regulargeek.com/"/>
 <outline type="rss" text="Render" title="Render" xmlUrl="https://render.com/blog/feed.xml" htmlUrl="https://render.com/blog"/>
 <outline type="rss" text="Res Obscura" title="Res Obscura" xmlUrl="https://resobscura.substack.com/feed" htmlUrl="https://resobscura.substack.com/"/>
+<outline type="rss" text="Reza Bina" title="Reza Bina" xmlUrl="https://reza-bina.com/rss.xml" htmlUrl="https://reza-bina.com/"/>
 <outline type="rss" text="RGovind" title="RGovind" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rgovind/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rgovind"/>
+<outline type="rss" text="Rhonabwy" title="Rhonabwy" xmlUrl="https://rhonabwy.com/feed/" htmlUrl="https://rhonabwy.com/"/>
 <outline type="rss" text="Richard diZerega&#x27;s Blog" title="Richard diZerega&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richard_dizeregas_blog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richard_dizeregas_blog"/>
 <outline type="rss" text="Richard&#x27;s Software Blog" title="Richard&#x27;s Software Blog" xmlUrl="https://twitchard.github.io/atom.xml" htmlUrl="https://twitchard.github.io/"/>
 <outline type="rss" text="Rick Manelius" title="Rick Manelius" xmlUrl="https://www.rickmanelius.com/feed" htmlUrl="https://rickmanelius.com/"/>
 <outline type="rss" text="Rico Sta. Cruz" title="Rico Sta. Cruz" xmlUrl="https://ricostacruz.com/posts/rss.xml" htmlUrl="https://ricostacruz.com/"/>
 <outline type="rss" text="rimas silkaitis" title="rimas silkaitis" xmlUrl="https://neovintage.org/rss.xml" htmlUrl="https://neovintage.org/"/>
 <outline type="rss" text="Risk Musings" title="Risk Musings" xmlUrl="https://riskmusings.substack.com/feed" htmlUrl="https://riskmusings.substack.com/"/>
+<outline type="rss" text="Rizwan" title="Rizwan" xmlUrl="https://rizwan.dev/rss.xml" htmlUrl="https://rizwan.dev/"/>
 <outline type="rss" text="rjbs forgot what he was saying" title="rjbs forgot what he was saying" xmlUrl="https://rjbs.cloud/feed.xml" htmlUrl="https://rjbs.cloud/"/>
 <outline type="rss" text="rmoff&#x27;s random ramblings" title="rmoff&#x27;s random ramblings" xmlUrl="https://rmoff.net/index.xml" htmlUrl="https://rmoff.net/"/>
 <outline type="rss" text="Roadfire Software" title="Roadfire Software" xmlUrl="https://roadfiresoftware.com/feed/" htmlUrl="https://roadfiresoftware.com/"/>
+<outline type="rss" text="Rob Dodson" title="Rob Dodson" xmlUrl="https://robdodson.me/feed.xml" htmlUrl="https://robdodson.me/"/>
 <outline type="rss" text="Rob&#x27;s Rhapsody" title="Rob&#x27;s Rhapsody" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robch/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robch"/>
 <outline type="rss" text="Rob&#x27;s Speech Stuff" title="Rob&#x27;s Speech Stuff" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertbrown/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertbrown"/>
 <outline type="rss" text="Robert Glaser" title="Robert Glaser" xmlUrl="https://www.robert-glaser.de/rss/" htmlUrl="https://robert-glaser.de/"/>
 <outline type="rss" text="Robert Greiner" title="Robert Greiner" xmlUrl="https://robertgreiner.com/rss.xml" htmlUrl="https://robertgreiner.com/"/>
 <outline type="rss" text="Robin Lester" title="Robin Lester" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robinlester/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robinlester"/>
 <outline type="rss" text="Robin Linacre&#x27;s homepage: Probabilistic record linkage, Data Science a" title="Robin Linacre&#x27;s homepage: Probabilistic record linkage, Data Science a" xmlUrl="https://www.robinlinacre.com/rss.xml" htmlUrl="https://robinlinacre.com/"/>
+<outline type="rss" text="Robin Osborne" title="Robin Osborne" xmlUrl="https://www.robinosborne.co.uk/feed/" htmlUrl="https://robinosborne.co.uk/"/>
 <outline type="rss" text="Robin Sloan" title="Robin Sloan" xmlUrl="https://www.robinsloan.com/feed.xml" htmlUrl="https://robinsloan.com/"/>
 <outline type="rss" text="Robin Wieruch" title="Robin Wieruch" xmlUrl="https://www.robinwieruch.de/index.xml" htmlUrl="https://robinwieruch.de/"/>
+<outline type="rss" text="Robin Winters" title="Robin Winters" xmlUrl="https://robinwinters.github.io/feed.atom" htmlUrl="https://robinwinters.github.io/writing"/>
 <outline type="rss" text="Roboflow Blog" title="Roboflow Blog" xmlUrl="https://roboflow.com/blog/rss" htmlUrl="https://roboflow.com/blog"/>
 <outline type="rss" text="Rodney Brooks" title="Rodney Brooks" xmlUrl="https://rodneybrooks.com/feed/" htmlUrl="https://rodneybrooks.com/"/>
 <outline type="rss" text="rodyne.com" title="rodyne.com" xmlUrl="https://rodyne.com/rstatic/index.html-feed=rss2" htmlUrl="https://rodyne.com/"/>
 <outline type="rss" text="Rogério Chaves" title="Rogério Chaves" xmlUrl="https://rchaves.app/atom.xml" htmlUrl="https://rchaves.app/"/>
 <outline type="rss" text="rohan ganapavarapu" title="rohan ganapavarapu" xmlUrl="https://rohan.ga/blog/index.xml" htmlUrl="https://rohan.ga/blog"/>
+<outline type="rss" text="Roland Leth" title="Roland Leth" xmlUrl="https://roland.leth.ro/blog/tech/feed.xml" htmlUrl="https://roland.leth.ro/blog/tech"/>
 <outline type="rss" text="Roman Imankulov" title="Roman Imankulov" xmlUrl="https://roman.pt/index.xml" htmlUrl="https://roman.pt/"/>
 <outline type="rss" text="ronjeffries.com" title="ronjeffries.com" xmlUrl="https://ronjeffries.com/feed.xml" htmlUrl="https://ronjeffries.com/"/>
 <outline type="rss" text="Rootly Blog" title="Rootly Blog" xmlUrl="https://rootly.com/blog/rss.xml" htmlUrl="https://rootly.com/blog"/>
@@ -1043,6 +1133,7 @@
 <outline type="rss" text="Sabrina Ramonov 🍄" title="Sabrina Ramonov 🍄" xmlUrl="https://www.sabrina.dev/feed" htmlUrl="https://sabrina.dev/"/>
 <outline type="rss" text="Sachin Sinha" title="Sachin Sinha" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sachinsinha/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sachinsinha"/>
 <outline type="rss" text="Sahil Parikh" title="Sahil Parikh" xmlUrl="https://sahilparikh.com/feed/feed.xml" htmlUrl="https://sahilparikh.com/"/>
+<outline type="rss" text="Sai Ram Kotha" title="Sai Ram Kotha" xmlUrl="https://sairamkotha.hashnode.dev/rss.xml" htmlUrl="https://sairamkotha.hashnode.dev/"/>
 <outline type="rss" text="salykova" title="salykova" xmlUrl="https://salykova.github.io/feed.xml" htmlUrl="https://salykova.github.io/"/>
 <outline type="rss" text="Sam Altman" title="Sam Altman" xmlUrl="https://blog.samaltman.com/posts.atom" htmlUrl="https://blog.samaltman.com/"/>
 <outline type="rss" text="Sam Bleckley" title="Sam Bleckley" xmlUrl="https://sambleckley.com/feed/writing.xml" htmlUrl="https://sambleckley.com/"/>
@@ -1082,6 +1173,7 @@
 <outline type="rss" text="Seuros Blog" title="Seuros Blog" xmlUrl="https://www.seuros.com/rss.xml" htmlUrl="https://seuros.com/"/>
 <outline type="rss" text="Shared Physics" title="Shared Physics" xmlUrl="https://sharedphysics.com/rss/" htmlUrl="https://sharedphysics.com/"/>
 <outline type="rss" text="Shayon Mukherjee" title="Shayon Mukherjee" xmlUrl="https://www.shayon.dev/post/index.xml" htmlUrl="https://shayon.dev/post"/>
+<outline type="rss" text="Sherif El Mahdi&#x27;s Blog" title="Sherif El Mahdi&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sherifelmahdi/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sherifelmahdi"/>
 <outline type="rss" text="Sherman On Software" title="Sherman On Software" xmlUrl="https://shermanonsoftware.com/feed/" htmlUrl="https://shermanonsoftware.com/"/>
 <outline type="rss" text="shimmeringvoid" title="shimmeringvoid" xmlUrl="https://shimmeringvoid.substack.com/feed" htmlUrl="https://shimmeringvoid.substack.com/"/>
 <outline type="rss" text="Shine Solutions Group" title="Shine Solutions Group" xmlUrl="https://shinesolutions.com/feed/" htmlUrl="https://shinesolutions.com/"/>
@@ -1104,6 +1196,7 @@
 <outline type="rss" text="Simon’s Newsletter" title="Simon’s Newsletter" xmlUrl="https://www.simonberens.com/feed" htmlUrl="https://simonberens.com/"/>
 <outline type="rss" text="sjg.io" title="sjg.io" xmlUrl="https://sjg.io/rss.xml" htmlUrl="https://sjg.io/"/>
 <outline type="rss" text="Skerritt.blog" title="Skerritt.blog" xmlUrl="https://skerritt.blog/rss/" htmlUrl="https://skerritt.blog/"/>
+<outline type="rss" text="Sketch Blog" title="Sketch Blog" xmlUrl="https://www.sketch.com/blog/feed.xml" htmlUrl="https://sketch.com/blog"/>
 <outline type="rss" text="Skyvern Blog" title="Skyvern Blog" xmlUrl="https://www.skyvern.com/blog/rss/" htmlUrl="https://skyvern.com/blog"/>
 <outline type="rss" text="Smashing Frames" title="Smashing Frames" xmlUrl="https://tante.cc/feed/" htmlUrl="https://tante.cc/"/>
 <outline type="rss" text="smcleod.net" title="smcleod.net" xmlUrl="https://smcleod.net/index.xml" htmlUrl="https://smcleod.net/"/>
@@ -1124,6 +1217,7 @@
 <outline type="rss" text="Sourcery blog" title="Sourcery blog" xmlUrl="https://www.sourcery.ai/rss.xml" htmlUrl="https://sourcery.ai/"/>
 <outline type="rss" text="South Park Commons" title="South Park Commons" xmlUrl="https://blog.southparkcommons.com/feed" htmlUrl="https://blog.southparkcommons.com/"/>
 <outline type="rss" text="spader.zone" title="spader.zone" xmlUrl="https://spader.zone/index.xml" htmlUrl="https://spader.zone/"/>
+<outline type="rss" text="SpeakOfTheDevrel.Cloud: Doug Sillars" title="SpeakOfTheDevrel.Cloud: Doug Sillars" xmlUrl="https://speakofthedevrel.cloud/feed/" htmlUrl="https://speakofthedevrel.cloud/"/>
 <outline type="rss" text="speech @ microsoft" title="speech @ microsoft" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/speech/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/speech"/>
 <outline type="rss" text="Spotify Engineering" title="Spotify Engineering" xmlUrl="https://engineering.atspotify.com/feed" htmlUrl="https://engineering.atspotify.com/"/>
 <outline type="rss" text="Spread Privacy" title="Spread Privacy" xmlUrl="https://spreadprivacy.com/rss/" htmlUrl="https://spreadprivacy.com/"/>
@@ -1153,19 +1247,34 @@
 <outline type="rss" text="Stochastic Lifestyle" title="Stochastic Lifestyle" xmlUrl="https://www.stochasticlifestyle.com/feed/" htmlUrl="https://stochasticlifestyle.com/"/>
 <outline type="rss" text="Stockfish Blog on Stockfish" title="Stockfish Blog on Stockfish" xmlUrl="https://stockfishchess.org/blog/index.xml" htmlUrl="https://stockfishchess.org/blog"/>
 <outline type="rss" text="Stories by adrian cockcroft on Medium" title="Stories by adrian cockcroft on Medium" xmlUrl="https://medium.com/feed/@adrianco" htmlUrl="https://medium.com/@adrianco"/>
+<outline type="rss" text="Stories by Alessandro Manilii on Medium" title="Stories by Alessandro Manilii on Medium" xmlUrl="https://medium.com/feed/@alessandromanilii" htmlUrl="https://medium.com/@alessandromanilii"/>
+<outline type="rss" text="Stories by Badarinath Venkatnarayansetty on Medium" title="Stories by Badarinath Venkatnarayansetty on Medium" xmlUrl="https://medium.com/feed/@badrinathvm" htmlUrl="https://medium.com/@badrinathvm"/>
+<outline type="rss" text="Stories by Batikan Sosun on Medium" title="Stories by Batikan Sosun on Medium" xmlUrl="https://medium.com/feed/@batikansosun" htmlUrl="https://medium.com/@batikansosun"/>
 <outline type="rss" text="Stories by Ben &amp;quot;The Hosk&amp;quot; Hosking on Medium" title="Stories by Ben &amp;quot;The Hosk&amp;quot; Hosking on Medium" xmlUrl="https://medium.com/feed/@thehosk" htmlUrl="https://medium.com/@thehosk"/>
+<outline type="rss" text="Stories by Christopher Saez 📱 on Medium" title="Stories by Christopher Saez 📱 on Medium" xmlUrl="https://medium.com/feed/@SaezChristopher" htmlUrl="https://medium.com/@SaezChristopher"/>
+<outline type="rss" text="Stories by Daegun Choi on Medium" title="Stories by Daegun Choi on Medium" xmlUrl="https://medium.com/feed/@choiysapple" htmlUrl="https://medium.com/@choiysapple"/>
 <outline type="rss" text="Stories by Dana Levine on Medium" title="Stories by Dana Levine on Medium" xmlUrl="https://medium.com/feed/@dana11235" htmlUrl="https://medium.com/@dana11235"/>
+<outline type="rss" text="Stories by Daniel Leivers on Medium" title="Stories by Daniel Leivers on Medium" xmlUrl="https://medium.com/feed/@sofaracing" htmlUrl="https://medium.com/@sofaracing"/>
 <outline type="rss" text="Stories by Dion Almaer on Medium" title="Stories by Dion Almaer on Medium" xmlUrl="http://feeds.feedburner.com/dion" htmlUrl="https://almaer.com/blog"/>
+<outline type="rss" text="Stories by Divyesh Vekariya on Medium" title="Stories by Divyesh Vekariya on Medium" xmlUrl="https://medium.com/feed/@dkvekariya" htmlUrl="https://medium.com/@dkvekariya"/>
+<outline type="rss" text="Stories by Durul Dalkanat on Medium" title="Stories by Durul Dalkanat on Medium" xmlUrl="https://medium.com/feed/@duruldalkanat" htmlUrl="https://medium.com/@duruldalkanat"/>
+<outline type="rss" text="Stories by İbrahim Çetin on Medium" title="Stories by İbrahim Çetin on Medium" xmlUrl="https://medium.com/feed/@cetinibrahim" htmlUrl="https://medium.com/@cetinibrahim"/>
+<outline type="rss" text="Stories by Jaeho Yoo on Medium" title="Stories by Jaeho Yoo on Medium" xmlUrl="https://medium.com/feed/@Jager-yoo" htmlUrl="https://medium.com/@Jager-yoo"/>
 <outline type="rss" text="Stories by Jason Yip on Medium" title="Stories by Jason Yip on Medium" xmlUrl="https://medium.com/feed/@jchyip" htmlUrl="https://medium.com/@jchyip"/>
 <outline type="rss" text="Stories by Joan Westenberg on Medium" title="Stories by Joan Westenberg on Medium" xmlUrl="https://medium.com/feed/@joanwestenberg" htmlUrl="https://medium.com/@joanwestenberg"/>
 <outline type="rss" text="Stories by John Wang on Medium" title="Stories by John Wang on Medium" xmlUrl="https://medium.com/feed/@johnjianwang" htmlUrl="https://medium.com/@johnjianwang"/>
+<outline type="rss" text="Stories by Kamil Tustanowski on Medium" title="Stories by Kamil Tustanowski on Medium" xmlUrl="https://medium.com/feed/@kamil.tustanowski" htmlUrl="https://medium.com/@kamil.tustanowski"/>
 <outline type="rss" text="Stories by Kristian Dupont on Medium" title="Stories by Kristian Dupont on Medium" xmlUrl="https://medium.com/feed/@kristiandupont" htmlUrl="https://medium.com/@kristiandupont"/>
 <outline type="rss" text="Stories by Lance Ng on Medium" title="Stories by Lance Ng on Medium" xmlUrl="https://medium.com/feed/@lancengym" htmlUrl="https://medium.com/@lancengym"/>
 <outline type="rss" text="Stories by Logan Kilpatrick on Medium" title="Stories by Logan Kilpatrick on Medium" xmlUrl="https://medium.com/feed/@logankilpatrick" htmlUrl="https://medium.com/@logankilpatrick"/>
 <outline type="rss" text="Stories by Marianne Bellotti on Medium" title="Stories by Marianne Bellotti on Medium" xmlUrl="https://medium.com/feed/@bellmar" htmlUrl="https://medium.com/@bellmar"/>
 <outline type="rss" text="Stories by Matt Welsh on Medium" title="Stories by Matt Welsh on Medium" xmlUrl="https://medium.com/feed/@mdwdotla" htmlUrl="https://medium.com/@mdwdotla"/>
 <outline type="rss" text="Stories by Obie Fernandez on Medium" title="Stories by Obie Fernandez on Medium" xmlUrl="https://medium.com/feed/@obie" htmlUrl="https://medium.com/@obie"/>
+<outline type="rss" text="Stories by Peng on Medium" title="Stories by Peng on Medium" xmlUrl="https://medium.com/feed/@NilStack" htmlUrl="https://medium.com/@NilStack"/>
+<outline type="rss" text="Stories by Raul Riera on Medium" title="Stories by Raul Riera on Medium" xmlUrl="https://medium.com/feed/@raulriera" htmlUrl="https://medium.com/@raulriera"/>
+<outline type="rss" text="Stories by Soheil Novinfard on Medium" title="Stories by Soheil Novinfard on Medium" xmlUrl="https://medium.com/feed/@novinfard" htmlUrl="https://medium.com/@novinfard"/>
 <outline type="rss" text="Stories by Steve Yegge on Medium" title="Stories by Steve Yegge on Medium" xmlUrl="https://medium.com/feed/@steve-yegge" htmlUrl="https://medium.com/@steve-yegge"/>
+<outline type="rss" text="Stories by Thomas Ricouard on Medium" title="Stories by Thomas Ricouard on Medium" xmlUrl="https://medium.com/feed/@dimillian" htmlUrl="https://medium.com/@dimillian"/>
 <outline type="rss" text="Stories by Tom Smykowski on Medium" title="Stories by Tom Smykowski on Medium" xmlUrl="https://medium.com/feed/@tomaszs2" htmlUrl="https://medium.com/@tomaszs2"/>
 <outline type="rss" text="Stormin&#x27; The Castle" title="Stormin&#x27; The Castle" xmlUrl="https://www.storminthecastle.com/feed/feed.xml" htmlUrl="https://storminthecastle.com/"/>
 <outline type="rss" text="Strands Agents Blog" title="Strands Agents Blog" xmlUrl="https://strandsagents.com/blog/feed.xml" htmlUrl="https://strandsagents.com/blog"/>
@@ -1199,12 +1308,14 @@
 <outline type="rss" text="Taras&#x27; Blog on AI, Perf, Hacks" title="Taras&#x27; Blog on AI, Perf, Hacks" xmlUrl="https://taras.glek.net/index.xml" htmlUrl="https://taras.glek.net/"/>
 <outline type="rss" text="Tarek Ziadé" title="Tarek Ziadé" xmlUrl="https://blog.ziade.org/feed.xml" htmlUrl="https://blog.ziade.org/"/>
 <outline type="rss" text="Tech Blog on ✰Vicki Boykis✰" title="Tech Blog on ✰Vicki Boykis✰" xmlUrl="https://vickiboykis.com/index.xml" htmlUrl="https://vickiboykis.com/"/>
+<outline type="rss" text="Tech with Amaro" title="Tech with Amaro" xmlUrl="http://victoramaro.dev/feed.xml" htmlUrl="https://victoramaro.dev/"/>
 <outline type="rss" text="Tech World With Milan Newsletter" title="Tech World With Milan Newsletter" xmlUrl="https://newsletter.techworld-with-milan.com/feed" htmlUrl="https://newsletter.techworld-with-milan.com/"/>
 <outline type="rss" text="Techblogging" title="Techblogging" xmlUrl="https://www.vitavonni.de/blog/feeds/en.atom" htmlUrl="https://vitavonni.de/blog"/>
 <outline type="rss" text="TechEmpower" title="TechEmpower" xmlUrl="https://www.techempower.com/feed/" htmlUrl="https://techempower.com/"/>
 <outline type="rss" text="TechNet UK Blog" title="TechNet UK Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/uktechnet/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/uktechnet"/>
 <outline type="rss" text="technicalwriting.dev" title="technicalwriting.dev" xmlUrl="https://technicalwriting.dev/rss.xml" htmlUrl="https://technicalwriting.dev/"/>
 <outline type="rss" text="TechnoLlama" title="TechnoLlama" xmlUrl="https://www.technollama.co.uk/feed" htmlUrl="https://technollama.co.uk/"/>
+<outline type="rss" text="Technology in government" title="Technology in government" xmlUrl="https://technology.blog.gov.uk/feed/" htmlUrl="https://technology.blog.gov.uk/"/>
 <outline type="rss" text="Technoloy Evangelist" title="Technoloy Evangelist" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/brijrajsingh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/brijrajsingh"/>
 <outline type="rss" text="Tech•sistence" title="Tech•sistence" xmlUrl="https://www.techsistence.com/feed" htmlUrl="https://techsistence.com/"/>
 <outline type="rss" text="Ted Malone" title="Ted Malone" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tedmalone/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/tedmalone"/>
@@ -1226,6 +1337,7 @@
 <outline type="rss" text="The Blog of Sho" title="The Blog of Sho" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_blog_of_sho/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_blog_of_sho"/>
 <outline type="rss" text="The Bootstrapped Founder" title="The Bootstrapped Founder" xmlUrl="https://thebootstrappedfounder.com/feed/" htmlUrl="https://thebootstrappedfounder.com/"/>
 <outline type="rss" text="The Chaos Guru" title="The Chaos Guru" xmlUrl="https://chaosguru.substack.com/feed" htmlUrl="https://chaosguru.substack.com/"/>
+<outline type="rss" text="The Craft" title="The Craft" xmlUrl="https://craft.faire.com/feed" htmlUrl="https://craft.faire.com/"/>
 <outline type="rss" text="The Fishbowl" title="The Fishbowl" xmlUrl="https://fishbowl.pastiche.org/atom.xml" htmlUrl="https://fishbowl.pastiche.org/"/>
 <outline type="rss" text="The Fly Blog" title="The Fly Blog" xmlUrl="https://fly.io/blog/feed.xml" htmlUrl="https://fly.io/blog"/>
 <outline type="rss" text="The Foresight Playbook" title="The Foresight Playbook" xmlUrl="https://divinations.substack.com/feed" htmlUrl="https://divinations.substack.com/"/>
@@ -1234,7 +1346,9 @@
 <outline type="rss" text="the greg technology blog" title="the greg technology blog" xmlUrl="https://blog.greg.technology/feed.xml" htmlUrl="https://blog.greg.technology/"/>
 <outline type="rss" text="The Hacker Factor Blog" title="The Hacker Factor Blog" xmlUrl="https://hackerfactor.com/blog/index.php?/feeds/index.rss2" htmlUrl="https://hackerfactor.com/blog"/>
 <outline type="rss" text="The home of good stories" title="The home of good stories" xmlUrl="https://novoda.com/blog/feed/" htmlUrl="https://novoda.com/blog"/>
+<outline type="rss" text="The Idea Place" title="The Idea Place" xmlUrl="https://theideaplace.net/feed/" htmlUrl="https://theideaplace.net/"/>
 <outline type="rss" text="The Intercom Blog" title="The Intercom Blog" xmlUrl="https://www.intercom.com/blog/feed" htmlUrl="https://intercom.com/blog"/>
+<outline type="rss" text="The Internet Marketing Driver" title="The Internet Marketing Driver" xmlUrl="https://www.gsqi.com/marketing-blog/feed/" htmlUrl="https://gsqi.com/marketing-blog"/>
 <outline type="rss" text="The Intrinsic Perspective" title="The Intrinsic Perspective" xmlUrl="https://www.theintrinsicperspective.com/feed" htmlUrl="https://theintrinsicperspective.com/"/>
 <outline type="rss" text="The Lambda deep learning blog" title="The Lambda deep learning blog" xmlUrl="https://lambda.ai/blog/rss.xml" htmlUrl="https://lambda.ai/blog"/>
 <outline type="rss" text="The Language of Technology" title="The Language of Technology" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_language_of_technology/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_language_of_technology"/>
@@ -1249,6 +1363,7 @@
 <outline type="rss" text="The Official Blog of BigML.com" title="The Official Blog of BigML.com" xmlUrl="https://blog.bigml.com/feed/" htmlUrl="https://blog.bigml.com/"/>
 <outline type="rss" text="The Other Mickey Wiki" title="The Other Mickey Wiki" xmlUrl="https://muldoon.cloud/feed.xml" htmlUrl="https://muldoon.cloud/"/>
 <outline type="rss" text="The Palindrome" title="The Palindrome" xmlUrl="https://thepalindrome.org/feed" htmlUrl="https://thepalindrome.org/"/>
+<outline type="rss" text="The PayPal Technology Blog" title="The PayPal Technology Blog" xmlUrl="https://medium.com/feed/paypal-tech" htmlUrl="https://medium.com/paypal-tech"/>
 <outline type="rss" text="The Personal Blog of Frank Chiarulli Jr." title="The Personal Blog of Frank Chiarulli Jr." xmlUrl="https://www.frankchiarulli.com/blog/atom.xml" htmlUrl="https://frankchiarulli.com/blog"/>
 <outline type="rss" text="The Practical Quant" title="The Practical Quant" xmlUrl="https://practicalquant.blogspot.com/feeds/posts/default" htmlUrl="https://practicalquant.blogspot.com/"/>
 <outline type="rss" text="The Pragmatic Engineer" title="The Pragmatic Engineer" xmlUrl="https://blog.pragmaticengineer.com/rss/" htmlUrl="https://blog.pragmaticengineer.com/"/>
@@ -1271,6 +1386,7 @@
 <outline type="rss" text="TheExceptionCatcher" title="TheExceptionCatcher" xmlUrl="https://theexceptioncatcher.com/feed.xml" htmlUrl="https://theexceptioncatcher.com/"/>
 <outline type="rss" text="Theia Vogel&#x27;s website &amp; blog" title="Theia Vogel&#x27;s website &amp; blog" xmlUrl="https://vgel.me/feed.xml" htmlUrl="https://vgel.me/"/>
 <outline type="rss" text="theorangeduck.com latest pages" title="theorangeduck.com latest pages" xmlUrl="https://theorangeduck.com/feeds/pages" htmlUrl="https://theorangeduck.com/"/>
+<outline type="rss" text="Theorem" title="Theorem" xmlUrl="https://theorem.dev/blog/index.xml" htmlUrl="https://theorem.dev/blog"/>
 <outline type="rss" text="thesephist" title="thesephist" xmlUrl="https://thesephist.com/index.xml" htmlUrl="https://thesephist.com/"/>
 <outline type="rss" text="Thinking Through" title="Thinking Through" xmlUrl="https://thinkingthrough.substack.com/feed" htmlUrl="https://thinkingthrough.substack.com/"/>
 <outline type="rss" text="Thonk From First Principles" title="Thonk From First Principles" xmlUrl="https://www.thonking.ai/feed" htmlUrl="https://thonking.ai/"/>
@@ -1280,6 +1396,7 @@
 <outline type="rss" text="Tim Kellogg" title="Tim Kellogg" xmlUrl="https://timkellogg.me/blog/atom.xml" htmlUrl="https://timkellogg.me/"/>
 <outline type="rss" text="Tim&#x27;s Blog" title="Tim&#x27;s Blog" xmlUrl="https://cpldcpu.com/feed/" htmlUrl="https://cpldcpu.com/"/>
 <outline type="rss" text="tim.sh" title="tim.sh" xmlUrl="https://timsh.org/rss/" htmlUrl="https://timsh.org/"/>
+<outline type="rss" text="Timmy Kokke" title="Timmy Kokke" xmlUrl="https://timmykokke.com/blog/index.xml" htmlUrl="https://timmykokke.com/blog"/>
 <outline type="rss" text="TL;DR" title="TL;DR" xmlUrl="https://mazzzystar.com/atom.xml" htmlUrl="https://mazzzystar.com/"/>
 <outline type="rss" text="TODO" title="TODO" xmlUrl="https://www.attejuvonen.fi/rss.xml" htmlUrl="https://attejuvonen.fi/"/>
 <outline type="rss" text="Togelius" title="Togelius" xmlUrl="https://togelius.blogspot.com/feeds/posts/default" htmlUrl="https://togelius.blogspot.com/"/>
@@ -1301,6 +1418,7 @@
 <outline type="rss" text="trivago tech blog" title="trivago tech blog" xmlUrl="https://tech.trivago.com/rss.xml" htmlUrl="https://tech.trivago.com/"/>
 <outline type="rss" text="Twilio Blog" title="Twilio Blog" xmlUrl="https://www.twilio.com/en-us/blog.feed.xml" htmlUrl="https://twilio.com/en-us/blog"/>
 <outline type="rss" text="UC Irvine Donald Bren School of Information &amp; Computer Sciences" title="UC Irvine Donald Bren School of Information &amp; Computer Sciences" xmlUrl="https://ics.uci.edu/feed/" htmlUrl="https://ics.uci.edu/"/>
+<outline type="rss" text="Ujjwal&#x27;s blog" title="Ujjwal&#x27;s blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ujjwalk/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ujjwalk"/>
 <outline type="rss" text="Uncharted Territories" title="Uncharted Territories" xmlUrl="https://unchartedterritories.tomaspueyo.com/feed" htmlUrl="https://unchartedterritories.tomaspueyo.com/"/>
 <outline type="rss" text="Understanding AI" title="Understanding AI" xmlUrl="https://www.understandingai.org/feed" htmlUrl="https://understandingai.org/"/>
 <outline type="rss" text="Undo" title="Undo" xmlUrl="https://undo.io/feed/" htmlUrl="https://undo.io/"/>
@@ -1313,7 +1431,6 @@
 <outline type="rss" text="Vals AI Blog" title="Vals AI Blog" xmlUrl="https://www.vals.ai/blogs/rss.xml" htmlUrl="https://vals.ai/blogs"/>
 <outline type="rss" text="Vanilla Java" title="Vanilla Java" xmlUrl="http://blog.vanillajava.blog/feeds/posts/default" htmlUrl="https://blog.vanillajava.blog/"/>
 <outline type="rss" text="Vastrik" title="Vastrik" xmlUrl="https://vas3k.com/rss/" htmlUrl="https://vas3k.com/blog"/>
-<outline type="rss" text="VectorChord" title="VectorChord" xmlUrl="https://blog.vectorchord.ai/rss.xml" htmlUrl="https://blog.vectorchord.ai/"/>
 <outline type="rss" text="VelvetShark • Radek Sienkiewicz" title="VelvetShark • Radek Sienkiewicz" xmlUrl="https://velvetshark.com/rss.xml" htmlUrl="https://velvetshark.com/"/>
 <outline type="rss" text="venki.dev" title="venki.dev" xmlUrl="https://venki.com/rss" htmlUrl="https://venki.com/"/>
 <outline type="rss" text="Very Sane AI Newsletter" title="Very Sane AI Newsletter" xmlUrl="https://www.verysane.ai/feed" htmlUrl="https://verysane.ai/"/>
@@ -1330,11 +1447,13 @@
 <outline type="rss" text="Vjeux" title="Vjeux" xmlUrl="https://blog.vjeux.com/feed" htmlUrl="https://blog.vjeux.com/"/>
 <outline type="rss" text="vLLM Blog" title="vLLM Blog" xmlUrl="https://vllm.ai/blog/atom.xml" htmlUrl="https://vllm.ai/blog"/>
 <outline type="rss" text="Volatile Int" title="Volatile Int" xmlUrl="https://www.volatileint.dev/index.xml" htmlUrl="https://volatileint.dev/"/>
+<outline type="rss" text="Vova Ignatov&#x27;s Blog" title="Vova Ignatov&#x27;s Blog" xmlUrl="https://ignatovv.me/rss.xml" htmlUrl="https://ignatovv.me/"/>
 <outline type="rss" text="Voyage AI" title="Voyage AI" xmlUrl="https://blog.voyageai.com/feed/" htmlUrl="https://blog.voyageai.com/"/>
 <outline type="rss" text="vslira&#x27;s blog" title="vslira&#x27;s blog" xmlUrl="https://blog.vslira.net/feeds/posts/default" htmlUrl="https://blog.vslira.net/"/>
 <outline type="rss" text="Waldek Mastykarz" title="Waldek Mastykarz" xmlUrl="https://blog.mastykarz.nl/feed.xml" htmlUrl="https://blog.mastykarz.nl/"/>
 <outline type="rss" text="Waypoint" title="Waypoint" xmlUrl="https://waymo.com/blog/rss.xml" htmlUrl="https://waymo.com/blog"/>
 <outline type="rss" text="Weblog of Gopalakrishna Palem" title="Weblog of Gopalakrishna Palem" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/gpalem/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/gpalem"/>
+<outline type="rss" text="Webmaster" title="Webmaster" xmlUrl="https://blogs.bing.com/webmaster/feed/" htmlUrl="https://blogs.bing.com/"/>
 <outline type="rss" text="Weekend Engineering" title="Weekend Engineering" xmlUrl="https://blog.alaindichiappari.dev/feed" htmlUrl="https://blog.alaindichiappari.dev/"/>
 <outline type="rss" text="Weighty Thoughts" title="Weighty Thoughts" xmlUrl="https://weightythoughts.com/feed" htmlUrl="https://weightythoughts.com/"/>
 <outline type="rss" text="Welcome to The Coded Message! on The Coded Message" title="Welcome to The Coded Message! on The Coded Message" xmlUrl="https://www.thecodedmessage.com/index.xml" htmlUrl="https://thecodedmessage.com/"/>
@@ -1358,8 +1477,10 @@
 <outline type="rss" text="Wix Engineering" title="Wix Engineering" xmlUrl="https://www.wix.engineering/blog-feed.xml" htmlUrl="https://wix.engineering/blog-all"/>
 <outline type="rss" text="Wolfwood&#x27;s Crowd" title="Wolfwood&#x27;s Crowd" xmlUrl="https://wolfwoodscrowd.info/feed/atom/" htmlUrl="https://wolfwoodscrowd.info/"/>
 <outline type="rss" text="Work in Progress" title="Work in Progress" xmlUrl="https://blog.dropbox.com/feed" htmlUrl="https://blog.dropbox.com/"/>
+<outline type="rss" text="Worklog: Articles and Blog Posts by Christian Tietze" title="Worklog: Articles and Blog Posts by Christian Tietze" xmlUrl="https://christiantietze.de/feed.atom" htmlUrl="https://christiantietze.de/"/>
 <outline type="rss" text="Works on My Machine" title="Works on My Machine" xmlUrl="https://worksonmymachine.ai/feed" htmlUrl="https://worksonmymachine.ai/"/>
 <outline type="rss" text="Wreflection" title="Wreflection" xmlUrl="https://www.wreflection.com/feed" htmlUrl="https://wreflection.com/"/>
+<outline type="rss" text="Writing on Giordano Scalzo" title="Writing on Giordano Scalzo" xmlUrl="https://gioscalzo.com/blog/index.xml" htmlUrl="https://gioscalzo.com/blog"/>
 <outline type="rss" text="Wrong Side of Memphis" title="Wrong Side of Memphis" xmlUrl="https://wrongsideofmemphis.com/feed/" htmlUrl="https://wrongsideofmemphis.com/"/>
 <outline type="rss" text="Wu Shuai&#x27;s Blog" title="Wu Shuai&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/wushuai/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/wushuai"/>
 <outline type="rss" text="Xavier Geerinck" title="Xavier Geerinck" xmlUrl="https://xaviergeerinck.com/rss/" htmlUrl="https://xaviergeerinck.com/"/>
@@ -1380,6 +1501,7 @@
 <outline type="rss" text="yuri.is" title="yuri.is" xmlUrl="https://yuri.is/atom.xml" htmlUrl="https://yuri.is/"/>
 <outline type="rss" text="zabirauf || Zohaib" title="zabirauf || Zohaib" xmlUrl="https://zohaib.me/rss/" htmlUrl="https://zohaib.me/"/>
 <outline type="rss" text="Zach Daniel" title="Zach Daniel" xmlUrl="https://www.zachdaniel.dev/feed" htmlUrl="https://zachdaniel.dev/"/>
+<outline type="rss" text="zach&#x27;s tech blog" title="zach&#x27;s tech blog" xmlUrl="https://www.zach.be/feed" htmlUrl="https://zach.be/"/>
 <outline type="rss" text="Zachary Proser" title="Zachary Proser" xmlUrl="https://zackproser.com/rss/feed.xml" htmlUrl="https://zackproser.com/"/>
 <outline type="rss" text="Zak El Fassi" title="Zak El Fassi" xmlUrl="https://zakelfassi.com/feed.xml" htmlUrl="https://zakelfassi.com/blog"/>
 <outline type="rss" text="ZDNET" title="ZDNET" xmlUrl="https://www.zdnet.com/rss/all/" htmlUrl="https://zdnet.com/"/>
@@ -1392,10 +1514,12 @@
 <outline type="rss" text="{ Mario Zechner }" title="{ Mario Zechner }" xmlUrl="https://mariozechner.at/rss.xml" htmlUrl="https://mariozechner.at/"/>
 <outline type="rss" text="{bjørn:johansen}" title="{bjørn:johansen}" xmlUrl="https://bjornjohansen.com/feed.xml" htmlUrl="https://bjornjohansen.com/"/>
 <outline type="rss" text="~fpereiro" title="~fpereiro" xmlUrl="https://federicopereiro.com/feed/" htmlUrl="https://federicopereiro.com/"/>
+<outline type="rss" text="Обучающий курс по разработке iOS+Swift приложений." title="Обучающий курс по разработке iOS+Swift приложений." xmlUrl="https://bestkora.com/IosDeveloper/feed/" htmlUrl="https://bestkora.com/IosDeveloper"/>
 <outline type="rss" text="ᨒ MindDump" title="ᨒ MindDump" xmlUrl="https://kuber.studio/blog/index.xml" htmlUrl="https://kuber.studio/blog"/>
 <outline type="rss" text="マイクロソフト みんなの AI ブログ" title="マイクロソフト みんなの AI ブログ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jpai/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/jpai"/>
 <outline type="rss" text="台灣微軟學生大使" title="台灣微軟學生大使" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoft_student_partners_in_taiwan/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/microsoft_student_partners_in_taiwan"/>
 <outline type="rss" text="微软亚太区数据库技术支持组 官方博客" title="微软亚太区数据库技术支持组 官方博客" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/apgcdsd/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/apgcdsd"/>
 <outline type="rss" text="軟體/軟體服務新創社群" title="軟體/軟體服務新創社群" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bizsparktw/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bizsparktw"/>
+<outline type="rss" text="開發 Windows Apps" title="開發 Windows Apps" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/buildingapps/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/buildingapps"/>
 <outline type="rss" text="青い空の向こうへ" title="青い空の向こうへ" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bluesky/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/bluesky"/>
 </body></opml>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Compilers</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Compilers</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="/* 🤖🛠️ */" title="/* 🤖🛠️ */" xmlUrl="https://anniecherkaev.com/feed.xml" htmlUrl="https://anniecherkaev.com/"/>
 <outline type="rss" text="256LOL" title="256LOL" xmlUrl="http://blog.jeff.over.bz/rss.xml" htmlUrl="https://blog.jeff.over.bz/"/>
 <outline type="rss" text="386s.org" title="386s.org" xmlUrl="https://386s.org/atom.xml" htmlUrl="https://386s.org/"/>
@@ -19,6 +19,7 @@
 <outline type="rss" text="artagnon.com" title="artagnon.com" xmlUrl="https://artagnon.com/feed.xml" htmlUrl="https://artagnon.com/"/>
 <outline type="rss" text="Austin Z. Henley&#x27;s Blog" title="Austin Z. Henley&#x27;s Blog" xmlUrl="https://austinhenley.com/blog/feed.rss" htmlUrl="https://austinhenley.com/blog.html"/>
 <outline type="rss" text="Ayman Shoukry&#x27;s WebLog" title="Ayman Shoukry&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/aymans/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/aymans"/>
+<outline type="rss" text="Babel Blog" title="Babel Blog" xmlUrl="https://babeljs.io/blog/atom.xml" htmlUrl="https://babeljs.io/blog"/>
 <outline type="rss" text="BAM Weblog" title="BAM Weblog" xmlUrl="https://brianmckenna.org/blog/feed" htmlUrl="https://brianmckenna.org/blog"/>
 <outline type="rss" text="Ben&#x27;s Engineering Blog" title="Ben&#x27;s Engineering Blog" xmlUrl="https://kaleidawave.blog/feed.xml" htmlUrl="https://kaleidawave.blog/"/>
 <outline type="rss" text="Blog of Christine @pithlessly" title="Blog of Christine @pithlessly" xmlUrl="https://pithlessly.github.io/feed.xml" htmlUrl="https://pithlessly.github.io/pithlessly.github.io"/>
@@ -78,6 +79,7 @@
 <outline type="rss" text="I know the answer (it&#x27;s 42)" title="I know the answer (it&#x27;s 42)" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/abhinaba/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/abhinaba"/>
 <outline type="rss" text="I&#x27;m just sayin&#x27;" title="I&#x27;m just sayin&#x27;" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ed_maurer/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/ed_maurer"/>
 <outline type="rss" text="Idle Thoughts" title="Idle Thoughts" xmlUrl="https://rjp.io/blog/rss.xml" htmlUrl="https://rjp.io/blog"/>
+<outline type="rss" text="Igalia" title="Igalia" xmlUrl="https://www.igalia.com/feed.xml" htmlUrl="https://igalia.com/"/>
 <outline type="rss" text="Il y a du thé renversé au bord de la table, by David &quot;Yoric&quot; Teller" title="Il y a du thé renversé au bord de la table, by David &quot;Yoric&quot; Teller" xmlUrl="https://yoric.github.io/post/index.xml" htmlUrl="https://yoric.github.io/post"/>
 <outline type="rss" text="Ilya Bylich" title="Ilya Bylich" xmlUrl="https://iliabylich.github.io/index.xml" htmlUrl="https://iliabylich.github.io/"/>
 <outline type="rss" text="injuly / Blog" title="injuly / Blog" xmlUrl="https://injuly.in/rss.xml" htmlUrl="https://injuly.in/blog"/>
@@ -146,10 +148,12 @@
 <outline type="rss" text="Nick Fitzgerald" title="Nick Fitzgerald" xmlUrl="https://fitzgen.com/feed.xml" htmlUrl="https://fitzgen.com/"/>
 <outline type="rss" text="nicula.xyz blog" title="nicula.xyz blog" xmlUrl="https://nicula.xyz/blog/index.xml" htmlUrl="https://nicula.xyz/"/>
 <outline type="rss" text="nikic&#x27;s blog" title="nikic&#x27;s blog" xmlUrl="https://www.npopov.com/rss.xml" htmlUrl="https://npopov.com/"/>
+<outline type="rss" text="Nikolai Tillmann&#x27;s Blog" title="Nikolai Tillmann&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nikolait/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/nikolait"/>
 <outline type="rss" text="nomeata’s mind shares" title="nomeata’s mind shares" xmlUrl="https://www.joachim-breitner.de/blog_feed.rss" htmlUrl="https://joachim-breitner.de/blog"/>
 <outline type="rss" text="Nora Sandler" title="Nora Sandler" xmlUrl="https://norasandler.com/feed.xml" htmlUrl="https://norasandler.com/"/>
 <outline type="rss" text="Not a Monad Tutorial" title="Not a Monad Tutorial" xmlUrl="https://www.notamonadtutorial.com/feed/" htmlUrl="https://notamonadtutorial.com/"/>
 <outline type="rss" text="Notes on software development" title="Notes on software development" xmlUrl="https://notes.eatonphil.com/rss.xml" htmlUrl="https://notes.eatonphil.com/"/>
+<outline type="rss" text="NSBlog" title="NSBlog" xmlUrl="https://www.mikeash.com/pyblog/rss.py" htmlUrl="https://mikeash.com/pyblog"/>
 <outline type="rss" text="Nuitka Blog" title="Nuitka Blog" xmlUrl="https://nuitka.net/blog/atom.xml" htmlUrl="https://nuitka.net/"/>
 <outline type="rss" text="Octave Larose" title="Octave Larose" xmlUrl="https://octavelarose.github.io/rss.xml" htmlUrl="https://octavelarose.github.io/"/>
 <outline type="rss" text="Oliver Medhurst" title="Oliver Medhurst" xmlUrl="https://honk.foo/atom.xml" htmlUrl="https://honk.foo/"/>

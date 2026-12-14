@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Haskell</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Haskell</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="0xAX weblog" title="0xAX weblog" xmlUrl="http://0xax.blogspot.com/feeds/posts/default" htmlUrl="https://0xax.blogspot.com/"/>
 <outline type="rss" text="3545100301" title="3545100301" xmlUrl="https://0xd34df00d.me/rss.xml" htmlUrl="https://0xd34df00d.me/"/>
 <outline type="rss" text=":: (Bloggable a) =&amp;gt; a -&amp;gt; IO ()" title=":: (Bloggable a) =&amp;gt; a -&amp;gt; IO ()" xmlUrl="http://blog.omega-prime.co.uk/feed.xml" htmlUrl="https://blog.omega-prime.co.uk/"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Lisp / Clojure / Scheme</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Lisp / Clojure / Scheme</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="(:dev/notes vlaaad)" title="(:dev/notes vlaaad)" xmlUrl="https://vlaaad.github.io/feed.xml" htmlUrl="https://vlaaad.github.io/"/>
 <outline type="rss" text="(iterate think thoughts)" title="(iterate think thoughts)" xmlUrl="https://yogthos.net/feed.xml" htmlUrl="https://yogthos.net/"/>
 <outline type="rss" text="(think)" title="(think)" xmlUrl="https://batsov.com/feed.xml" htmlUrl="https://batsov.com/"/>
@@ -97,6 +97,7 @@
 <outline type="rss" text="Racket Blog: Racket Blog" title="Racket Blog: Racket Blog" xmlUrl="https://blog.racket-lang.org/feeds/all.atom.xml" htmlUrl="https://blog.racket-lang.org/"/>
 <outline type="rss" text="REPL adventures" title="REPL adventures" xmlUrl="https://blog.michielborkent.nl/atom.xml" htmlUrl="https://blog.michielborkent.nl/"/>
 <outline type="rss" text="Rocky Jaiswal" title="Rocky Jaiswal" xmlUrl="https://rockyj-blogs.web.app/rss.xml" htmlUrl="https://rockyj-blogs.web.app/"/>
+<outline type="rss" text="Rod Schmidt" title="Rod Schmidt" xmlUrl="https://rodschmidt.com/index.xml" htmlUrl="https://rodschmidt.com/"/>
 <outline type="rss" text="Sacha Chua" title="Sacha Chua" xmlUrl="https://sachachua.com/blog/feed/atom/" htmlUrl="https://sachachua.com/blog"/>
 <outline type="rss" text="Send More Paramedics" title="Send More Paramedics" xmlUrl="https://blog.fogus.me/feed.xml" htmlUrl="https://blog.fogus.me/"/>
 <outline type="rss" text="Simon Dobson" title="Simon Dobson" xmlUrl="https://simondobson.org/rss.xml" htmlUrl="https://simondobson.org/"/>
@@ -120,6 +121,7 @@
 <outline type="rss" text="wingolog" title="wingolog" xmlUrl="https://wingolog.org/feed/atom" htmlUrl="https://wingolog.org/"/>
 <outline type="rss" text="Wishful Coding" title="Wishful Coding" xmlUrl="https://pepijndevos.nl/feed.xml" htmlUrl="https://pepijndevos.nl/"/>
 <outline type="rss" text="Work in Progress" title="Work in Progress" xmlUrl="https://twitch.nervestaple.com/feed.xml" htmlUrl="https://nervestaple.com/"/>
+<outline type="rss" text="Worklog: Articles and Blog Posts by Christian Tietze" title="Worklog: Articles and Blog Posts by Christian Tietze" xmlUrl="https://christiantietze.de/feed.atom" htmlUrl="https://christiantietze.de/"/>
 <outline type="rss" text="xenodium.com @alvaro" title="xenodium.com @alvaro" xmlUrl="https://xenodium.com/feed" htmlUrl="https://xenodium.com/"/>
 <outline type="rss" text="YAML Done Wisely" title="YAML Done Wisely" xmlUrl="https://yamlscript.org/rss.xml" htmlUrl="https://yamlscript.org/"/>
 <outline type="rss" text="yannesposito.com" title="yannesposito.com" xmlUrl="https://yannesposito.com/atom.xml" htmlUrl="https://yannesposito.com/"/>

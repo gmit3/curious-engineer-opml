@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Assembly</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Assembly</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="-dealloc" title="-dealloc" xmlUrl="https://belkadan.com/blog/atom" htmlUrl="https://belkadan.com/blog"/>
 <outline type="rss" text="0xAX weblog" title="0xAX weblog" xmlUrl="http://0xax.blogspot.com/feeds/posts/default" htmlUrl="https://0xax.blogspot.com/"/>
 <outline type="rss" text="256LOL" title="256LOL" xmlUrl="http://blog.jeff.over.bz/rss.xml" htmlUrl="https://blog.jeff.over.bz/"/>
 <outline type="rss" text="All Posts" title="All Posts" xmlUrl="https://pmasschelier.github.io/posts/index.xml" htmlUrl="https://pmasschelier.github.io/posts"/>
 <outline type="rss" text="Andrii&#x27;s Blog" title="Andrii&#x27;s Blog" xmlUrl="https://blog.andr2i.com/rss.xml" htmlUrl="https://blog.andr2i.com/"/>
 <outline type="rss" text="apoorvaj.io" title="apoorvaj.io" xmlUrl="https://apoorvaj.io/rss.xml" htmlUrl="https://apoorvaj.io/"/>
+<outline type="rss" text="Articles and Tutorials on Computer Programming on Cesar Gimenes" title="Articles and Tutorials on Computer Programming on Cesar Gimenes" xmlUrl="https://crg.eti.br/index.xml" htmlUrl="https://crg.eti.br/"/>
 <outline type="rss" text="Assembly programming adventures for a scientific calculator." title="Assembly programming adventures for a scientific calculator." xmlUrl="https://masochistcoder.blogspot.com/feeds/posts/default" htmlUrl="https://masochistcoder.blogspot.com/"/>
 <outline type="rss" text="atthis.link" title="atthis.link" xmlUrl="https://atthis.link/rss.xml" htmlUrl="https://atthis.link/"/>
 <outline type="rss" text="Bits, Math and Performance(?)" title="Bits, Math and Performance(?)" xmlUrl="https://bitmath.blogspot.com/feeds/posts/default" htmlUrl="https://bitmath.blogspot.com/"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Go</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Go</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="- Blog" title="- Blog" xmlUrl="https://pion.ly/blog/atom.xml" htmlUrl="https://pion.ly/blog"/>
 <outline type="rss" text="/dev/dump" title="/dev/dump" xmlUrl="https://garrett.damore.org/feeds/posts/default" htmlUrl="https://garrett.damore.org/"/>
 <outline type="rss" text="/dev/nonsense" title="/dev/nonsense" xmlUrl="https://devnonsense.com/index.xml" htmlUrl="https://devnonsense.com/"/>
@@ -19,10 +19,12 @@
 <outline type="rss" text="Andrew Ayer" title="Andrew Ayer" xmlUrl="https://www.agwa.name/blog/feed" htmlUrl="https://agwa.name/blog"/>
 <outline type="rss" text="Andrew Healey&#x27;s Blog" title="Andrew Healey&#x27;s Blog" xmlUrl="https://healeycodes.com/feed.xml" htmlUrl="https://healeycodes.com/"/>
 <outline type="rss" text="Andrii&#x27;s Blog" title="Andrii&#x27;s Blog" xmlUrl="https://blog.andr2i.com/rss.xml" htmlUrl="https://blog.andr2i.com/"/>
+<outline type="rss" text="Angle of Attack" title="Angle of Attack" xmlUrl="https://flightaware.engineering/rss/" htmlUrl="https://flightaware.engineering/"/>
 <outline type="rss" text="Anton Zhiyanov" title="Anton Zhiyanov" xmlUrl="https://antonz.org/all/index.xml" htmlUrl="https://antonz.org/"/>
 <outline type="rss" text="Ardan Labs on" title="Ardan Labs on" xmlUrl="https://www.ardanlabs.com/index.xml" htmlUrl="https://ardanlabs.com/"/>
 <outline type="rss" text="Around IT in 256 seconds" title="Around IT in 256 seconds" xmlUrl="https://nurkiewicz.com/feeds/posts/default" htmlUrl="https://nurkiewicz.com/"/>
 <outline type="rss" text="Artem Krylysov" title="Artem Krylysov" xmlUrl="https://artem.krylysov.com/atom.xml" htmlUrl="https://artem.krylysov.com/"/>
+<outline type="rss" text="Articles and Tutorials on Computer Programming on Cesar Gimenes" title="Articles and Tutorials on Computer Programming on Cesar Gimenes" xmlUrl="https://crg.eti.br/index.xml" htmlUrl="https://crg.eti.br/"/>
 <outline type="rss" text="Ben E. C. Boyter" title="Ben E. C. Boyter" xmlUrl="https://boyter.org/index.xml" htmlUrl="https://boyter.org/"/>
 <outline type="rss" text="Bigger on the Inside" title="Bigger on the Inside" xmlUrl="https://blog.chewxy.com/index.xml" htmlUrl="https://blog.chewxy.com/"/>
 <outline type="rss" text="Bitfield Consulting" title="Bitfield Consulting" xmlUrl="https://feeds.feedburner.com/bitfieldconsulting" htmlUrl="https://bitfieldconsulting.com/posts"/>
@@ -79,11 +81,13 @@
 <outline type="rss" text="Jakub Jarosz" title="Jakub Jarosz" xmlUrl="https://jarosz.dev/index.xml" htmlUrl="https://jarosz.dev/"/>
 <outline type="rss" text="Jay Conrod&#x27;s Blog" title="Jay Conrod&#x27;s Blog" xmlUrl="https://jayconrod.com/feed" htmlUrl="https://jayconrod.com/"/>
 <outline type="rss" text="Jaz&#x27;s Blog" title="Jaz&#x27;s Blog" xmlUrl="https://jazco.dev/atom.xml" htmlUrl="https://jazco.dev/"/>
+<outline type="rss" text="Jogendra" title="Jogendra" xmlUrl="https://jogendra.dev/feed.xml" htmlUrl="https://jogendra.dev/"/>
 <outline type="rss" text="Jonathan Channon&#x27;s Blog" title="Jonathan Channon&#x27;s Blog" xmlUrl="https://blog.jonathanchannon.com/index.xml" htmlUrl="https://blog.jonathanchannon.com/"/>
 <outline type="rss" text="Jordan Wright" title="Jordan Wright" xmlUrl="https://jordan-wright.com/blog/index.xml" htmlUrl="https://jordan-wright.com/blog"/>
 <outline type="rss" text="jotaen.net" title="jotaen.net" xmlUrl="https://www.jotaen.net/index.xml" htmlUrl="https://jotaen.net/"/>
 <outline type="rss" text="jtolio.com" title="jtolio.com" xmlUrl="https://www.jtolio.com/rss.xml" htmlUrl="https://jtolio.com/"/>
 <outline type="rss" text="jub0bs.com" title="jub0bs.com" xmlUrl="https://jub0bs.com/index.xml" htmlUrl="https://jub0bs.com/"/>
+<outline type="rss" text="KA Engineering" title="KA Engineering" xmlUrl="https://engineering.khanacademy.org/rss.xml" htmlUrl="https://engineering.khanacademy.org/"/>
 <outline type="rss" text="Karan Sharma" title="Karan Sharma" xmlUrl="https://mrkaran.dev/posts/atom.xml" htmlUrl="https://mrkaran.dev/posts"/>
 <outline type="rss" text="kmcd.dev" title="kmcd.dev" xmlUrl="https://kmcd.dev/posts/index.xml" htmlUrl="https://kmcd.dev/posts"/>
 <outline type="rss" text="kokada" title="kokada" xmlUrl="https://kokada.dev/atom/" htmlUrl="https://kokada.dev/"/>
@@ -131,6 +135,7 @@
 <outline type="rss" text="spf13" title="spf13" xmlUrl="https://spf13.com/index.xml" htmlUrl="https://spf13.com/"/>
 <outline type="rss" text="Steve Hanov&#x27;s Blog" title="Steve Hanov&#x27;s Blog" xmlUrl="https://stevehanov.ca/blog/feed" htmlUrl="https://stevehanov.ca/blog"/>
 <outline type="rss" text="Stitch Fix Technology" title="Stitch Fix Technology" xmlUrl="https://multithreaded.stitchfix.com/feed.xml" htmlUrl="https://multithreaded.stitchfix.com/"/>
+<outline type="rss" text="Stories by Aymen Rebouh on Medium" title="Stories by Aymen Rebouh on Medium" xmlUrl="https://medium.com/feed/@aymen.rebouh" htmlUrl="https://medium.com/@aymen.rebouh"/>
 <outline type="rss" text="Stories by David Delassus on Medium" title="Stories by David Delassus on Medium" xmlUrl="https://medium.com/feed/@david-delassus" htmlUrl="https://medium.com/@david-delassus"/>
 <outline type="rss" text="storytime.ivysaur.me" title="storytime.ivysaur.me" xmlUrl="https://storytime.ivysaur.me/index.xml" htmlUrl="https://storytime.ivysaur.me/"/>
 <outline type="rss" text="Sylvain Kerkour" title="Sylvain Kerkour" xmlUrl="https://kerkour.com/feed.xml" htmlUrl="https://kerkour.com/"/>

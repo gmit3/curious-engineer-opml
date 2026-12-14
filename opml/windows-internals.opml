@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Windows internals</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Windows internals</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="!analyze -v" title="!analyze -v" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kocoreinternals/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/kocoreinternals"/>
 <outline type="rss" text="&quot;Mark, I&#x27;ve Made A Huge Mistake...&quot;" title="&quot;Mark, I&#x27;ve Made A Huge Mistake...&quot;" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/markmoro/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/markmoro"/>
 <outline type="rss" text="&#x27;Cos the world needs one more..." title="&#x27;Cos the world needs one more..." xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/maweeras/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/maweeras"/>
@@ -335,6 +335,7 @@
 <outline type="rss" text="Rich Peckham&#x27;s Technical Blog" title="Rich Peckham&#x27;s Technical Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richpec/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richpec"/>
 <outline type="rss" text="Richard Spitz" title="Richard Spitz" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rspitz/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rspitz"/>
 <outline type="rss" text="Richard&#x27;s Weblog" title="Richard&#x27;s Weblog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richard_macdonald/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/richard_macdonald"/>
+<outline type="rss" text="Rick Strahl&#x27;s Web Log" title="Rick Strahl&#x27;s Web Log" xmlUrl="https://feeds.feedburner.com/RickStrahl" htmlUrl="https://weblog.west-wind.com/"/>
 <outline type="rss" text="Rob Bolbotowski&#x27; Blog" title="Rob Bolbotowski&#x27; Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertbo/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robertbo"/>
 <outline type="rss" text="robgruen&#x27;s WebLog" title="robgruen&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robgruen/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/robgruen"/>
 <outline type="rss" text="Rodney Viana&#x27;s (MSFT) Blog" title="Rodney Viana&#x27;s (MSFT) Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rodneyviana/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rodneyviana"/>
@@ -361,6 +362,7 @@
 <outline type="rss" text="seri.tools" title="seri.tools" xmlUrl="https://seri.tools/atom.xml" htmlUrl="https://seri.tools/"/>
 <outline type="rss" text="Server Core" title="Server Core" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/server_core/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/server_core"/>
 <outline type="rss" text="Setup and Boot Event Collection" title="Setup and Boot Event Collection" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sbecblog/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/sbecblog"/>
+<outline type="rss" text="Sharing Knowledge" title="Sharing Knowledge" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/varunsekhri/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/varunsekhri"/>
 <outline type="rss" text="Shen Chengwei&#x27;s Blog" title="Shen Chengwei&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scw/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/scw"/>
 <outline type="rss" text="Shiloh , Yukon and Beyond!!!" title="Shiloh , Yukon and Beyond!!!" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pranabm/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/pranabm"/>
 <outline type="rss" text="Shiv&#x27;s random musings on computing" title="Shiv&#x27;s random musings on computing" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shiv/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/shiv"/>

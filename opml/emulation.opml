@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Emulation</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Emulation</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="adq" title="adq" xmlUrl="https://blog.lidskialf.net/rss.xml" htmlUrl="https://blog.lidskialf.net/"/>
 <outline type="rss" text="Adventures in PC Emulation" title="Adventures in PC Emulation" xmlUrl="https://martypc.blogspot.com/feeds/posts/default" htmlUrl="https://martypc.blogspot.com/"/>
 <outline type="rss" text="Antmicro Blog" title="Antmicro Blog" xmlUrl="https://antmicro.com/blog/feed.xml" htmlUrl="https://antmicro.com/blog"/>
@@ -26,6 +26,7 @@
 <outline type="rss" text="Juraj&#x27;s Blog" title="Juraj&#x27;s Blog" xmlUrl="http://jborza.com/index.xml" htmlUrl="https://jborza.com/"/>
 <outline type="rss" text="KG&#x27;s Blog" title="KG&#x27;s Blog" xmlUrl="https://blog.kaving.me/blog/index.xml" htmlUrl="https://blog.kaving.me/blog"/>
 <outline type="rss" text="L Break Into Program, 0:1" title="L Break Into Program, 0:1" xmlUrl="http://www.breakintoprogram.co.uk/feed" htmlUrl="https://breakintoprogram.co.uk/"/>
+<outline type="rss" text="Langur Monkey" title="Langur Monkey" xmlUrl="https://tonisagrista.com/index.xml" htmlUrl="https://tonisagrista.com/"/>
 <outline type="rss" text="Maister&#x27;s Graphics Adventures" title="Maister&#x27;s Graphics Adventures" xmlUrl="https://themaister.net/blog/feed/" htmlUrl="https://themaister.net/blog"/>
 <outline type="rss" text="Mark-James McDougall’s Blog" title="Mark-James McDougall’s Blog" xmlUrl="https://markjames.dev/rss.xml" htmlUrl="https://markjames.dev/"/>
 <outline type="rss" text="mass:werk" title="mass:werk" xmlUrl="https://www.masswerk.at/nowgobang/feed.xml" htmlUrl="https://masswerk.at/nowgobang"/>
@@ -35,6 +36,7 @@
 <outline type="rss" text="persistent.info" title="persistent.info" xmlUrl="https://blog.persistent.info/feeds/posts/default" htmlUrl="https://blog.persistent.info/"/>
 <outline type="rss" text="pwy.io" title="pwy.io" xmlUrl="https://pwy.io/feed.xml" htmlUrl="https://pwy.io/"/>
 <outline type="rss" text="Richard WM Jones" title="Richard WM Jones" xmlUrl="https://rwmj.wordpress.com/feed/" htmlUrl="https://rwmj.wordpress.com/"/>
+<outline type="rss" text="Riley Testut" title="Riley Testut" xmlUrl="https://rileytestut.com/feed.xml" htmlUrl="https://rileytestut.com/"/>
 <outline type="rss" text="Robert Heaton" title="Robert Heaton" xmlUrl="https://robertheaton.com/feed.xml" htmlUrl="https://robertheaton.com/"/>
 <outline type="rss" text="Tech Notes" title="Tech Notes" xmlUrl="https://neugierig.org/software/blog/atom.xml" htmlUrl="https://neugierig.org/software/blog"/>
 <outline type="rss" text="The Brain Dump" title="The Brain Dump" xmlUrl="https://floooh.github.io/feed.xml" htmlUrl="https://floooh.github.io/"/>

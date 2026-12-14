@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: OS / kernel</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: OS / kernel</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="/dev/dump" title="/dev/dump" xmlUrl="https://garrett.damore.org/feeds/posts/default" htmlUrl="https://garrett.damore.org/"/>
 <outline type="rss" text="/dk/tohojo/blog" title="/dk/tohojo/blog" xmlUrl="https://blog.tohojo.dk/index.xml" htmlUrl="https://blog.tohojo.dk/"/>
 <outline type="rss" text="0xcc.re" title="0xcc.re" xmlUrl="https://0xcc.re/feed.xml" htmlUrl="https://0xcc.re/"/>
@@ -9,6 +9,7 @@
 <outline type="rss" text="All about Windows Hardware Development" title="All about Windows Hardware Development" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/xiz/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/xiz"/>
 <outline type="rss" text="Alyssa Rosenzweig" title="Alyssa Rosenzweig" xmlUrl="https://alyssarosenzweig.ca/feed.xml" htmlUrl="https://alyssarosenzweig.ca/"/>
 <outline type="rss" text="Anand George&#x27;s Weblogs" title="Anand George&#x27;s Weblogs" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/anandgeorge/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/anandgeorge"/>
+<outline type="rss" text="AQBlog" title="AQBlog" xmlUrl="https://alanquatermain.me/feed.xml" htmlUrl="https://alanquatermain.me/"/>
 <outline type="rss" text="Arcan" title="Arcan" xmlUrl="https://arcan-fe.com/feed/" htmlUrl="https://arcan-fe.com/"/>
 <outline type="rss" text="ArcaneNibble&#x27;s site" title="ArcaneNibble&#x27;s site" xmlUrl="https://arcanenibble.com/feeds/all.atom.xml" htmlUrl="https://arcanenibble.com/"/>
 <outline type="rss" text="Bootlin" title="Bootlin" xmlUrl="https://bootlin.com/feed/" htmlUrl="https://bootlin.com/"/>
@@ -36,7 +37,6 @@
 <outline type="rss" text="Gavin D. Howard" title="Gavin D. Howard" xmlUrl="https://gavinhoward.com/index.xml" htmlUrl="https://gavinhoward.com/"/>
 <outline type="rss" text="Genodians.org" title="Genodians.org" xmlUrl="https://genodians.org/rss" htmlUrl="https://genodians.org/"/>
 <outline type="rss" text="GNU Guix" title="GNU Guix" xmlUrl="https://guix.gnu.org/feeds/blog.atom" htmlUrl="https://guix.gnu.org/blog"/>
-<outline type="rss" text="HoppeRx" title="HoppeRx" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hopperx/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/hopperx"/>
 <outline type="rss" text="IncludeOS" title="IncludeOS" xmlUrl="https://www.includeos.org/feed.xml" htmlUrl="https://includeos.org/"/>
 <outline type="rss" text="Internals for Interns" title="Internals for Interns" xmlUrl="https://internals-for-interns.com/index.xml" htmlUrl="https://internals-for-interns.com/"/>
 <outline type="rss" text="invlpg Atom Feed" title="invlpg Atom Feed" xmlUrl="https://invlpg.com/atom.xml" htmlUrl="https://invlpg.com/"/>
@@ -50,6 +50,7 @@
 <outline type="rss" text="Lacking Rhoticity" title="Lacking Rhoticity" xmlUrl="http://lackingrhoticity.blogspot.com/feeds/posts/default" htmlUrl="https://lackingrhoticity.blogspot.com/"/>
 <outline type="rss" text="linusw" title="linusw" xmlUrl="https://people.kernel.org/linusw/feed/" htmlUrl="https://people.kernel.org/linusw"/>
 <outline type="rss" text="Linux Kernel Monkey Log" title="Linux Kernel Monkey Log" xmlUrl="http://www.kroah.com/log/index.rss" htmlUrl="https://kroah.com/log"/>
+<outline type="rss" text="LINux on MOBile" title="LINux on MOBile" xmlUrl="https://linmob.net/feed.xml" htmlUrl="https://linmob.net/"/>
 <outline type="rss" text="LTTng Project" title="LTTng Project" xmlUrl="https://lttng.org//blog/feed.xml" htmlUrl="https://lttng.org/i/blog"/>
 <outline type="rss" text="lupyuen" title="lupyuen" xmlUrl="https://lupyuen.org/rss.xml" htmlUrl="https://lupyuen.org/"/>
 <outline type="rss" text="Matt&#x27;s Blog" title="Matt&#x27;s Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/meason/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/meason"/>

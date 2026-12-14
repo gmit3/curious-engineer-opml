@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: FPGA / HDL</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: FPGA / HDL</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="a1k0n.net" title="a1k0n.net" xmlUrl="https://www.a1k0n.net/atom.xml" htmlUrl="https://a1k0n.net/"/>
 <outline type="rss" text="Adiuvo Engineering &amp;amp; Training Ltd" title="Adiuvo Engineering &amp;amp; Training Ltd" xmlUrl="https://www.adiuvoengineering.com/blog-feed.xml" htmlUrl="https://adiuvoengineering.com/blog"/>
 <outline type="rss" text="Adrian Sampson" title="Adrian Sampson" xmlUrl="https://www.cs.cornell.edu/~asampson/blog.xml" htmlUrl="https://cs.cornell.edu/~asampson"/>
@@ -29,7 +29,6 @@
 <outline type="rss" text="metebalci.com" title="metebalci.com" xmlUrl="https://metebalci.com/blog/index.xml" htmlUrl="https://metebalci.com/blog"/>
 <outline type="rss" text="Mike Ayles" title="Mike Ayles" xmlUrl="https://www.mikeayles.com/rss.xml" htmlUrl="https://mikeayles.com/"/>
 <outline type="rss" text="Photons, Electrons, and Dirt" title="Photons, Electrons, and Dirt" xmlUrl="https://bikerglen.com/blog/feed/" htmlUrl="https://bikerglen.com/blog"/>
-<outline type="rss" text="Sarah Streza" title="Sarah Streza" xmlUrl="https://sarahstreza.com/feed.xml" htmlUrl="https://sarahstreza.com/"/>
 <outline type="rss" text="Satnam Singh&#x27;s MSDN Blog" title="Satnam Singh&#x27;s MSDN Blog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/satnam_singh/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/satnam_singh"/>
 <outline type="rss" text="SimulaVR" title="SimulaVR" xmlUrl="https://simulavr.com/atom.xml" htmlUrl="https://simulavr.com/"/>
 <outline type="rss" text="Small Things Retro" title="Small Things Retro" xmlUrl="https://nand2mario.github.io/feed.xml" htmlUrl="https://nand2mario.github.io/"/>

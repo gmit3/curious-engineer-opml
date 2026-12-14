@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Computing history</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Computing history</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="/dev/nonsense" title="/dev/nonsense" xmlUrl="https://devnonsense.com/index.xml" htmlUrl="https://devnonsense.com/"/>
 <outline type="rss" text="Abort Retry Fail" title="Abort Retry Fail" xmlUrl="https://www.abortretry.fail/feed" htmlUrl="https://abortretry.fail/"/>
 <outline type="rss" text="Advent of Computing" title="Advent of Computing" xmlUrl="https://rss.libsyn.com/shows/177941/destinations/1206722.xml" htmlUrl="https://adventofcomputing.libsyn.com/"/>
@@ -36,7 +36,9 @@
 <outline type="rss" text="esoteric.codes" title="esoteric.codes" xmlUrl="https://esoteric.codes/rss/" htmlUrl="https://esoteric.codes/"/>
 <outline type="rss" text="EvilGeniusLabs.ca" title="EvilGeniusLabs.ca" xmlUrl="https://evilgeniuslabs.ca/rss" htmlUrl="https://evilgeniuslabs.ca/blog"/>
 <outline type="rss" text="Fabien Sanglard" title="Fabien Sanglard" xmlUrl="https://www.fabiensanglard.net/rss.xml" htmlUrl="https://fabiensanglard.net/"/>
+<outline type="rss" text="Falkus.co" title="Falkus.co" xmlUrl="https://falkus.co/feed.xml" htmlUrl="https://falkus.co/"/>
 <outline type="rss" text="Feed" title="Feed" xmlUrl="https://pldb.io/blog/feed.xml" htmlUrl="https://pldb.io/blog"/>
+<outline type="rss" text="gdcl.co.uk" title="gdcl.co.uk" xmlUrl="https://gdcl.co.uk/posts/feed/" htmlUrl="https://gdcl.co.uk/posts"/>
 <outline type="rss" text="Good Internet" title="Good Internet" xmlUrl="https://www.goodinternetmagazine.com/rss/" htmlUrl="https://goodinternetmagazine.com/"/>
 <outline type="rss" text="Gödel&#x27;s Lost Letter and P=NP" title="Gödel&#x27;s Lost Letter and P=NP" xmlUrl="https://rjlipton.com/feed/" htmlUrl="https://rjlipton.com/"/>
 <outline type="rss" text="Hardcore Software by Steven Sinofsky" title="Hardcore Software by Steven Sinofsky" xmlUrl="https://hardcoresoftware.learningbyshipping.com/feed" htmlUrl="https://hardcoresoftware.learningbyshipping.com/"/>
@@ -45,6 +47,7 @@
 <outline type="rss" text="INTERIM COMPUTER MUSEUM" title="INTERIM COMPUTER MUSEUM" xmlUrl="https://icm.museum/blog/?feed=rss2" htmlUrl="https://icm.museum/blog"/>
 <outline type="rss" text="Jason Eckert&#x27;s Website and Blog" title="Jason Eckert&#x27;s Website and Blog" xmlUrl="https://jasoneckert.github.io/index.xml" htmlUrl="https://jasoneckert.github.io/"/>
 <outline type="rss" text="John Graham-Cumming&#x27;s blog" title="John Graham-Cumming&#x27;s blog" xmlUrl="https://blog.jgc.org/feeds/posts/default" htmlUrl="https://blog.jgc.org/"/>
+<outline type="rss" text="Ken Kocienda" title="Ken Kocienda" xmlUrl="https://kocienda.micro.blog/feed.xml" htmlUrl="https://kocienda.micro.blog/"/>
 <outline type="rss" text="Ken Shirriff&#x27;s blog" title="Ken Shirriff&#x27;s blog" xmlUrl="http://www.righto.com/feeds/posts/default" htmlUrl="https://righto.com/"/>
 <outline type="rss" text="Larry Osterman&#x27;s WebLog" title="Larry Osterman&#x27;s WebLog" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/larryosterman/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/larryosterman"/>
 <outline type="rss" text="Liam on Linux" title="Liam on Linux" xmlUrl="https://liam-on-linux.dreamwidth.org/data/atom" htmlUrl="https://liam-on-linux.dreamwidth.org/"/>

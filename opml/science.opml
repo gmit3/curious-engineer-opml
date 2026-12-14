@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Science</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Science</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="1517 Fund" title="1517 Fund" xmlUrl="https://1517.substack.com/feed" htmlUrl="https://1517.substack.com/"/>
 <outline type="rss" text="23andMe Blog" title="23andMe Blog" xmlUrl="https://www.23andme.org/blog/feed/" htmlUrl="https://23andme.org/blog"/>
 <outline type="rss" text="A Biologist&#x27;s Guide to Life" title="A Biologist&#x27;s Guide to Life" xmlUrl="https://alexwasburne.substack.com/feed" htmlUrl="https://alexwasburne.substack.com/"/>
@@ -101,6 +101,7 @@
 <outline type="rss" text="Freethought Blogs" title="Freethought Blogs" xmlUrl="https://freethoughtblogs.com/feed/" htmlUrl="https://freethoughtblogs.com/"/>
 <outline type="rss" text="Funranium Labs" title="Funranium Labs" xmlUrl="https://www.funraniumlabs.com/feed/" htmlUrl="https://funraniumlabs.com/"/>
 <outline type="rss" text="Futility Closet" title="Futility Closet" xmlUrl="http://feeds.feedburner.com/FutilityCloset" htmlUrl="https://futilitycloset.com/"/>
+<outline type="rss" text="Galileo Unbound" title="Galileo Unbound" xmlUrl="https://galileo-unbound.blog/feed/" htmlUrl="https://galileo-unbound.blog/"/>
 <outline type="rss" text="Gary Taubes" title="Gary Taubes" xmlUrl="https://garytaubes.com/feed/" htmlUrl="https://garytaubes.com/"/>
 <outline type="rss" text="Gaël Varoquaux" title="Gaël Varoquaux" xmlUrl="https://gael-varoquaux.info/feeds/all.atom.xml" htmlUrl="https://gael-varoquaux.info/"/>
 <outline type="rss" text="Geoff Boeing" title="Geoff Boeing" xmlUrl="https://geoffboeing.com/feed/index.xml" htmlUrl="https://geoffboeing.com/"/>
@@ -130,7 +131,6 @@
 <outline type="rss" text="Kevin Lacker&#x27;s blog" title="Kevin Lacker&#x27;s blog" xmlUrl="https://lacker.io/feed.xml" htmlUrl="https://lacker.io/"/>
 <outline type="rss" text="kieranhealy.org" title="kieranhealy.org" xmlUrl="https://kieranhealy.org/blog/index.xml" htmlUrl="https://kieranhealy.org/blog"/>
 <outline type="rss" text="Kirsten Hacker" title="Kirsten Hacker" xmlUrl="https://kirstenhacker.wordpress.com/feed/" htmlUrl="https://kirstenhacker.wordpress.com/"/>
-<outline type="rss" text="Knowingless" title="Knowingless" xmlUrl="https://aella.substack.com/feed" htmlUrl="https://aella.substack.com/"/>
 <outline type="rss" text="Konrad Hinsen&#x27;s blog" title="Konrad Hinsen&#x27;s blog" xmlUrl="https://blog.khinsen.net/feeds/all.atom.xml" htmlUrl="https://blog.khinsen.net/"/>
 <outline type="rss" text="kottke.org" title="kottke.org" xmlUrl="https://feeds.kottke.org/main" htmlUrl="https://kottke.org/"/>
 <outline type="rss" text="Kyunghyun Cho" title="Kyunghyun Cho" xmlUrl="https://kyunghyuncho.me/feed/" htmlUrl="https://kyunghyuncho.me/"/>
@@ -158,6 +158,7 @@
 <outline type="rss" text="Microsoft Research" title="Microsoft Research" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://microsoft.com/en-us/research"/>
 <outline type="rss" text="Mira Welner&#x27;s Tech Blog!" title="Mira Welner&#x27;s Tech Blog!" xmlUrl="https://mirawelner.com/atom.xml" htmlUrl="https://mirawelner.com/"/>
 <outline type="rss" text="Molecular Spectacular" title="Molecular Spectacular" xmlUrl="https://molecularspec.substack.com/feed" htmlUrl="https://molecularspec.substack.com/"/>
+<outline type="rss" text="More is Different" title="More is Different" xmlUrl="https://moreisdifferent.blog/feed" htmlUrl="https://moreisdifferent.blog/"/>
 <outline type="rss" text="Mykhailo Moroz" title="Mykhailo Moroz" xmlUrl="https://michaelmoroz.github.io/feed.xml" htmlUrl="https://michaelmoroz.github.io/"/>
 <outline type="rss" text="Natural Intelligence" title="Natural Intelligence" xmlUrl="https://greydanus.github.io/feed.xml" htmlUrl="https://greydanus.github.io/"/>
 <outline type="rss" text="nehal&#x27;s learnings" title="nehal&#x27;s learnings" xmlUrl="https://nehalslearnings.substack.com/feed" htmlUrl="https://nehalslearnings.substack.com/"/>
@@ -202,7 +203,6 @@
 <outline type="rss" text="R Psychologist" title="R Psychologist" xmlUrl="https://rpsychologist.com/rss.xml" htmlUrl="https://rpsychologist.com/"/>
 <outline type="rss" text="Rachel Thomas, PhD" title="Rachel Thomas, PhD" xmlUrl="https://rachel.fast.ai/index.xml" htmlUrl="https://rachel.fast.ai/"/>
 <outline type="rss" text="Ramez Naam" title="Ramez Naam" xmlUrl="https://www.rameznaam.com/feed" htmlUrl="https://rameznaam.com/"/>
-<outline type="rss" text="Random thoughts, conocimiento no conocido, yachay mana yachasqachu" title="Random thoughts, conocimiento no conocido, yachay mana yachasqachu" xmlUrl="https://amosbbatto.wordpress.com/feed/" htmlUrl="https://amosbbatto.wordpress.com/"/>
 <outline type="rss" text="Razib Khan&#x27;s Unsupervised Learning" title="Razib Khan&#x27;s Unsupervised Learning" xmlUrl="https://www.razibkhan.com/feed" htmlUrl="https://razibkhan.com/"/>
 <outline type="rss" text="RepRap: Blog" title="RepRap: Blog" xmlUrl="http://blog.reprap.org/feeds/posts/default" htmlUrl="https://blog.reprap.org/"/>
 <outline type="rss" text="Res Obscura" title="Res Obscura" xmlUrl="https://resobscura.substack.com/feed" htmlUrl="https://resobscura.substack.com/"/>

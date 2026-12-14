@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Apple / classic Mac</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Apple / classic Mac</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="-dealloc" title="-dealloc" xmlUrl="https://belkadan.com/blog/atom" htmlUrl="https://belkadan.com/blog"/>
 <outline type="rss" text="/dev/nonsense" title="/dev/nonsense" xmlUrl="https://devnonsense.com/index.xml" htmlUrl="https://devnonsense.com/"/>
 <outline type="rss" text="2^x bits on Imapenguin" title="2^x bits on Imapenguin" xmlUrl="https://imapenguin.com/index.xml" htmlUrl="https://imapenguin.com/"/>
 <outline type="rss" text="500ish" title="500ish" xmlUrl="https://500ish.com/feed" htmlUrl="https://500ish.com/"/>
 <outline type="rss" text="512 Pixels" title="512 Pixels" xmlUrl="https://512pixels.net/feed.xml" htmlUrl="https://512pixels.net/"/>
 <outline type="rss" text="A Whole Lotta Nothing" title="A Whole Lotta Nothing" xmlUrl="https://a.wholelottanothing.org/rss/" htmlUrl="https://a.wholelottanothing.org/"/>
-<outline type="rss" text="Allen Pike" title="Allen Pike" xmlUrl="https://feeds.allenpike.com/feed/" htmlUrl="https://allenpike.com/"/>
 <outline type="rss" text="axio.ms" title="axio.ms" xmlUrl="https://axio.ms/feed.xml" htmlUrl="https://axio.ms/"/>
 <outline type="rss" text="Basic Apple Guy" title="Basic Apple Guy" xmlUrl="https://basicappleguy.com/basicappleblog?format=rss" htmlUrl="https://basicappleguy.com/"/>
 <outline type="rss" text="Beyond Loom Blog" title="Beyond Loom Blog" xmlUrl="https://beyondloom.com/blog/rss.xml" htmlUrl="https://beyondloom.com/blog"/>
 <outline type="rss" text="Big Mess o&#x27; Wires" title="Big Mess o&#x27; Wires" xmlUrl="https://www.bigmessowires.com/feed/" htmlUrl="https://bigmessowires.com/"/>
 <outline type="rss" text="biosrhythm.com" title="biosrhythm.com" xmlUrl="https://biosrhythm.com/" htmlUrl="https://biosrhythm.com/"/>
 <outline type="rss" text="blog dot information dash superhighway dot net" title="blog dot information dash superhighway dot net" xmlUrl="https://blog.information-superhighway.net/feed/" htmlUrl="https://blog.information-superhighway.net/"/>
-<outline type="rss" text="Bryce Bostwick" title="Bryce Bostwick" xmlUrl="https://bryce.co/index.xml" htmlUrl="https://bryce.co/"/>
 <outline type="rss" text="Buggin&#x27; My Life Away" title="Buggin&#x27; My Life Away" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rick_schaut/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/rick_schaut"/>
 <outline type="rss" text="Bumbershoot Software" title="Bumbershoot Software" xmlUrl="https://bumbershootsoft.wordpress.com/feed/" htmlUrl="https://bumbershootsoft.wordpress.com/"/>
 <outline type="rss" text="Byte Cellar" title="Byte Cellar" xmlUrl="https://bytecellar.com/feed/" htmlUrl="https://bytecellar.com/"/>
+<outline type="rss" text="CodingItWrong.com" title="CodingItWrong.com" xmlUrl="https://codingitwrong.com/feed.xml" htmlUrl="https://codingitwrong.com/"/>
 <outline type="rss" text="colin@colino.net" title="colin@colino.net" xmlUrl="https://www.colino.net/wordpress/feed/" htmlUrl="https://colino.net/wordpress"/>
 <outline type="rss" text="Daring Fireball" title="Daring Fireball" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/"/>
 <outline type="rss" text="decryption&#x27;s blog" title="decryption&#x27;s blog" xmlUrl="https://blog.decryption.net.au/feed.xml" htmlUrl="https://blog.decryption.net.au/"/>
@@ -25,13 +24,10 @@
 <outline type="rss" text="Get Info" title="Get Info" xmlUrl="https://blog.gingerbeardman.com/feed.xml" htmlUrl="https://blog.gingerbeardman.com/"/>
 <outline type="rss" text="Goto 10" title="Goto 10" xmlUrl="https://www.goto10retro.com/feed" htmlUrl="https://goto10retro.com/"/>
 <outline type="rss" text="Heron&#x27;s Perch" title="Heron&#x27;s Perch" xmlUrl="https://heronsperch.blogspot.com/feeds/posts/default" htmlUrl="https://heronsperch.blogspot.com/"/>
-<outline type="rss" text="High Caffeine Content" title="High Caffeine Content" xmlUrl="https://www.highcaffeinecontent.com/blog/rss.xml" htmlUrl="https://highcaffeinecontent.com/blog"/>
 <outline type="rss" text="iA" title="iA" xmlUrl="https://ia.net/feed" htmlUrl="https://ia.net/"/>
 <outline type="rss" text="InvisibleUp" title="InvisibleUp" xmlUrl="https://invisibleup.com/atom.xml" htmlUrl="https://invisibleup.com/"/>
 <outline type="rss" text="joshua stein" title="joshua stein" xmlUrl="https://jcs.org/rss" htmlUrl="https://jcs.org/"/>
 <outline type="rss" text="Ken Segall" title="Ken Segall" xmlUrl="https://kensegall.com/feed/" htmlUrl="https://kensegall.com/"/>
-<outline type="rss" text="Lux" title="Lux" xmlUrl="https://www.lux.camera/rss/" htmlUrl="https://lux.camera/"/>
-<outline type="rss" text="Marco.org" title="Marco.org" xmlUrl="https://marco.org/rss" htmlUrl="https://marco.org/"/>
 <outline type="rss" text="Nerdly Pleasures" title="Nerdly Pleasures" xmlUrl="http://feeds.feedburner.com/NerdlyPleasures" htmlUrl="https://nerdlypleasures.blogspot.com/"/>
 <outline type="rss" text="Old Vintage Computing Research" title="Old Vintage Computing Research" xmlUrl="https://oldvcr.blogspot.com/feeds/posts/default" htmlUrl="https://oldvcr.blogspot.com/"/>
 <outline type="rss" text="persistent.info" title="persistent.info" xmlUrl="https://blog.persistent.info/feeds/posts/default" htmlUrl="https://blog.persistent.info/"/>
@@ -51,6 +47,5 @@
 <outline type="rss" text="Unsung" title="Unsung" xmlUrl="https://unsung.aresluna.org/feed.xml" htmlUrl="https://unsung.aresluna.org/"/>
 <outline type="rss" text="Vintage Computing and Gaming" title="Vintage Computing and Gaming" xmlUrl="https://www.vintagecomputing.com/index.php/feed/atom" htmlUrl="https://vintagecomputing.com/"/>
 <outline type="rss" text="Vlado Vince" title="Vlado Vince" xmlUrl="https://blog.vladovince.com/feed/" htmlUrl="https://blog.vladovince.com/"/>
-<outline type="rss" text="Worth Doing Badly" title="Worth Doing Badly" xmlUrl="https://worthdoingbadly.com/feed.xml" htmlUrl="https://worthdoingbadly.com/"/>
 <outline type="rss" text="XtoF’s Lair" title="XtoF’s Lair" xmlUrl="https://www.xtof.info/feed.xml" htmlUrl="https://xtof.info/"/>
 </body></opml>

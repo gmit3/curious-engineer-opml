@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Math</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Math</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="11011110" title="11011110" xmlUrl="https://11011110.github.io/blog/feed.xml" htmlUrl="https://11011110.github.io/blog"/>
 <outline type="rss" text="2^x bits on Imapenguin" title="2^x bits on Imapenguin" xmlUrl="https://imapenguin.com/index.xml" htmlUrl="https://imapenguin.com/"/>
 <outline type="rss" text="&lt;font class=&quot;cstm-fnt&quot; style=&quot;font-size: 80.1%;&quot;&gt;a blog by biggiemac42" title="&lt;font class=&quot;cstm-fnt&quot; style=&quot;font-size: 80.1%;&quot;&gt;a blog by biggiemac42" xmlUrl="https://biggieblog.com/feed/" htmlUrl="https://biggieblog.com/"/>
@@ -109,7 +109,10 @@
 <outline type="rss" text="Fractal Kitty" title="Fractal Kitty" xmlUrl="https://www.fractalkitty.com/rss/" htmlUrl="https://fractalkitty.com/"/>
 <outline type="rss" text="Franklin&#x27;s blog" title="Franklin&#x27;s blog" xmlUrl="https://franklin.dyer.me/rss.xml" htmlUrl="https://franklin.dyer.me/"/>
 <outline type="rss" text="Fredrik Johansson&#x27;s blog" title="Fredrik Johansson&#x27;s blog" xmlUrl="https://fredrikj.net/blog/rss.xml" htmlUrl="https://fredrikj.net/blog"/>
+<outline type="rss" text="Frédéric Wang Nélar" title="Frédéric Wang Nélar" xmlUrl="https://frederic-wang.fr/atom.xml" htmlUrl="https://frederic-wang.fr/"/>
 <outline type="rss" text="Gabe Mays" title="Gabe Mays" xmlUrl="https://gmays.com/feed/index.xml" htmlUrl="https://gmays.com/"/>
+<outline type="rss" text="Galileo Unbound" title="Galileo Unbound" xmlUrl="https://galileo-unbound.blog/feed/" htmlUrl="https://galileo-unbound.blog/"/>
+<outline type="rss" text="Gary Robinson and Virtual Development" title="Gary Robinson and Virtual Development" xmlUrl="https://garyrobinson.net/atom.xml" htmlUrl="https://garyrobinson.net/"/>
 <outline type="rss" text="Geo’s Notepad" title="Geo’s Notepad" xmlUrl="https://geo-ant.github.io/blog/feed.xml" htmlUrl="https://geo-ant.github.io/blog"/>
 <outline type="rss" text="glthr.com" title="glthr.com" xmlUrl="https://glthr.com/rss.xml" htmlUrl="https://glthr.com/"/>
 <outline type="rss" text="God plays dice" title="God plays dice" xmlUrl="https://gottwurfelt.com/feed/" htmlUrl="https://gottwurfelt.com/"/>
@@ -173,6 +176,7 @@
 <outline type="rss" text="Math ∪ Code by Sahand Saba" title="Math ∪ Code by Sahand Saba" xmlUrl="https://sahandsaba.com/feeds/all.atom.xml" htmlUrl="https://sahandsaba.com/"/>
 <outline type="rss" text="mathbabe" title="mathbabe" xmlUrl="https://mathbabe.org/feed/" htmlUrl="https://mathbabe.org/"/>
 <outline type="rss" text="Mathematics and Computation" title="Mathematics and Computation" xmlUrl="https://math.andrej.com/feed.xml" htmlUrl="https://math.andrej.com/"/>
+<outline type="rss" text="MathJax" title="MathJax" xmlUrl="https://www.mathjax.org/feed.xml" htmlUrl="https://mathjax.org/"/>
 <outline type="rss" text="Maths, Stats &amp; Functional Programming" title="Maths, Stats &amp; Functional Programming" xmlUrl="https://idontgetoutmuch.wordpress.com/feed/" htmlUrl="https://idontgetoutmuch.wordpress.com/"/>
 <outline type="rss" text="Matthew van Eerde&#x27;s web log" title="Matthew van Eerde&#x27;s web log" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/matthew_van_eerde/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/matthew_van_eerde"/>
 <outline type="rss" text="Max Halford" title="Max Halford" xmlUrl="https://maxhalford.github.io/blog/index.xml" htmlUrl="https://maxhalford.github.io/blog"/>

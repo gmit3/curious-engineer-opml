@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: Crypto / fintech</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: Crypto / fintech</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="0xkato" title="0xkato" xmlUrl="https://www.0xkato.xyz/feed.xml" htmlUrl="https://0xkato.xyz/"/>
 <outline type="rss" text="Alcazar · Blog" title="Alcazar · Blog" xmlUrl="https://blog.alcazarsec.com/rss.xml" htmlUrl="https://blog.alcazarsec.com/posts"/>
 <outline type="rss" text="Alex Kolchinski" title="Alex Kolchinski" xmlUrl="https://alexkolchinski.com/feed.xml" htmlUrl="https://alexkolchinski.com/"/>
+<outline type="rss" text="Alexander Fadeev&#x27;s Blog" title="Alexander Fadeev&#x27;s Blog" xmlUrl="https://fadeevab.com/rss/" htmlUrl="https://fadeevab.com/"/>
 <outline type="rss" text="Altered States of Monetary Consciousness" title="Altered States of Monetary Consciousness" xmlUrl="https://www.asomo.co/feed" htmlUrl="https://asomo.co/"/>
 <outline type="rss" text="Areeb Soo Yasir" title="Areeb Soo Yasir" xmlUrl="https://areebyasir.com/feed/" htmlUrl="https://areebyasir.com/"/>
 <outline type="rss" text="AVC" title="AVC" xmlUrl="https://api.paragraph.com/blogs/rss/@avc.xyz" htmlUrl="https://avc.xyz/"/>
@@ -35,6 +36,7 @@
 <outline type="rss" text="Ethereum Foundation Blog" title="Ethereum Foundation Blog" xmlUrl="https://blog.ethereum.org/en/feed.xml" htmlUrl="https://blog.ethereum.org/"/>
 <outline type="rss" text="Everstrike" title="Everstrike" xmlUrl="https://blog.everstrike.io/rss/" htmlUrl="https://blog.everstrike.io/"/>
 <outline type="rss" text="fiatjaf" title="fiatjaf" xmlUrl="https://fiatjaf.com/-/rss" htmlUrl="https://fiatjaf.com/"/>
+<outline type="rss" text="Gary Robinson and Virtual Development" title="Gary Robinson and Virtual Development" xmlUrl="https://garyrobinson.net/atom.xml" htmlUrl="https://garyrobinson.net/"/>
 <outline type="rss" text="Greg Brockman" title="Greg Brockman" xmlUrl="https://blog.gregbrockman.com/feed" htmlUrl="https://blog.gregbrockman.com/"/>
 <outline type="rss" text="Grey Enlightenment" title="Grey Enlightenment" xmlUrl="https://greyenlightenment.com/feed/" htmlUrl="https://greyenlightenment.com/"/>
 <outline type="rss" text="haseeb qureshi" title="haseeb qureshi" xmlUrl="https://haseebq.com/feed.xml" htmlUrl="https://haseebq.com/"/>
@@ -44,6 +46,7 @@
 <outline type="rss" text="josh.com" title="josh.com" xmlUrl="https://wp.josh.com/feed/" htmlUrl="https://wp.josh.com/"/>
 <outline type="rss" text="Kalzumeus Software" title="Kalzumeus Software" xmlUrl="https://www.kalzumeus.com/feed/articles/" htmlUrl="https://kalzumeus.com/"/>
 <outline type="rss" text="Karim Jedda" title="Karim Jedda" xmlUrl="https://karimjedda.com/rss/" htmlUrl="https://karimjedda.com/"/>
+<outline type="rss" text="Kristaps Grinbergs" title="Kristaps Grinbergs" xmlUrl="https://kristaps.me/feed.rss" htmlUrl="https://kristaps.me/"/>
 <outline type="rss" text="kwokchain" title="kwokchain" xmlUrl="https://kwokchain.com/feed/" htmlUrl="https://kwokchain.com/"/>
 <outline type="rss" text="Least Authority" title="Least Authority" xmlUrl="https://leastauthority.com/feed/" htmlUrl="https://leastauthority.com/"/>
 <outline type="rss" text="Loeber on Substack" title="Loeber on Substack" xmlUrl="https://essays.johnloeber.com/feed" htmlUrl="https://essays.johnloeber.com/"/>
@@ -85,6 +88,7 @@
 <outline type="rss" text="Rusty Russell’s Quiet Corner of The Internet" title="Rusty Russell’s Quiet Corner of The Internet" xmlUrl="https://rusty.ozlabs.org/feed.xml" htmlUrl="https://rusty.ozlabs.org/"/>
 <outline type="rss" text="Sam Patterson&#x27;s Blog" title="Sam Patterson&#x27;s Blog" xmlUrl="https://sampatt.com/atom.xml" htmlUrl="https://sampatt.com/"/>
 <outline type="rss" text="Sia" title="Sia" xmlUrl="https://sia.tech/blog/feed.xml" htmlUrl="https://sia.tech/blog"/>
+<outline type="rss" text="Stories by Arthur Ariel Sabintsev on Medium" title="Stories by Arthur Ariel Sabintsev on Medium" xmlUrl="https://medium.com/feed/@artsabintsev" htmlUrl="https://medium.com/@artsabintsev"/>
 <outline type="rss" text="The Azure Manifesto" title="The Azure Manifesto" xmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_azure_manifesto/feed.xml" htmlUrl="https://learn.microsoft.com/en-us/archive/blogs/the_azure_manifesto"/>
 <outline type="rss" text="The Call of the Open Sidewalk" title="The Call of the Open Sidewalk" xmlUrl="https://articles.59.ca/feed.php" htmlUrl="https://articles.59.ca/"/>
 <outline type="rss" text="The Diff" title="The Diff" xmlUrl="https://www.thediff.co/archive/rss/" htmlUrl="https://thediff.co/"/>

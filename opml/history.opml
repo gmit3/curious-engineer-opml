@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<opml version="2.0"><head><title>The Curious Engineer: History</title><dateCreated>Sun, 13 Dec 2026 19:28:26 GMT</dateCreated></head><body>
+<opml version="2.0"><head><title>The Curious Engineer: History</title><dateCreated>Mon, 14 Dec 2026 06:05:20 GMT</dateCreated></head><body>
 <outline type="rss" text="A Collection of Unmitigated Pedantry" title="A Collection of Unmitigated Pedantry" xmlUrl="https://acoup.blog/feed/" htmlUrl="https://acoup.blog/"/>
 <outline type="rss" text="A Pencil of Rays" title="A Pencil of Rays" xmlUrl="https://www.pencilofrays.com/feed/" htmlUrl="https://pencilofrays.com/"/>
 <outline type="rss" text="Age of Invention, by Anton Howes" title="Age of Invention, by Anton Howes" xmlUrl="https://www.ageofinvention.xyz/feed" htmlUrl="https://ageofinvention.xyz/"/>
@@ -31,6 +31,7 @@
 <outline type="rss" text="FreakTakes" title="FreakTakes" xmlUrl="https://www.freaktakes.com/feed" htmlUrl="https://freaktakes.com/"/>
 <outline type="rss" text="French Reflections" title="French Reflections" xmlUrl="https://davidabell.substack.com/feed" htmlUrl="https://davidabell.substack.com/"/>
 <outline type="rss" text="Futility Closet" title="Futility Closet" xmlUrl="http://feeds.feedburner.com/FutilityCloset" htmlUrl="https://futilitycloset.com/"/>
+<outline type="rss" text="Galileo Unbound" title="Galileo Unbound" xmlUrl="https://galileo-unbound.blog/feed/" htmlUrl="https://galileo-unbound.blog/"/>
 <outline type="rss" text="Generative History" title="Generative History" xmlUrl="https://generativehistory.substack.com/feed" htmlUrl="https://generativehistory.substack.com/"/>
 <outline type="rss" text="globalinequality" title="globalinequality" xmlUrl="https://glineq.blogspot.com/feeds/posts/default" htmlUrl="https://glineq.blogspot.com/"/>
 <outline type="rss" text="Glog" title="Glog" xmlUrl="https://glog.glennf.com/blog/rss/" htmlUrl="https://glog.glennf.com/blog"/>
@@ -62,7 +63,6 @@
 <outline type="rss" text="Naval Gazing" title="Naval Gazing" xmlUrl="https://www.navalgazing.net?n=Main.HomePage?action=rss" htmlUrl="https://navalgazing.net/?action=rss"/>
 <outline type="rss" text="No Shortage of Dreams" title="No Shortage of Dreams" xmlUrl="https://spaceflighthistory.blogspot.com/feeds/posts/default" htmlUrl="https://spaceflighthistory.blogspot.com/"/>
 <outline type="rss" text="NO TECH MAGAZINE" title="NO TECH MAGAZINE" xmlUrl="https://feeds.feedburner.com/notechmagazine" htmlUrl="https://notechmagazine.com/"/>
-<outline type="rss" text="NOTCHES" title="NOTCHES" xmlUrl="https://notchesblog.com/feed/" htmlUrl="https://notchesblog.com/"/>
 <outline type="rss" text="Noted" title="Noted" xmlUrl="https://jillianhess.substack.com/feed" htmlUrl="https://jillianhess.substack.com/"/>
 <outline type="rss" text="Notes On Liberty" title="Notes On Liberty" xmlUrl="https://notesonliberty.com/feed/" htmlUrl="https://notesonliberty.com/"/>
 <outline type="rss" text="novum" title="novum" xmlUrl="https://novum.substack.com/feed" htmlUrl="https://novum.substack.com/"/>
