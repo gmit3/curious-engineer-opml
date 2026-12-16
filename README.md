@@ -8,9 +8,10 @@ NetNewsWire, Miniflux, FreshRSS, Thunderbird...) to follow every blog in that to
 - **Active blogs** holds the blogs that posted in the last year.
 - **Every blog with a feed** is the whole index, so expect thousands of feeds.
 
-A category's file includes its subcategories, and a blog can be in several categories. The index is curated by hand,
-blog by blog, and the files here are refreshed from it every week. On the site, each category also has an Atom feed
-of its blogs' newest posts, and [/feeds/](https://curiousengineer.eu/feeds/) has these files as they are today.
+A category's file includes its subcategories, and a blog can be in several categories. Each blog is rated and
+categorised by an AI model that reads its posts, and a person reads every suggestion and removal request. The files
+here are refreshed from the index every week. On the site, each category also has an Atom feed of its blogs' newest
+posts, and [/feeds/](https://curiousengineer.eu/feeds/) has these files as they are today.
 
 Know a blog that belongs here, or want yours taken out? Use the site's
 [suggest](https://curiousengineer.eu/suggest/) or [remove](https://curiousengineer.eu/remove/) form, not a pull request:
